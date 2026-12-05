@@ -10,12 +10,16 @@ programación, Python, Linux y repos de GitHub, armado con Python. Lee los feeds
   mientras suena (sirve para aprender inglés). Tocar una palabra salta a ese momento; se puede
   bajar la velocidad a 0.8× y retoma donde quedó. AntennaPod también muestra la transcripción
   (subtítulos `.vtt` en el feed).
+- **App para el celular y compartir:** el sitio se instala como app (PWA, sin tienda) y cada
+  episodio se puede mandar por WhatsApp u otra app: el audio (MP3, menos de 16 MB), el texto
+  completo o el link.
 
 - **No usa IA ni claves:** lee el título y la bajada que trae cada fuente.
 - **No llena el celular:** se escucha por streaming y el sitio guarda solo los últimos 7
   episodios (unos 13 MB cada uno: ojo con los datos móviles, mejor con wifi).
-- **No usa la PC:** GitHub Actions lo arma todos los días a las 06:00 (hora de Argentina) y lo
-  publica en GitHub Pages.
+- **No usa la PC:** GitHub Actions lo arma todos los días a la madrugada (hora de Argentina) y lo
+  publica en GitHub Pages. Tiene dos corridas de respaldo más tarde, reintenta los feeds y la
+  subida, y si un día trae pocas noticias amplía la búsqueda para acercarse a los 30 minutos.
 
 ## Cómo está hecho
 
@@ -26,7 +30,8 @@ programación, Python, Linux y repos de GitHub, armado con Python. Lee los feeds
 | `radio/guion.py` | Elige las noticias hasta llenar unos 30 minutos (proporción configurable con `proporcion_en`, por defecto 70 % en inglés, una por fuente por vuelta, sin repetir) y arma el guion |
 | `radio/voz.py` | Pasa cada segmento a MP3 con edge-tts (`asyncio`), los pega y guarda el momento de cada palabra |
 | `radio/podcast.py` | Guarda el episodio y su transcripción (JSON y VTT), borra los viejos y escribe `feed.xml` e `index.html` |
-| `radio/escuchar.html` | La página que marca la palabra que suena (el único JavaScript: en el navegador no corre Python) |
+| `radio/escuchar.html` | La página que marca la palabra que suena y comparte audio, texto o link (JavaScript: en el navegador no corre Python) |
+| `radio/app/` | Service worker e íconos para instalarlo como app en el celular |
 | `radio/__main__.py` | El programa: `python -m radio` |
 | `.github/workflows/episodio.yml` | La corrida diaria en GitHub y la publicación en la rama `gh-pages` |
 
@@ -44,8 +49,10 @@ python3 -m venv .venv
 ## Escucharlo en el celular
 
 **Para leer mientras escuchás:** abrí https://the-heimdallr.github.io/radio-tecno/ en el navegador
-del celular y tocá «📖 Escuchar leyendo el texto». Se puede agregar a la pantalla de inicio
-(menú del navegador → Agregar a pantalla principal).
+del celular con Chrome y tocá «📲 Instalar la app en el celular» (o menú ⋮ → Instalar app).
+Queda con ícono propio y abre sin barra del navegador. En cada episodio, «📖 Escuchar leyendo y
+compartir» tiene los botones **🎧 Audio**, **📝 Texto** y **🔗 Link**, que abren el menú de compartir
+del celular (WhatsApp, Telegram, etc.). Si el audio tarda en bajar, hay que tocar 🎧 una segunda vez.
 
 **Como podcast:**
 

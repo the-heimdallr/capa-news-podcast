@@ -7,9 +7,12 @@
 from __future__ import annotations
 
 import argparse
+import os
 import sys
+import time
 import tomllib
 from concurrent.futures import ThreadPoolExecutor
+from dataclasses import replace
 from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -18,6 +21,8 @@ from . import feeds, guion, podcast, voz
 
 RAIZ = Path(__file__).resolve().parent.parent
 ZONA = ZoneInfo("America/Argentina/Buenos_Aires")
+INTENTOS_FEED = 2
+MINIMO_RELLENO = 0.85  # si el guion no llega a este porcentaje de la duración, se amplía la búsqueda
 
 
 def cargar_config(ruta: Path) -> dict:
@@ -29,17 +34,34 @@ def bajar_todo(fuentes: list[guion.Fuente]) -> list[tuple[guion.Fuente, list[fee
     """Baja todas las fuentes en paralelo. Una fuente caída no frena el episodio."""
 
     def una(fuente: guion.Fuente) -> tuple[guion.Fuente, list[feeds.Noticia]]:
-        try:
-            noticias = feeds.leer(feeds.bajar(fuente.url))
-        except Exception as exc:  # red, XML roto, etc.
-            print(f"  ! {fuente.seccion} / {fuente.nombre}: {exc}", file=sys.stderr)
-            return fuente, []
+        for intento in range(1, INTENTOS_FEED + 1):
+            try:
+                noticias = feeds.leer(feeds.bajar(fuente.url))
+                break
+            except Exception as exc:  # red, XML roto, etc.
+                if intento == INTENTOS_FEED:
+                    print(f"  ! {fuente.seccion} / {fuente.nombre}: {exc}", file=sys.stderr)
+                    return fuente, []
+                time.sleep(3)
         for n in noticias:
             n.fuente, n.idioma, n.seccion = fuente.nombre, fuente.idioma, fuente.seccion
         return fuente, noticias
 
     with ThreadPoolExecutor(max_workers=6) as pool:
         return list(pool.map(una, fuentes))
+
+
+def ampliar(por_fuente: list[tuple[guion.Fuente, list[feeds.Noticia]]]
+            ) -> list[tuple[guion.Fuente, list[feeds.Noticia]]]:
+    """Para días con pocas noticias (fines de semana): el doble de horas y una noticia más por fuente."""
+    return [(replace(f, horas=f.horas * 2, maximo=f.maximo + 1), ns) for f, ns in por_fuente]
+
+
+def avisar_github(nuevo: bool) -> None:
+    """Le dice al workflow de GitHub Actions si hay un episodio nuevo para publicar."""
+    if salida := os.environ.get("GITHUB_OUTPUT"):
+        with open(salida, "a", encoding="utf-8") as archivo:
+            archivo.write(f"nuevo={'true' if nuevo else 'false'}\n")
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -67,6 +89,11 @@ def main(argv: list[str] | None = None) -> int:
     proporcion_en = float(cfg.get("proporcion_en", 0.5))
     noticias = guion.elegir(por_fuente, set(vistos), ahora, caracteres_buscados, cfg["max_caracteres_resumen"], proporcion_en)
     segmentos = guion.armar(noticias, cfg["titulo"], ahora, cfg["max_caracteres_resumen"])
+    if sum(len(s.texto) for s in segmentos) < caracteres_buscados * MINIMO_RELLENO:
+        noticias = guion.elegir(ampliar(por_fuente), set(vistos), ahora, caracteres_buscados,
+                                cfg["max_caracteres_resumen"], proporcion_en)
+        segmentos = guion.armar(noticias, cfg["titulo"], ahora, cfg["max_caracteres_resumen"])
+        print(f"Pocas noticias: se amplió la búsqueda ({len(noticias)} noticias).")
 
     if not noticias and not args.dry_run:
         print("No hay noticias nuevas: hoy no se arma episodio.")
@@ -99,6 +126,7 @@ def main(argv: list[str] | None = None) -> int:
     podcast.guardar_vistos(args.salida, vistos, [n.enlace for _, n in noticias], ahora)
     podcast.escribir_feed(args.salida, episodios, cfg, args.base_url)
     podcast.escribir_pagina(args.salida, episodios, cfg)
+    avisar_github(True)
     print(f"Episodio {episodio['archivo']}: {len(noticias)} noticias, "
           f"{episodio['segundos'] // 60} min {episodio['segundos'] % 60} s, {len(audio) / 1e6:.1f} MB")
     return 0

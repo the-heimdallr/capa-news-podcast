@@ -4,10 +4,12 @@ from __future__ import annotations
 import json
 import tempfile
 import unittest
+import unittest.mock
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
+from radio import __main__ as principal
 from radio import feeds, guion, podcast, voz
 
 RSS = b"""<?xml version="1.0"?><rss version="2.0"><channel><title>X</title>
@@ -212,11 +214,35 @@ class PodcastTest(unittest.TestCase):
             podcast.escribir_pagina(carpeta, episodios, cfg)
             self.assertIn("escuchar.html?e=2026-11-04", (carpeta / "index.html").read_text())
             self.assertIn("Radio &amp; Co", (carpeta / "escuchar.html").read_text())
+            manifiesto = json.loads((carpeta / "manifest.webmanifest").read_text())  # app instalable
+            self.assertEqual(manifiesto["name"], "Radio & Co")
+            self.assertEqual(manifiesto["display"], "standalone")
+            for nombre in ("sw.js", "icono-192.png", "icono-512.png"):
+                self.assertTrue((carpeta / nombre).stat().st_size > 0, nombre)
+            self.assertTrue((carpeta / "icono-512.png").read_bytes().startswith(b"\x89PNG"))
+            self.assertIn('rel="manifest"', (carpeta / "index.html").read_text())
+            self.assertIn("navigator.share", (carpeta / "escuchar.html").read_text())
 
             hoy = datetime(2026, 11, 21)
             podcast.guardar_vistos(carpeta, {"viejo": "2026-11-01", "reciente": "2026-11-20"}, ["nuevo"], hoy)
             vistos = json.loads((carpeta / "vistos.json").read_text())
             self.assertEqual(vistos, {"reciente": "2026-11-20", "nuevo": "2026-11-21"})
+
+
+class MainTest(unittest.TestCase):
+    def test_ampliar_duplica_horas_y_suma_una_noticia(self):
+        fuente = guion.fuentes_de({"radio": {"horas": 36, "max_por_fuente": 2},
+                                   "seccion": [{"nombre": "S", "fuentes": [{"nombre": "F", "url": "u", "idioma": "es"}]}]})[0]
+        ampliada, = principal.ampliar([(fuente, [])])
+        self.assertEqual((ampliada[0].horas, ampliada[0].maximo), (72, 3))
+        self.assertEqual((fuente.horas, fuente.maximo), (36, 2))  # la original no cambia
+
+    def test_avisar_github_escribe_la_salida(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            salida = Path(tmp, "salida")
+            with unittest.mock.patch.dict("os.environ", {"GITHUB_OUTPUT": str(salida)}):
+                principal.avisar_github(True)
+            self.assertEqual(salida.read_text(), "nuevo=true\n")
 
 
 if __name__ == "__main__":

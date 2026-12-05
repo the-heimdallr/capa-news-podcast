@@ -6,11 +6,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{TITULO}} · Escuchar leyendo</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#111827">
+<link rel="icon" href="icono-192.png">
+<link rel="apple-touch-icon" href="icono-192.png">
 <style>
-  :root { color-scheme: light dark; --marca: #ffd54a; --tramo: rgba(127, 127, 127, .12); --en: #3b82f6; }
-  body { font-family: system-ui, sans-serif; max-width: 46rem; margin: auto; padding: 0 1rem 40vh; line-height: 1.6; font-size: 1.15rem; }
-  header { position: sticky; top: 0; padding: .6rem 0; background: Canvas; border-bottom: 1px solid #8884; z-index: 1; }
+  :root { color-scheme: dark; --fondo: #111827; --letra: #e5e7eb; --marca: #ffd54a; --tramo: rgba(255, 255, 255, .07); --en: #60a5fa; }
+  body { font-family: system-ui, sans-serif; max-width: 46rem; margin: auto; padding: 0 1rem 40vh; line-height: 1.6; font-size: 1.15rem;
+         background: var(--fondo); color: var(--letra); }
+  a { color: var(--en); }
+  header { position: sticky; top: 0; padding: .6rem 0; background: var(--fondo); border-bottom: 1px solid #fff2; z-index: 1; }
   header a { font-size: .9rem; }
+  .compartir { display: flex; gap: .4rem; align-items: center; flex-wrap: wrap; font-size: .9rem; margin-top: .3rem; }
+  .compartir button { font: inherit; padding: .2rem .6rem; }
+  #aviso { font-size: .85rem; color: var(--marca); }
   audio { width: 100%; }
   .controles { display: flex; gap: .4rem; align-items: center; flex-wrap: wrap; font-size: .9rem; }
   .controles button { font: inherit; padding: .2rem .6rem; }
@@ -35,18 +44,42 @@
     <button data-vel="0.8">0.8×</button><button data-vel="0.9">0.9×</button><button data-vel="1" class="activo">1×</button><button data-vel="1.15">1.15×</button>
     <label><input type="checkbox" id="seguir" checked> Seguir el texto</label>
   </div>
+  <div class="compartir">
+    Compartir:
+    <button id="c-audio">🎧 Audio</button><button id="c-texto">📝 Texto</button><button id="c-link">🔗 Link</button>
+    <span id="aviso" aria-live="polite"></span>
+  </div>
 </header>
 <main id="texto"><p>Cargando…</p></main>
 <script>
 const audio = document.getElementById("audio");
 const texto = document.getElementById("texto");
 const seguir = document.getElementById("seguir");
-const dia = new URLSearchParams(location.search).get("e") || "";
+const aviso = document.getElementById("aviso");
+let dia = new URLSearchParams(location.search).get("e") || "";
 const palabras = [];  // [ms, span, elemento del tramo], en orden
 let actual = -1;
+let tramos = [];      // para armar el texto que se comparte
+let tituloEpisodio = document.title;
 
-fetch(`episodios/${encodeURIComponent(dia)}.json`).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(datos => {
+// Sin ?e= (por ejemplo, al abrir la app) muestra el episodio más nuevo.
+const elegirDia = dia ? Promise.resolve() : fetch("episodios.json").then(r => r.json()).then(lista => {
+  dia = lista[0].id.slice(-10);
+  history.replaceState(null, "", `?e=${dia}`);
+});
+
+elegirDia.then(() => Promise.all([
+  fetch(`episodios/${encodeURIComponent(dia)}.json`).then(r => r.ok ? r.json() : Promise.reject(r.status)),
+  fetch("episodios.json").then(r => r.json()).catch(() => []),
+])).then(([datos, lista]) => {
+  const ep = lista.find(e => e.id.endsWith(dia));
+  if (ep) { tituloEpisodio = ep.titulo; document.title = ep.titulo; }
+  tramos = datos.tramos;
   audio.src = `episodios/${encodeURIComponent(dia)}.mp3`;
+  if ("mediaSession" in navigator) {  // título e ícono en la pantalla bloqueada
+    navigator.mediaSession.metadata = new MediaMetadata({ title: tituloEpisodio, artist: "{{TITULO}}",
+      artwork: [{ src: "icono-512.png", sizes: "512x512", type: "image/png" }] });
+  }
   texto.textContent = "";
   let idiomaAnterior = null;
   for (const tramo of datos.tramos) {
@@ -105,6 +138,70 @@ for (const boton of document.querySelectorAll("[data-vel]")) {
     document.querySelectorAll("[data-vel]").forEach(b => b.classList.toggle("activo", b === boton));
   };
 }
+
+// ---- Compartir (WhatsApp u otra app) con el menú de compartir del celular ----
+const linkEpisodio = () => new URL(`escuchar.html?e=${dia}`, location.href).href;
+const avisar = mensaje => { aviso.textContent = mensaje; if (mensaje) setTimeout(() => aviso.textContent = "", 6000); };
+
+function textoEpisodio() {
+  const partes = [tituloEpisodio];
+  let idiomaAnterior = null;
+  for (const tramo of tramos) {
+    if (tramo.idioma === "en" && idiomaAnterior === "es") partes.push("━━ English ━━");
+    idiomaAnterior = tramo.idioma;
+    const linea = tramo.fichas.map(f => f[1]).join("").trim();
+    if (linea) partes.push(tramo.tipo === "seccion" ? `*${linea}*` : linea);  // *negrita* en WhatsApp
+  }
+  partes.push(`🎧 ${linkEpisodio()}`);
+  return partes.join("\n\n");
+}
+
+async function compartir(datos, alternativa) {
+  try {
+    if (navigator.share && (!datos.files || navigator.canShare?.(datos))) { await navigator.share(datos); return; }
+  } catch (error) {
+    if (error.name === "AbortError") return;  // la persona cerró el menú
+    if (error.name === "NotAllowedError") return avisar("Tocá el botón de nuevo para compartir.");
+  }
+  await alternativa();
+}
+
+document.getElementById("c-link").onclick = () => compartir(
+  { title: tituloEpisodio, text: tituloEpisodio, url: linkEpisodio() },
+  async () => window.open(`https://wa.me/?text=${encodeURIComponent(`${tituloEpisodio}\n${linkEpisodio()}`)}`, "_blank"));
+
+document.getElementById("c-texto").onclick = () => {
+  if (!tramos.length) return avisar("Todavía se está cargando el texto.");
+  const contenido = textoEpisodio();
+  compartir({ title: tituloEpisodio, text: contenido }, async () => {
+    await navigator.clipboard.writeText(contenido);
+    avisar("Texto copiado: pegalo en WhatsApp.");
+  });
+};
+
+let archivo = null;  // el MP3 ya bajado, para no bajarlo dos veces
+document.getElementById("c-audio").onclick = async () => {
+  if (!archivo) {
+    avisar("Preparando el audio…");
+    const inicio = Date.now();
+    try {
+      const blob = await (await fetch(`episodios/${dia}.mp3`)).blob();
+      archivo = new File([blob], `radio-tecno-${dia}.mp3`, { type: "audio/mpeg" });
+    } catch { return avisar("No pude bajar el audio. Probá de nuevo con señal."); }
+    // El celular solo abre el menú de compartir justo después de un toque: si la bajada
+    // tardó, hace falta un toque nuevo.
+    if (Date.now() - inicio > 3000) return avisar("Audio listo: tocá 🎧 Audio de nuevo para enviarlo.");
+  }
+  avisar("");
+  await compartir({ files: [archivo], title: tituloEpisodio }, async () => {
+    // En la PC o en navegadores que no comparten archivos: se descarga y se manda a mano.
+    const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(archivo), download: archivo.name });
+    a.click();
+    avisar("Este navegador no comparte archivos: lo bajé para que lo mandes a mano.");
+  });
+};
+
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 </script>
 </body>
 </html>

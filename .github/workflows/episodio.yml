@@ -6,7 +6,11 @@ name: Episodio diario
 
 on:
   schedule:
-    - cron: "0 9 * * *" # todos los días a las 06:00 de Argentina
+    # GitHub demora (o saltea) los horarios en punto cuando está cargado: por eso un minuto
+    # raro y dos corridas de respaldo. Si el episodio del día ya existe, no hacen nada.
+    - cron: "17 8 * * *"  # 05:17 de Argentina
+    - cron: "47 11 * * *" # 08:47, respaldo
+    - cron: "27 15 * * *" # 12:27, respaldo
   workflow_dispatch:     # botón "Run workflow" para generarlo a mano
     inputs:
       forzar:
@@ -39,12 +43,19 @@ jobs:
             git archive FETCH_HEAD | tar -x -C publico
           fi
       - name: Armar el episodio
+        id: armar
         run: python -m radio --salida publico --base-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}" ${{ inputs.forzar && '--forzar' || '' }}
       - name: Publicar en gh-pages
+        if: steps.armar.outputs.nuevo == 'true'
         working-directory: publico
         run: |
           git init -q -b gh-pages
           git add -A
           git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
             commit -q -m "Episodio $(date -u +%F)"
-          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages
+          for intento in 1 2 3; do
+            git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" gh-pages && exit 0
+            echo "Falló la subida (intento $intento), reintento en $((intento * 20)) s"
+            sleep $((intento * 20))
+          done
+          exit 1

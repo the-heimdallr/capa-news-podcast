@@ -17,7 +17,13 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import feeds, guion, podcast, voz
+from . import analisis, feeds, guion, podcast, voz
+
+try:  # en la PC las claves están en secrets.env; en GitHub llegan como secretos
+    from dotenv import load_dotenv
+    load_dotenv(Path.home() / ".config/javier/secrets.env")
+except ImportError:
+    pass
 
 RAIZ = Path(__file__).resolve().parent.parent
 ZONA = ZoneInfo("America/Argentina/Buenos_Aires")
@@ -71,6 +77,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--base-url", default="http://localhost:8000", help="dirección donde se publica la carpeta de salida")
     p.add_argument("--dry-run", action="store_true", help="solo mostrar el guion")
     p.add_argument("--forzar", action="store_true", help="rehacer el episodio de hoy si ya existe")
+    p.add_argument("--sin-ia", action="store_true", help="no usar IA: leer las fuentes como antes")
     args = p.parse_args(argv)
 
     config = cargar_config(args.config)
@@ -85,16 +92,27 @@ def main(argv: list[str] | None = None) -> int:
         vistos = {e: f for e, f in vistos.items() if f < hoy}  # se vuelve a leer lo de hoy
 
     por_fuente = bajar_todo(guion.fuentes_de(config))
+    programa = None
+    if not args.sin_ia:
+        cola = guion.candidatas(por_fuente, set(vistos), ahora)
+        programa = analisis.preparar(config.get("ia", {}), cola)
+        if programa is None and analisis.disponible(config.get("ia", {})):
+            print("La IA no respondió: el episodio sale con la lectura de las fuentes.")
     caracteres_buscados = cfg["minutos"] * cfg["caracteres_por_minuto"]
     proporcion_en = float(cfg.get("proporcion_en", 0.5))
     noticias = guion.elegir(por_fuente, set(vistos), ahora, caracteres_buscados, cfg["max_caracteres_resumen"], proporcion_en)
     segmentos = guion.armar(noticias, cfg["titulo"], ahora, cfg["max_caracteres_resumen"])
-    if sum(len(s.texto) for s in segmentos) < caracteres_buscados * MINIMO_RELLENO:
+    if programa is None and sum(len(s.texto) for s in segmentos) < caracteres_buscados * MINIMO_RELLENO:
         noticias = guion.elegir(ampliar(por_fuente), set(vistos), ahora, caracteres_buscados,
                                 cfg["max_caracteres_resumen"], proporcion_en)
         segmentos = guion.armar(noticias, cfg["titulo"], ahora, cfg["max_caracteres_resumen"])
         print(f"Pocas noticias: se amplió la búsqueda ({len(noticias)} noticias).")
 
+    enlaces = [n.enlace for _, n in noticias]
+    notas = guion.notas_html(noticias)
+    if programa is not None:
+        segmentos = analisis.armar(programa, cfg["titulo"], cfg.get("autor", cfg["titulo"]), ahora)
+        noticias, enlaces, notas = programa.piezas, analisis.enlaces(programa), analisis.notas_html(programa)
     if not noticias and not args.dry_run:
         print("No hay noticias nuevas: hoy no se arma episodio.")
         return 0
@@ -102,8 +120,8 @@ def main(argv: list[str] | None = None) -> int:
         for seg in segmentos:
             print(f"[{seg.idioma}] {seg.texto}")
         caracteres = sum(len(s.texto) for s in segmentos)
-        es = sum(1 for f, _ in noticias if f.idioma == "es")
-        print(f"\n{es} noticias en español y {len(noticias) - es} en inglés, {caracteres} caracteres "
+        modo = f"con IA ({', '.join(sorted(programa.modelos))})" if programa else "sin IA"
+        print(f"\n{len(noticias)} noticias {modo}, {caracteres} caracteres "
               f"(~{caracteres // cfg['caracteres_por_minuto']} min de audio)")
         return 0
 
@@ -117,13 +135,13 @@ def main(argv: list[str] | None = None) -> int:
         "archivo": f"episodios/{dia}.mp3",
         "bytes": len(audio),
         "segundos": voz.duracion_segundos(len(audio)),
-        "notas": guion.notas_html(noticias),
+        "notas": notas,
         "vtt": f"episodios/{dia}.vtt",
     }
     args.salida.mkdir(parents=True, exist_ok=True)
     podcast.guardar_transcripcion(args.salida, dia, tramos)
     episodios = podcast.agregar_episodio(args.salida, audio, episodio, cfg["episodios_guardados"])
-    podcast.guardar_vistos(args.salida, vistos, [n.enlace for _, n in noticias], ahora)
+    podcast.guardar_vistos(args.salida, vistos, enlaces, ahora)
     podcast.escribir_feed(args.salida, episodios, cfg, args.base_url)
     podcast.escribir_pagina(args.salida, episodios, cfg)
     avisar_github(True)

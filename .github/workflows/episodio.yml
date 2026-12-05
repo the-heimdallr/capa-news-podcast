@@ -44,6 +44,9 @@ jobs:
           fi
       - name: Armar el episodio
         id: armar
+        env:  # claves de IA (secretos del repo); si faltan, sale con la lectura de las fuentes
+          RADIO_GROQ_API_KEY: ${{ secrets.RADIO_GROQ_API_KEY }}
+          RADIO_NVIDIA_API_KEY: ${{ secrets.RADIO_NVIDIA_API_KEY }}
         run: python -m radio --salida publico --base-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}" ${{ inputs.forzar && '--forzar' || '' }}
       - name: Publicar en gh-pages
         if: steps.armar.outputs.nuevo == 'true'

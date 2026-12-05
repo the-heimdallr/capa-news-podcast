@@ -23,12 +23,26 @@ voz_en = "en-US-AriaNeural"
 velocidad_es = "+0%"
 velocidad_en = "-10%"          # más lento para entender mejor; "+0%" es la velocidad normal
 minutos = 32                   # duración buscada (si las fuentes traen poco, sale más corto)
-proporcion_en = 0.7            # parte del episodio en inglés (0.5 = mitad y mitad; lo que sobra pasa al otro idioma)
+proporcion_en = 0.3            # sin IA: parte del episodio en inglés (0.5 = mitad y mitad; lo que sobra pasa al otro idioma)
 caracteres_por_minuto = 850    # medido: 30.196 caracteres dieron 35 min 54 s con el inglés al -10%
 horas = 36                     # noticias publicadas en las últimas N horas
 max_por_fuente = 2
 max_caracteres_resumen = 700   # cuánto se lee de cada noticia (unos 40 segundos)
 episodios_guardados = 7        # los más viejos se borran del sitio
+
+# Capa 8 con IA: elige las noticias, las resume con palabras propias y analiza las más
+# fuertes con la mirada de Javier. Si no hay clave o la IA falla, el episodio sale como
+# antes (lectura de las fuentes). Las claves van en secretos de GitHub, nunca acá.
+[ia]
+noticias = 22               # cuántas noticias resume
+comentarios = 3             # cuántas analiza
+caracteres_resumen = 650
+caracteres_analisis = 1400
+caracteres_ingles = 700     # la noticia del día en inglés, al final
+proveedores = [
+  { nombre = "Groq", url = "https://api.groq.com/openai/v1/chat/completions", clave = "RADIO_GROQ_API_KEY", modelos = ["openai/gpt-oss-120b", "llama-3.3-70b-versatile", "openai/gpt-oss-20b"] },
+  { nombre = "NVIDIA", url = "https://integrate.api.nvidia.com/v1/chat/completions", clave = "RADIO_NVIDIA_API_KEY", modelos = ["meta/llama-3.3-70b-instruct"] },
+]
 
 [[seccion]]
 nombre = "Inteligencia artificial"

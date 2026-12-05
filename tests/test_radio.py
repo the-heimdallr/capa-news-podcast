@@ -10,7 +10,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from radio import __main__ as principal
-from radio import feeds, guion, podcast, voz
+from radio import analisis, feeds, guion, podcast, voz
 
 RSS = b"""<?xml version="1.0"?><rss version="2.0"><channel><title>X</title>
 <item><title><![CDATA[Sale Python 3.15]]></title><link>https://a/1</link>
@@ -234,6 +234,72 @@ class PodcastTest(unittest.TestCase):
             podcast.guardar_vistos(carpeta, {"viejo": "2026-11-01", "reciente": "2026-11-20"}, ["nuevo"], hoy)
             vistos = json.loads((carpeta / "vistos.json").read_text())
             self.assertEqual(vistos, {"reciente": "2026-11-20", "nuevo": "2026-11-21"})
+
+
+def fuente_de(nombre: str, seccion: str, idioma: str = "es") -> guion.Fuente:
+    return guion.Fuente(nombre, "u", idioma, seccion, seccion, 2, 36)
+
+
+class AnalisisTest(unittest.TestCase):
+    CFG = {"noticias": 2, "comentarios": 1, "caracteres_resumen": 400,
+           "proveedores": [{"nombre": "Falsa", "url": "u", "clave": "CLAVE_FALSA", "modelos": ["m"]}]}
+
+    def cola(self):
+        return [(fuente_de("Segu-Info", "Ciberdefensa"),
+                 [noticia("Filtran 3 millones de datos", "https://a/1", texto="Un ataque expuso 3 millones de registros.")]),
+                (fuente_de("The Record", "Ciberdefensa", "en"),
+                 [noticia("Agency warns of new malware", "https://b/1", texto="The agency published 2 advisories.")]),
+                (fuente_de("El País", "Poder y tecnología"),
+                 [noticia("La UE regula la IA", "https://c/1", texto="El reglamento entra en vigor en 2027.")])]
+
+    def respuestas(self, _cfg, sistema, usuario, max_tokens, usados):
+        usados.add("Falsa m")
+        if "candidatas" in usuario:
+            return '```json\n{"noticias": [0, 1], "analizar": [0], "ingles": 1}\n```'
+        if "análisis de Capa 8" in usuario:
+            return "En Capa 8 vemos que 3 millones de registros expuestos son un problema político. " * 4
+        if "News from" in usuario:
+            return '{"title": "A new malware warning", "summary": "The agency published 2 advisories."}'
+        if "Filtran" in usuario:
+            return '{"titulo": "Filtración masiva", "resumen": "Un ataque expuso 3 millones de registros."}'
+        return '{"titulo": "Aviso por malware", "resumen": "La agencia publicó 99 avisos."}'  # 99 es inventado
+
+    def test_sin_clave_no_usa_ia(self):
+        with unittest.mock.patch.dict("os.environ", {}, clear=True):
+            self.assertIsNone(analisis.preparar(self.CFG, self.cola()))
+
+    def test_programa_completo_y_controles(self):
+        with unittest.mock.patch.dict("os.environ", {"CLAVE_FALSA": "x"}), \
+             unittest.mock.patch.object(analisis, "preguntar", side_effect=self.respuestas):
+            programa = analisis.preparar(self.CFG, self.cola())
+        # la segunda noticia se descarta: su resumen trae un número que no está en la fuente
+        self.assertEqual([p.titulo for p in programa.piezas], ["Filtración masiva"])
+        self.assertIn("3 millones", programa.piezas[0].analisis)
+        self.assertEqual(programa.titulo_en, "A new malware warning")
+        segmentos = analisis.armar(programa, "Capa 8", "Javier Velazquez", AHORA)
+        textos = [s.texto for s in segmentos]
+        self.assertIn("Según Segu-Info: Filtración masiva.", textos)
+        self.assertIn("El análisis de Capa 8.", textos)
+        self.assertTrue(any("inteligencia artificial" in t and "Javier Velazquez" in t for t in textos))
+        self.assertEqual([s.idioma for s in segmentos if s.idioma == "en"], ["en", "en"])  # solo el bloque final
+        notas = analisis.notas_html(programa)
+        self.assertIn("https://a/1", notas)
+        self.assertIn("generados con inteligencia artificial", notas)
+        self.assertEqual(analisis.enlaces(programa), ["https://a/1", "https://b/1"])
+
+    def test_si_la_ia_no_responde_vuelve_none(self):
+        def falla(*_):
+            raise analisis.SinIA()
+        with unittest.mock.patch.dict("os.environ", {"CLAVE_FALSA": "x"}), \
+             unittest.mock.patch.object(analisis, "preguntar", side_effect=falla):
+            self.assertIsNone(analisis.preparar(self.CFG, self.cola()))
+
+    def test_numeros_inventados_y_json(self):
+        self.assertEqual(analisis.numeros_inventados("Hubo 1.500 casos y 20 %", "hubo 1500 casos"), {"20"})
+        self.assertEqual(analisis.numeros_inventados("En Capa 8", "nada", analisis.PERMITIDOS), set())
+        self.assertEqual(analisis.leer_json('Claro: {"a": 1} listo'), {"a": 1})
+        with self.assertRaises(ValueError):
+            analisis.leer_json("sin json")
 
 
 class MainTest(unittest.TestCase):

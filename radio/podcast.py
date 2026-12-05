@@ -7,7 +7,7 @@ Estructura de `publico/` (es lo que se sube a la rama gh-pages):
     episodios.json   lista de episodios, del más nuevo al más viejo
     vistos.json      enlaces ya leídos (para no repetir), con su fecha
     feed.xml         el feed de podcast que se agrega en AntennaPod
-    index.html       página con la lista de episodios
+    index.html, archivo.html, blog/, contenido/, estilo.css   el blog (ver blog.py)
     escuchar.html    página para escuchar y leer a la vez: marca cada palabra mientras suena y comparte
     manifest.webmanifest, sw.js, icono-*.png   para instalarlo como app en el celular (PWA)
 """
@@ -21,6 +21,7 @@ from html import escape
 from pathlib import Path
 from xml.sax.saxutils import escape as xml_escape
 
+from . import blog
 from .voz import Tramo, fichas
 
 DIAS_VISTOS = 10
@@ -130,7 +131,7 @@ def escribir_feed(carpeta: Path, episodios: list[dict], cfg: dict, base_url: str
         transcripcion = ""
         if e.get("vtt"):
             transcripcion = (f'\n      <podcast:transcript url="{xml_escape(f"{base}/{e['vtt']}")}" type="text/vtt"/>'
-                             f'\n      <link>{xml_escape(f"{base}/escuchar.html?e={e['id'][-10:]}")}</link>')
+                             f'\n      <link>{xml_escape(f"{base}/blog/{e['id'][-10:]}.html")}</link>')
         items.append(f"""    <item>
       <title>{xml_escape(e["titulo"])}</title>
       <description><![CDATA[{e["notas"]}]]></description>
@@ -164,20 +165,6 @@ MANIFIESTO = {"lang": "es", "start_url": "./", "scope": "./", "display": "standa
               "icons": [{"src": f"icono-{n}.png", "sizes": f"{n}x{n}", "type": "image/png", "purpose": "any maskable"}
                         for n in (192, 512)]}
 ARCHIVOS_APP = ("sw.js", "icono-192.png", "icono-512.png", "portada.png")
-CABECERA = """<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111827">
-<link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-192.png">"""
-
-# Botón "Instalar la app": aparece solo cuando Chrome ofrece instalarla.
-INSTALAR = """<p><button id="instalar" hidden>📲 Instalar la app en el celular</button></p>
-<script>
-let pedido = null;
-const boton = document.getElementById("instalar");
-addEventListener("beforeinstallprompt", e => { e.preventDefault(); pedido = e; boton.hidden = false; });
-boton.onclick = async () => { boton.hidden = true; pedido.prompt(); pedido = null; };
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
-</script>"""
-
-
 def escribir_app(carpeta: Path, cfg: dict) -> None:
     """Archivos para instalar el sitio como app en el celular (PWA): manifiesto, íconos y service worker."""
     manifiesto = {"name": cfg["titulo"], "short_name": cfg["titulo"], "description": cfg["descripcion"], **MANIFIESTO}
@@ -187,28 +174,9 @@ def escribir_app(carpeta: Path, cfg: dict) -> None:
         (carpeta / nombre).write_bytes(app.joinpath(nombre).read_bytes())
 
 
-def escribir_pagina(carpeta: Path, episodios: list[dict], cfg: dict) -> None:
-    bloques = "".join(
-        f'<article><h2>{escape(e["titulo"])}</h2>'
-        + (f'<p><a class="leer" href="escuchar.html?e={escape(e["id"][-10:])}">📖 Escuchar leyendo y compartir</a></p>'
-           if e.get("vtt") else f'<audio controls preload="none" src="{escape(e["archivo"])}"></audio>')
-        + f'{e["notas"]}</article>'
-        for e in episodios
-    )
-    pagina = f"""<!doctype html>
-<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{escape(cfg["titulo"])}</title>
-<link rel="alternate" type="application/rss+xml" href="feed.xml">
-{CABECERA}
-<style>:root{{color-scheme:dark}}body{{font-family:system-ui,sans-serif;max-width:46rem;margin:auto;padding:1rem;line-height:1.5;
-background:#111827;color:#e5e7eb}}a{{color:#60a5fa}}button{{font:inherit;padding:.4rem .8rem}}
-audio{{width:100%}}.leer{{font-size:1.2rem}}article{{border-top:1px solid #fff2;padding:.5rem 0}}li{{margin:.2rem 0}}</style></head>
-<body><h1>{escape(cfg["titulo"])}</h1><p>{escape(cfg["descripcion"])}</p>
-{INSTALAR}
-<p>Para escucharlo como podcast, agregá <a href="feed.xml">feed.xml</a> en AntennaPod.</p>
-{bloques}</body></html>
-"""
-    (carpeta / "index.html").write_text(pagina, encoding="utf-8")
+def escribir_pagina(carpeta: Path, episodios: list[dict], cfg: dict, base_url: str = "") -> None:
+    """El blog (portada, entradas y archivo), la página de escuchar leyendo y la app."""
+    blog.escribir(carpeta, cfg, base_url)
     plantilla = resources.files("radio").joinpath("escuchar.html").read_text(encoding="utf-8")
     (carpeta / "escuchar.html").write_text(plantilla.replace("{{TITULO}}", escape(cfg["titulo"])), encoding="utf-8")
     escribir_app(carpeta, cfg)

@@ -17,7 +17,7 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from . import analisis, feeds, guion, podcast, voz
+from . import analisis, blog, feeds, guion, podcast, voz
 
 try:  # en la PC las claves están en secrets.env; en GitHub llegan como secretos
     from dotenv import load_dotenv
@@ -110,9 +110,14 @@ def main(argv: list[str] | None = None) -> int:
 
     enlaces = [n.enlace for _, n in noticias]
     notas = guion.notas_html(noticias)
+    # sin IA, el blog guarda solo títulos y enlaces: el texto de las fuentes no es nuestro
+    contenido = {"piezas": [{"seccion": f.seccion, "fuente": f.nombre, "titulo": n.titulo, "titulo_original": n.titulo,
+                             "enlace": n.enlace, "resumen": "", "analisis": ""} for f, n in noticias],
+                 "ingles": None, "modelos": []}
     if programa is not None:
         segmentos = analisis.armar(programa, cfg["titulo"], cfg.get("autor", cfg["titulo"]), ahora)
         noticias, enlaces, notas = programa.piezas, analisis.enlaces(programa), analisis.notas_html(programa)
+        contenido = analisis.contenido(programa)
     if not noticias and not args.dry_run:
         print("No hay noticias nuevas: hoy no se arma episodio.")
         return 0
@@ -140,10 +145,11 @@ def main(argv: list[str] | None = None) -> int:
     }
     args.salida.mkdir(parents=True, exist_ok=True)
     podcast.guardar_transcripcion(args.salida, dia, tramos)
+    blog.guardar_contenido(args.salida, dia, contenido)
     episodios = podcast.agregar_episodio(args.salida, audio, episodio, cfg["episodios_guardados"])
     podcast.guardar_vistos(args.salida, vistos, enlaces, ahora)
     podcast.escribir_feed(args.salida, episodios, cfg, args.base_url)
-    podcast.escribir_pagina(args.salida, episodios, cfg)
+    podcast.escribir_pagina(args.salida, episodios, cfg, args.base_url)
     avisar_github(True)
     print(f"Episodio {episodio['archivo']}: {len(noticias)} noticias, "
           f"{episodio['segundos'] // 60} min {episodio['segundos'] % 60} s, {len(audio) / 1e6:.1f} MB")

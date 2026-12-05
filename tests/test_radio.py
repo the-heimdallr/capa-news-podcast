@@ -10,7 +10,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from radio import __main__ as principal
-from radio import analisis, feeds, guion, podcast, voz
+from radio import analisis, blog, feeds, guion, podcast, voz
 
 RSS = b"""<?xml version="1.0"?><rss version="2.0"><channel><title>X</title>
 <item><title><![CDATA[Sale Python 3.15]]></title><link>https://a/1</link>
@@ -219,7 +219,6 @@ class PodcastTest(unittest.TestCase):
             self.assertEqual(item.find("{https://podcastindex.org/namespace/1.0}transcript").get("url"),
                              "https://x.github.io/radio/episodios/2026-11-04.vtt")
             podcast.escribir_pagina(carpeta, episodios, cfg)
-            self.assertIn("escuchar.html?e=2026-11-04", (carpeta / "index.html").read_text())
             self.assertIn("Radio &amp; Co", (carpeta / "escuchar.html").read_text())
             manifiesto = json.loads((carpeta / "manifest.webmanifest").read_text())  # app instalable
             self.assertEqual(manifiesto["name"], "Radio & Co")
@@ -228,6 +227,7 @@ class PodcastTest(unittest.TestCase):
                 self.assertTrue((carpeta / nombre).stat().st_size > 0, nombre)
             self.assertTrue((carpeta / "icono-512.png").read_bytes().startswith(b"\x89PNG"))
             self.assertIn('rel="manifest"', (carpeta / "index.html").read_text())
+            self.assertIn("blog/2026-11-04.html", ET.parse(carpeta / "feed.xml").getroot().find("channel/item/link").text)
             self.assertIn("navigator.share", (carpeta / "escuchar.html").read_text())
 
             hoy = datetime(2026, 11, 21)
@@ -300,6 +300,44 @@ class AnalisisTest(unittest.TestCase):
         self.assertEqual(analisis.leer_json('Claro: {"a": 1} listo'), {"a": 1})
         with self.assertRaises(ValueError):
             analisis.leer_json("sin json")
+
+
+class BlogTest(unittest.TestCase):
+    CFG = {"titulo": "Capa 8", "descripcion": "Tecnología & poder", "autor": "Javier Velazquez"}
+
+    def test_historial_entradas_archivo_y_portada(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            carpeta = Path(tmp)
+            pieza = {"seccion": "Ciberdefensa", "fuente": "Segu-Info", "titulo": "Filtración <masiva>",
+                     "titulo_original": "Filtran datos", "enlace": "https://a/1", "resumen": "Un ataque.",
+                     "analisis": "En Capa 8 vemos un riesgo."}
+            blog.guardar_contenido(carpeta, "2026-11-30", {"piezas": [pieza], "ingles": None, "modelos": []})
+            blog.guardar_contenido(carpeta, "2026-12-05", {"piezas": [{**pieza, "analisis": ""}], "modelos": [],
+                                   "ingles": {"fuente": "The Verge", "titulo": "Story", "resumen": "Simple text.",
+                                              "enlace": "https://v/1", "titulo_original": "Orig"}})
+            (carpeta / "episodios").mkdir()
+            (carpeta / "episodios/2026-12-05.mp3").write_bytes(b"x")  # solo el último tiene audio
+            # un episodio de antes del blog: se rellena con los títulos de sus notas
+            notas = '<ul><li>Linux · MuyLinux: <a href="https://m/1">Sale el kernel &amp; más</a></li></ul>'
+            (carpeta / "episodios.json").write_text(json.dumps([{"archivo": "episodios/2026-11-20.mp3", "notas": notas}]))
+            blog.escribir(carpeta, self.CFG, "https://x.github.io/capa8/")
+
+            vieja = (carpeta / "blog/2026-11-30.html").read_text()
+            self.assertIn("Filtración &lt;masiva&gt;", vieja)  # escapado
+            self.assertIn("El análisis de Capa 8.", vieja)
+            self.assertIn("ya no está disponible", vieja)
+            self.assertIn('og:url" content="https://x.github.io/capa8/blog/2026-11-30.html"', vieja)
+            nueva = (carpeta / "blog/2026-12-05.html").read_text()
+            self.assertIn('src="../episodios/2026-12-05.mp3"', nueva)
+            self.assertIn('lang="en"', nueva)
+            self.assertIn("Sale el kernel &amp; más", (carpeta / "blog/2026-11-20.html").read_text())
+            portada = (carpeta / "index.html").read_text()
+            self.assertIn("Último episodio · Sábado 5 de diciembre de 2026", portada)
+            self.assertIn("beforeinstallprompt", portada)
+            archivo = (carpeta / "archivo.html").read_text()
+            self.assertEqual([m for m in ("Diciembre de 2026", "Noviembre de 2026") if m in archivo],
+                             ["Diciembre de 2026", "Noviembre de 2026"])
+            self.assertEqual(len(blog.cargar_historial(carpeta)), 3)
 
 
 class MainTest(unittest.TestCase):

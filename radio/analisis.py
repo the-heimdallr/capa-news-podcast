@@ -313,6 +313,17 @@ def notas_html(programa: Programa) -> str:
             "a partir de las fuentes citadas. Las noticias pertenecen a sus medios.</small></p>")
 
 
+def contenido(programa: Programa) -> dict:
+    """Lo que dijo el episodio, para el blog (blog.guardar_contenido)."""
+    piezas = [{"seccion": p.fuente.seccion, "fuente": p.fuente.nombre, "titulo": p.titulo, "titulo_original": p.noticia.titulo,
+               "enlace": p.noticia.enlace, "resumen": p.resumen, "analisis": p.analisis} for p in programa.piezas]
+    ingles = None
+    if programa.ingles:
+        ingles = {"fuente": programa.ingles.fuente.nombre, "titulo": programa.titulo_en, "resumen": programa.resumen_en,
+                  "enlace": programa.ingles.noticia.enlace, "titulo_original": programa.ingles.noticia.titulo}
+    return {"piezas": piezas, "ingles": ingles, "modelos": sorted(programa.modelos)}
+
+
 def enlaces(programa: Programa) -> list[str]:
     """Las noticias ya usadas, para no repetirlas mañana."""
     lista = [p.noticia.enlace for p in programa.piezas]

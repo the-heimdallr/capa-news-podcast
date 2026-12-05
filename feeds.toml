@@ -20,7 +20,7 @@ portada = "portada.png"        # 3000x3000, radio/app/portada.png
 idioma = "es"
 voz_es = "es-AR-ElenaNeural"   # siempre voces de mujer
 voz_en = "en-US-AriaNeural"
-velocidad_es = "+0%"
+velocidad_es = "+5%"          # un poco más ágil (marca/MARCA.md)
 velocidad_en = "-10%"          # más lento para entender mejor; "+0%" es la velocidad normal
 minutos = 32                   # duración buscada (si las fuentes traen poco, sale más corto)
 proporcion_en = 0.3            # sin IA: parte del episodio en inglés (0.5 = mitad y mitad; lo que sobra pasa al otro idioma)

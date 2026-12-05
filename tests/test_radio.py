@@ -252,7 +252,7 @@ class AnalisisTest(unittest.TestCase):
                 (fuente_de("El País", "Poder y tecnología"),
                  [noticia("La UE regula la IA", "https://c/1", texto="El reglamento entra en vigor en 2027.")])]
 
-    def respuestas(self, _cfg, sistema, usuario, max_tokens, usados):
+    def respuestas(self, _cfg, sistema, usuario, max_tokens, usados, temperatura=0.4):
         usados.add("Falsa m")
         if "candidatas" in usuario:
             return '```json\n{"noticias": [0, 1], "analizar": [0], "ingles": 1}\n```'

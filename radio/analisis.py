@@ -37,13 +37,24 @@ Escribís con la mirada de Javier Velazquez: programador, especialista en ciberd
 Tu análisis cruza tres capas: la técnica (cómo funciona y qué cambia para quienes programan o usan la tecnología),
 la de seguridad (riesgos, amenazas y cómo defenderse) y la política (quién gana o pierde poder, regulación,
 soberanía y geopolítica).
+Tono (ver marca/MARCA.md): informado, directo y con ironía para el humo; serio con los datos y con las víctimas.
+- Desconfiá del marketing: "revolucionario", "histórico" o "cambia todo" merecen una ironía seca, no un aplauso.
+  La ironía apunta a promesas, exageraciones y contradicciones de empresas y gobiernos, nunca a personas por lo que son.
+- Hablale a quien escucha de vos, como a un par que entiende; explicá una sigla la primera vez, sin subestimar.
+- Arrancá por lo importante. Alterná una oración que explica con una corta que pega.
+- Separá lo que se sabe de lo que alguien dice. Se vale la autocrítica con el propio gremio.
+- Cerrá con un remate: una idea filosa o una pregunta que quede picando.
+- No imites a ningún locutor ni persona real, ni uses frases o muletillas conocidas de nadie.
+- Las tres capas se notan sin anunciarlas: no arranques párrafos con "Técnicamente", "En el plano de seguridad" ni "Políticamente".
+- No inventes experiencia propia, clientes, casos ni anécdotas: Capa 8 es un podcast, no una empresa.
 Reglas:
 - Usá solo los hechos del texto de la noticia. No agregues cifras, fechas, nombres ni datos que no estén.
 - Si algo no se sabe, decilo. No especules como si fuera un hecho.
-- No acuses a personas ni afirmes delitos que la noticia no confirma.
+- No acuses a personas ni afirmes delitos que la noticia no confirma. Nunca ironices sobre las víctimas.
+- Los datos no se ironizan: cifras, fechas y hechos van exactos.
 - No tomes partido por partidos ni dirigentes políticos: analizá intereses, riesgos y consecuencias.
 - Escribí para ser escuchado: oraciones cortas, sin listas, sin markdown, sin emojis.
-- Español rioplatense neutro (vos), sin lunfardo."""
+- Español rioplatense neutro (vos), sin lunfardo, sin insultos ni malas palabras."""
 
 
 class SinIA(Exception):
@@ -86,12 +97,13 @@ def _post(url: str, clave: str, cuerpo: dict) -> dict:
         return json.loads(respuesta.read())
 
 
-def preguntar(cfg_ia: dict, sistema: str, usuario: str, max_tokens: int, usados: set[str]) -> str:
+def preguntar(cfg_ia: dict, sistema: str, usuario: str, max_tokens: int, usados: set[str],
+              temperatura: float = 0.4) -> str:
     """Prueba cada proveedor y modelo en orden; si uno pide esperar (429), espera y reintenta."""
     for proveedor in _proveedores(cfg_ia):
         clave = os.environ[proveedor["clave"]]
         for modelo in proveedor["modelos"]:
-            cuerpo = {"model": modelo, "max_tokens": max_tokens, "temperature": 0.4,
+            cuerpo = {"model": modelo, "max_tokens": max_tokens, "temperature": temperatura,
                       "messages": [{"role": "system", "content": sistema}, {"role": "user", "content": usuario}]}
             if modelo.startswith("openai/gpt-oss"):
                 cuerpo["reasoning_effort"] = "low"  # razona poco: gasta menos cupo
@@ -207,14 +219,27 @@ def resumir(cfg_ia: dict, pieza: Pieza, usados: set[str]) -> bool:
     return True
 
 
+# Ejemplo del estilo buscado (caso inventado: enseña el tono, no los datos).
+EJEMPLO_ANALISIS = """Otra vez una aplicación de turnos médicos que guardaba los datos de los pacientes en un servidor abierto. \
+No hizo falta ningún hacker de película: alcanzaba con saber la dirección. El problema no es el código, es la costumbre \
+de lanzar rápido y asegurar después, si sobra tiempo. Y nunca sobra. Para quien programa, la lección es aburrida pero \
+efectiva: lo que no tiene contraseña es público. Para quien se atendió en esa clínica, el riesgo es concreto: con esos \
+datos se arman estafas a medida. Y del lado del Estado, la pregunta incómoda: si contrata estos sistemas, ¿quién los \
+revisa antes de que lleguen a la gente? Porque la capa 8 no falla sola: alguien decide no mirar."""
+
+
 def analizar(cfg_ia: dict, pieza: Pieza, usados: set[str]) -> bool:
     original = f"{pieza.noticia.titulo}\n{texto_de(pieza.noticia)}"
-    pedido = (f"Noticia de {pieza.fuente.nombre}:\n{original}\n\n"
-              f"Escribí el análisis de Capa 8 sobre esta noticia: entre 120 y 200 palabras, en primera persona del plural (como el equipo de Capa 8), "
-              f"cruzando la capa técnica, la de seguridad y la política solo donde aporten. Cerrá con una idea o una "
-              "pregunta para quien escucha. Respondé solo con el texto del análisis.")
+    pedido = (f"Así suena un análisis de Capa 8 (es un caso inventado: copiá el estilo, no los datos):\n"
+              f"{EJEMPLO_ANALISIS}\n\n"
+              f"Noticia de {pieza.fuente.nombre}:\n{original}\n\n"
+              f"Escribí el análisis de Capa 8 sobre esta noticia, con ese estilo: entre 120 y 200 palabras, cruzando "
+              f"lo técnico, la seguridad y el poder solo donde aporten y sin anunciar cada capa. No empieces con "
+              f"\"En Capa 8\". Usá solo hechos de la noticia: no agregues detalles técnicos que no dice. Cerrá con un "
+              "remate o una pregunta para quien escucha. Respondé solo con el texto del análisis.")
     try:
-        texto = _limpio(preguntar(cfg_ia, PERSONA, pedido, 1500, usados), cfg_ia.get("caracteres_analisis", 1400))
+        texto = _limpio(preguntar(cfg_ia, PERSONA, pedido, 1500, usados, temperatura=0.7),
+                        cfg_ia.get("caracteres_analisis", 1400))
     except SinIA:
         return False
     if len(texto) < 200 or numeros_inventados(texto, original, PERMITIDOS):
@@ -276,9 +301,9 @@ def preparar(cfg_ia: dict, cola: list[tuple[Fuente, list[Noticia]]]) -> Programa
 
 def armar(programa: Programa, titulo_radio: str, autor: str, dia: datetime) -> list[Segmento]:
     analizadas = sum(1 for p in programa.piezas if p.analisis)
-    segmentos = [Segmento("es", f"Hola. Esto es {titulo_radio}: tecnología, ciberdefensa y poder. "
-                                f"Hoy es {fecha_hablada(dia)}. Te traigo {len(programa.piezas)} noticias"
-                                + (f" y el análisis de las {analizadas} más fuertes." if analizadas else ".")),
+    segmentos = [Segmento("es", f"Hola, ¿qué tal? Esto es {titulo_radio}: tecnología, ciberdefensa y poder. "
+                                f"Hoy es {fecha_hablada(dia)}. Vienen {len(programa.piezas)} noticias"
+                                + (f" y el análisis de las {analizadas} que más pesan." if analizadas else ".")),
                  Segmento("es", f"Los resúmenes y el análisis están hechos con inteligencia artificial a partir de "
                                 f"las noticias, con la mirada de {autor}. Las fuentes están en las notas del episodio.")]
     seccion = None
@@ -295,7 +320,8 @@ def armar(programa: Programa, titulo_radio: str, autor: str, dia: datetime) -> l
         segmentos.append(Segmento("es", "Y para practicar, la noticia del día en inglés.", "seccion"))
         segmentos.append(Segmento("en", oracion(f"From {programa.ingles.fuente.nombre}: {programa.titulo_en}"), "titulo"))
         segmentos.append(Segmento("en", programa.resumen_en))
-    segmentos.append(Segmento("es", f"Eso es todo por hoy en {titulo_radio}. Si te sirvió, compartilo. Hasta mañana."))
+    segmentos.append(Segmento("es", f"Eso fue {titulo_radio}. Si te sirvió, compartilo con alguien que lo necesite. "
+                                    "Mañana, más."))
     return segmentos
 
 

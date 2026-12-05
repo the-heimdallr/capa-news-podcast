@@ -65,6 +65,33 @@ fuentes = [
 ]
 
 [[seccion]]
+nombre = "Ciberdefensa"
+nombre_en = "Cyber defense"
+fuentes = [
+  { nombre = "Segu-Info", url = "https://blog.segu-info.com.ar/feeds/posts/default", idioma = "es", max = 3 },
+  { nombre = "Infobae", url = "https://www.infobae.com/arc/outboundfeeds/rss/category/tecno/", idioma = "es", max = 2, filtro = ["ciberseguridad", "ciberataque", "ciberataques", "hackeo", "hackers", "hacker", "malware", "ransomware", "phishing", "estafa", "estafas", "vulnerabilidad", "filtración", "espionaje", "ciberdefensa"] },
+  { nombre = "Kaspersky", url = "https://www.kaspersky.es/blog/feed/", idioma = "es", max = 1, horas = 72 },
+  { nombre = "INCIBE", url = "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/feed", idioma = "es", max = 1, horas = 72 },
+  { nombre = "BleepingComputer", url = "https://www.bleepingcomputer.com/feed/", idioma = "en", max = 3 },
+  { nombre = "The Record", url = "https://therecord.media/feed", idioma = "en", max = 2 },
+  { nombre = "The Hacker News", url = "https://feeds.feedburner.com/TheHackersNews", idioma = "en", max = 2 },
+  { nombre = "Dark Reading", url = "https://www.darkreading.com/rss.xml", idioma = "en", max = 1 },
+  { nombre = "CISA", url = "https://www.cisa.gov/cybersecurity-advisories/all.xml", idioma = "en", max = 1, horas = 72 },
+  { nombre = "Krebs on Security", url = "https://krebsonsecurity.com/feed/", idioma = "en", max = 1, horas = 168 },
+]
+
+[[seccion]]
+nombre = "Poder y tecnología"
+nombre_en = "Power and technology"
+fuentes = [
+  { nombre = "El País", url = "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada", idioma = "es", max = 2, horas = 72 },
+  { nombre = "elDiario.es", url = "https://www.eldiario.es/rss/tecnologia/", idioma = "es", max = 2, horas = 72 },
+  { nombre = "Infobae", url = "https://www.infobae.com/arc/outboundfeeds/rss/category/tecno/", idioma = "es", max = 2, filtro = ["regulación", "ley", "gobierno", "gobiernos", "congreso", "senado", "unión europea", "china", "estados unidos", "soberanía", "elecciones", "censura", "privacidad", "datos personales", "aranceles", "sanciones", "geopolítica"] },
+  { nombre = "EFF", url = "https://www.eff.org/rss/updates.xml", idioma = "en", max = 1, horas = 72 },
+  { nombre = "Rest of World", url = "https://restofworld.org/feed/latest", idioma = "en", max = 1, horas = 168 },
+]
+
+[[seccion]]
 nombre = "Programación"
 nombre_en = "Programming"
 fuentes = [

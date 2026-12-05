@@ -12,9 +12,11 @@
 #   filtro = [...]   solo noticias con alguna de esas palabras (para fuentes generales)
 
 [radio]
-titulo = "Radio Tecno"
-descripcion = "Noticias de IA, Google, Microsoft, NVIDIA, programación, Python, Linux y repos de GitHub: primero en español y después en inglés, para practicar. Unos 30 minutos todas las mañanas. Sin IA: título y texto de cada fuente."
-autor = "Radio Tecno"
+titulo = "Capa 8"
+descripcion = "Tecnología, ciberdefensa y poder: noticias diarias de IA, programación, seguridad y la política detrás de la tecnología, con la mirada de un programador, especialista en ciberdefensa y politólogo. Al final, la noticia del día en inglés."
+autor = "Javier Velazquez"
+email = "javiervelazquez9@proton.me"   # público en el feed: Spotify lo usa para verificar al dueño
+portada = "portada.png"        # 3000x3000, radio/app/portada.png
 idioma = "es"
 voz_es = "es-AR-ElenaNeural"   # siempre voces de mujer
 voz_en = "en-US-AriaNeural"

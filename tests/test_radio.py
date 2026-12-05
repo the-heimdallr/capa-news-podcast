@@ -200,6 +200,13 @@ class PodcastTest(unittest.TestCase):
             self.assertEqual(items[0].find("enclosure").get("url"), "https://x.github.io/radio/episodios/2026-11-04.mp3")
             self.assertEqual(raiz.find("channel/title").text, "Radio & Co")
             self.assertIsNone(items[0].find("{https://podcastindex.org/namespace/1.0}transcript"))
+            itunes = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
+            self.assertIsNone(raiz.find(f"channel/{itunes}owner"))  # sin mail no hay dueño
+            podcast.escribir_feed(carpeta, episodios, {**cfg, "email": "a@b.c", "portada": "portada.png"},
+                                  "https://x.github.io/radio/")
+            canal = ET.parse(carpeta / "feed.xml").getroot().find("channel")
+            self.assertEqual(canal.find(f"{itunes}owner/{itunes}email").text, "a@b.c")
+            self.assertEqual(canal.find(f"{itunes}image").get("href"), "https://x.github.io/radio/portada.png")
 
             tramo = voz.Tramo("es", "texto", "Hola, mundo.", 0, 1500, [(100, "Hola"), (600, "mundo")])
             podcast.guardar_transcripcion(carpeta, "2026-11-04", [tramo])

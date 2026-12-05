@@ -109,6 +109,19 @@ def _duracion(segundos: int) -> str:
     return f"{segundos // 3600:02d}:{segundos % 3600 // 60:02d}:{segundos % 60:02d}"
 
 
+def _dueño_y_portada(cfg: dict, base: str) -> str:
+    """Datos que pide Spotify: la portada (1400 a 3000 px) y el dueño, con el mail para verificarlo."""
+    extra = ""
+    if cfg.get("portada"):
+        url = xml_escape(f"{base}/{cfg['portada']}")
+        extra += (f'\n    <itunes:image href="{url}"/>'
+                  f'\n    <image><url>{url}</url><title>{xml_escape(cfg["titulo"])}</title><link>{xml_escape(base)}/</link></image>')
+    if cfg.get("email"):
+        extra += (f'\n    <itunes:owner><itunes:name>{xml_escape(cfg.get("autor", cfg["titulo"]))}</itunes:name>'
+                  f'<itunes:email>{xml_escape(cfg["email"])}</itunes:email></itunes:owner>')
+    return extra
+
+
 def escribir_feed(carpeta: Path, episodios: list[dict], cfg: dict, base_url: str) -> None:
     base = base_url.rstrip("/")
     items = []
@@ -138,6 +151,7 @@ def escribir_feed(carpeta: Path, episodios: list[dict], cfg: dict, base_url: str
     <itunes:author>{xml_escape(cfg.get("autor", cfg["titulo"]))}</itunes:author>
     <itunes:explicit>false</itunes:explicit>
     <itunes:category text="Technology"/>
+    <itunes:category text="News"><itunes:category text="Tech News"/></itunes:category>{_dueño_y_portada(cfg, base)}
 {chr(10).join(items)}
   </channel>
 </rss>
@@ -149,7 +163,7 @@ MANIFIESTO = {"lang": "es", "start_url": "./", "scope": "./", "display": "standa
               "background_color": "#111827", "theme_color": "#111827",
               "icons": [{"src": f"icono-{n}.png", "sizes": f"{n}x{n}", "type": "image/png", "purpose": "any maskable"}
                         for n in (192, 512)]}
-ARCHIVOS_APP = ("sw.js", "icono-192.png", "icono-512.png")
+ARCHIVOS_APP = ("sw.js", "icono-192.png", "icono-512.png", "portada.png")
 CABECERA = """<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111827">
 <link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-192.png">"""
 

@@ -4,7 +4,6 @@
 
 | ID | Tarea | Responsable | Estado | Prioridad | Fecha | Detalle |
 |----|-------|-------------|--------|-----------|-------|---------|
-| T-013 | Aporte a 03_Perfil con el podcast | IA | pendiente | baja | - | Dejar en 03_Perfil/aportes/ el nombre, la bio y el enfoque del podcast (código, ciberdefensa y política) para sumarlo a los perfiles públicos. Nombre y bio ya definidos: Línea de Comando, tecnología, ciberdefensa y poder |
 | T-014 | Voz Piper antes de monetizar | IA | pendiente | baja | - | edge-tts no es para uso comercial. Cuando se vaya a cobrar, cambiar una sola vez en voz.py por Piper (voz de mujer es_AR daniela y una voz de mujer en inglés), revisando que la licencia de cada voz permita uso comercial |
 | T-017 | Publicar cada episodio en los 3 canales de Telegram | IA | bloqueado | alta | - | Código listo y probado en seco (radio/telegram.py, paso del workflow): cada canal recibe hasta 5 noticias de sus secciones, con la analizada primero, el audio y el link al blog. Falta solo T-018: el token y el @usuario de cada canal, que se cargan en [telegram] de feeds.toml |
 | T-018 | Bot de Telegram para los canales | Javier | pendiente | alta | - | 1) En Telegram, @BotFather, /newbot, nombre Línea de Comando. 2) Agregar el bot como administrador con permiso de publicar en los 3 canales. 3) gh secret set LINEA_TELEGRAM_TOKEN -R the-heimdallr/capa-news-podcast y pegar el token. 4) Pasarle a Claude el @usuario de cada canal (o el link si es privado). Bot nuevo, no el de Jarvis, para no mezclar |
@@ -17,6 +16,7 @@
 
 | ID | Tarea | Responsable | Cerrada |
 |----|-------|-------------|---------|
+| T-013 | Aporte a 03_Perfil (aportes/2026-12-06_linea-de-comando.md): qué es, habilidades, números, links, textos listos para LinkedIn y el portfolio | IA | 2026-12-06 |
 | T-023 | Control de datos inventados reforzado: cantidades en palabras (miles, millones, cientos, también en inglés) y un verificador con IA que revisa cada análisis contra la noticia; si encuentra un dato nuevo pide reescribirlo una vez y si no, sale sin análisis | IA | 2026-12-06 |
 | T-030 | Velocidades de 0.8× a 2× en escuchar leyendo, y la elegida se recuerda entre episodios | IA | 2026-12-06 |
 | T-029 | Botón Instalar la app: no hacía nada porque el estilo le pisaba el oculto y Chrome no había avisado. Ahora instala si Chrome está listo y si no muestra los pasos (iPhone, navegador de Telegram o WhatsApp, menú de Chrome) | IA | 2026-12-06 |

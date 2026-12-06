@@ -18,6 +18,7 @@
 
 | ID | Tarea | Responsable | Cerrada |
 |----|-------|-------------|---------|
+| T-029 | Botón Instalar la app: no hacía nada porque el estilo le pisaba el oculto y Chrome no había avisado. Ahora instala si Chrome está listo y si no muestra los pasos (iPhone, navegador de Telegram o WhatsApp, menú de Chrome) | IA | 2026-12-06 |
 | T-028 | Nombre nuevo: Línea de Comando (elegido por Javier). Logo de terminal con el cursor, portada, guía de marca, feed, audio, blog y app actualizados | IA | 2026-12-06 |
 | T-026 | Análisis de competencia en marca/COMPETENCIA.md: 7 Capa 8 en Spotify (uno es la marca comercial Capa8® de ciberseguridad), y diarios de ciberseguridad y de geopolítica en español. Nadie cruza código, ciberdefensa y poder a diario | IA | 2026-12-06 |
 | T-027 | Títulos de episodio con los temas analizados y capítulos con tiempos en la descripción (Spotify los muestra) | IA | 2026-12-06 |

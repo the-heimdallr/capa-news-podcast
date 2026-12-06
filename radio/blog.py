@@ -24,6 +24,8 @@ ENTRADAS_EN_PORTADA = 10
 
 ESTILO = """:root{color-scheme:dark;--fondo:#111827;--panel:#1f2937;--letra:#e5e7eb;--suave:#9ca3af;--marca:#ffd54a;--link:#60a5fa}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
+.aviso{color:var(--marca);font-size:1rem}
 body{margin:0;background:var(--fondo);color:var(--letra);font-family:system-ui,sans-serif;line-height:1.6;font-size:1.05rem}
 .ancho{max-width:46rem;margin:auto;padding:0 1rem}
 a{color:var(--link)}
@@ -57,18 +59,39 @@ INSTALAR = """<div class="panel" id="app">
 <h2>📲 La app de Línea de Comando</h2>
 <p>Instalala en el celular para escuchar cada mañana, leer el texto mientras suena y compartir el audio o el texto por WhatsApp.
 Es gratis, no ocupa casi lugar y no pide datos.</p>
-<p class="botones"><button id="instalar" hidden>Instalar la app</button>
+<p class="botones"><button id="instalar">Instalar la app</button>
 <a class="boton secundario" href="feed.xml">Feed del podcast (RSS)</a></p>
-<p class="fecha" id="como"><b>Android:</b> abrí esta página con Chrome y tocá «Instalar la app» (o menú ⋮ → Instalar app).
+<p class="fecha" id="ayuda"><b>Android:</b> abrí esta página en Chrome y tocá «Instalar la app» (o menú ⋮ → Instalar app).
 <b>iPhone:</b> abrila con Safari, tocá Compartir → «Agregar a pantalla de inicio».
 <b>Como podcast:</b> agregá el feed RSS en AntennaPod u otra app de podcasts.</p>
 </div>
 <script>
+// Chrome avisa (beforeinstallprompt) cuando la app se puede instalar: ahí el botón la instala directo.
+// Si no avisó (iPhone, navegador de Telegram o WhatsApp, Firefox, o ya instalada), el botón muestra los pasos.
 let pedido = null;
-const boton = document.getElementById("instalar");
-addEventListener("beforeinstallprompt", e => { e.preventDefault(); pedido = e; boton.hidden = false; });
-boton.onclick = async () => { boton.hidden = true; pedido.prompt(); pedido = null; };
-if (matchMedia("(display-mode: standalone)").matches) document.getElementById("app").hidden = true;  // ya es la app
+const panel = document.getElementById("app"), boton = document.getElementById("instalar"), ayuda = document.getElementById("ayuda");
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); pedido = e; });
+addEventListener("appinstalled", () => { panel.hidden = true; });
+if (matchMedia("(display-mode: standalone)").matches) panel.hidden = true;  // ya se abrió como app
+boton.onclick = async () => {
+  if (pedido) {
+    pedido.prompt();
+    const { outcome } = await pedido.userChoice;
+    pedido = null;
+    if (outcome === "accepted") panel.hidden = true;
+    return;
+  }
+  const ua = navigator.userAgent;
+  const dentroDeApp = /Telegram|WhatsApp|Instagram|FBAN|FBAV|; wv\\)/i.test(ua);
+  ayuda.className = "aviso";
+  if (/iPhone|iPad|iPod/i.test(ua)) {
+    ayuda.textContent = "En iPhone: abrí esta página en Safari, tocá el botón Compartir (el cuadrado con la flecha) y elegí «Agregar a pantalla de inicio».";
+  } else if (dentroDeApp) {
+    ayuda.textContent = "Estás en el navegador de otra app (Telegram, WhatsApp…), que no deja instalar. Tocá el menú ⋮ de arriba y elegí «Abrir en Chrome» (o en el navegador), y ahí tocá «Instalar la app» de nuevo.";
+  } else {
+    ayuda.textContent = "Tocá el menú ⋮ de Chrome (arriba a la derecha) y elegí «Instalar app» o «Agregar a la pantalla principal». Si ya la instalaste, buscala entre tus apps.";
+  }
+};
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 </script>"""
 

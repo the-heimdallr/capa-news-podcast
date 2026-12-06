@@ -1,15 +1,15 @@
-"""La carpeta pública del podcast: MP3, lista de episodios, feed RSS y una página simple.
+"""The podcast public folder: MP3, episode list, RSS feed and simple pages.
 
-Estructura de `publico/` (es lo que se sube a la rama gh-pages):
+Structure of `publico/` (what is uploaded to the gh-pages branch):
     episodios/AAAA-MM-DD.mp3
-    episodios/AAAA-MM-DD.json  transcripción con el tiempo de cada palabra (la usa escuchar.html)
-    episodios/AAAA-MM-DD.vtt   subtítulos (AntennaPod los muestra como transcripción)
-    episodios.json   lista de episodios, del más nuevo al más viejo
-    vistos.json      enlaces ya leídos (para no repetir), con su fecha
-    feed.xml         el feed de podcast que se agrega en AntennaPod
-    index.html, archivo.html, blog/, contenido/, estilo.css   el blog (ver blog.py)
-    escuchar.html    página para escuchar y leer a la vez: marca cada palabra mientras suena y comparte
-    manifest.webmanifest, sw.js, icono-*.png   para instalarlo como app en el celular (PWA)
+    episodios/AAAA-MM-DD.json  transcript with each word timestamp (used by escuchar.html)
+    episodios/AAAA-MM-DD.vtt   subtitles (AntennaPod shows them as a transcript)
+    episodios.json   episode list, newest to oldest
+    vistos.json      links already read (to avoid repeats), with their dates
+    feed.xml         podcast feed added to AntennaPod
+    index.html, archivo.html, blog/, contenido/, estilo.css   the blog (see blog.py)
+    escuchar.html    page to listen and read at the same time: highlights each word while it plays and enables sharing
+    manifest.webmanifest, sw.js, icono-*.png   files for installing it as a mobile app (PWA)
 """
 from __future__ import annotations
 
@@ -61,7 +61,7 @@ def hay_episodio(carpeta: Path, dia: str) -> bool:
 
 
 def agregar_episodio(carpeta: Path, audio: bytes, episodio: dict, guardar: int) -> list[dict]:
-    """Guarda el MP3, suma el episodio a la lista y borra los que pasan de `guardar`."""
+    """Saves the MP3, adds the episode to the list and removes entries beyond `guardar`."""
     (carpeta / "episodios").mkdir(parents=True, exist_ok=True)
     (carpeta / episodio["archivo"]).write_bytes(audio)
     episodios = [e for e in _leer_json(carpeta / "episodios.json", []) if e["id"] != episodio["id"]]
@@ -80,15 +80,15 @@ def _hora_capitulo(ms: int) -> str:
 
 
 def capitulos_html(tramos: list[Tramo]) -> str:
-    """Capítulos para Spotify y otras apps: "(mm:ss) Sección" en la descripción, el primero en 00:00."""
+    """Chapters for Spotify and other apps: "(mm:ss) Section" in the description, starting at 00:00."""
     marcas = [(0, "Apertura")] + [(t.inicio_ms, t.texto.rstrip(".")) for t in tramos if t.tipo == "seccion"]
-    if len(marcas) < 3:  # Spotify pide al menos tres
+    if len(marcas) < 3:  # Spotify requires at least three
         return ""
     return "<p><b>Capítulos</b><br>" + "<br>".join(f"({_hora_capitulo(ms)}) {escape(nombre)}" for ms, nombre in marcas) + "</p>"
 
 
 def titulo_episodio(nombre: str, fecha: str, destacados: list[str], largo: int = 95) -> str:
-    """Título con los temas del día (lo que la gente busca) y la fecha corta al final."""
+    """Title with the day's topics (what people search for) and a short date at the end."""
     if not destacados:
         return f"{nombre} · {fecha}"
     titulo = destacados[0]
@@ -100,7 +100,7 @@ def titulo_episodio(nombre: str, fecha: str, destacados: list[str], largo: int =
 
 
 def guardar_transcripcion(carpeta: Path, dia: str, tramos: list[Tramo]) -> None:
-    """Escribe la transcripción del episodio en JSON (para escuchar.html) y en VTT (subtítulos)."""
+    """Writes the episode transcript to JSON (for escuchar.html) and VTT (subtitles)."""
     (carpeta / "episodios").mkdir(parents=True, exist_ok=True)
     datos = {"tramos": [{"idioma": t.idioma, "tipo": t.tipo, "inicio": t.inicio_ms, "fin": t.fin_ms,
                          "fichas": fichas(t)} for t in tramos]}
@@ -114,10 +114,10 @@ def _hora_vtt(ms: int) -> str:
 
 
 def vtt(tramos: list[Tramo]) -> str:
-    """Subtítulos WebVTT: cada tramo se parte en renglones de unas 14 palabras, con su puntuación."""
+    """WebVTT subtitles: each segment is split into lines of about 14 words, with punctuation."""
     lineas = ["WEBVTT", ""]
     for t in tramos:
-        grupos: list[tuple[int, str]] = []  # (ms de inicio, texto)
+        grupos: list[tuple[int, str]] = []  # (start ms, text)
         inicio, texto, cuenta = None, "", 0
         for ms, trozo in fichas(t):
             if ms >= 0:
@@ -140,7 +140,7 @@ def _duracion(segundos: int) -> str:
 
 
 def _dueño_y_portada(cfg: dict, base: str) -> str:
-    """Datos que pide Spotify: la portada (1400 a 3000 px) y el dueño, con el mail para verificarlo."""
+    """Data requested by Spotify: cover art (1400 to 3000 px) and owner, with email for verification."""
     extra = ""
     if cfg.get("portada"):
         url = xml_escape(f"{base}/{cfg['portada']}")
@@ -195,7 +195,7 @@ MANIFIESTO = {"lang": "es", "start_url": "./", "scope": "./", "display": "standa
                         for n in (192, 512)]}
 ARCHIVOS_APP = ("sw.js", "icono-192.png", "icono-512.png", "portada.png")
 def escribir_app(carpeta: Path, cfg: dict) -> None:
-    """Archivos para instalar el sitio como app en el celular (PWA): manifiesto, íconos y service worker."""
+    """Files for installing the site as a mobile app (PWA): manifest, icons and service worker."""
     manifiesto = {"name": cfg["titulo"], "short_name": cfg["titulo"], "description": cfg["descripcion"], **MANIFIESTO}
     _guardar_json(carpeta / "manifest.webmanifest", manifiesto)
     app = resources.files("radio").joinpath("app")
@@ -204,7 +204,7 @@ def escribir_app(carpeta: Path, cfg: dict) -> None:
 
 
 def escribir_pagina(carpeta: Path, episodios: list[dict], cfg: dict, base_url: str = "") -> None:
-    """El blog (portada, entradas y archivo), la página de escuchar leyendo y la app."""
+    """The blog (cover, entries and archive), the read-along page and the app."""
     blog.escribir(carpeta, cfg, base_url)
     plantilla = resources.files("radio").joinpath("escuchar.html").read_text(encoding="utf-8")
     (carpeta / "escuchar.html").write_text(plantilla.replace("{{TITULO}}", escape(cfg["titulo"])), encoding="utf-8")

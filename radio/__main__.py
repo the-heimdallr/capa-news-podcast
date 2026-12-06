@@ -1,9 +1,9 @@
-"""Arma el episodio del día.
+"""Builds today's episode.
 
-    python -m radio --dry-run          # muestra el guion, no genera audio
-    python -m radio                    # genera el MP3 y actualiza publico/
+    python -m radio --dry-run          # shows the script without generating audio
+    python -m radio                    # generates the MP3 and updates publico/
     python -m radio --base-url https://usuario.github.io/capa-news-podcast
-    python -m radio --solo-sitio       # rehace feed, blog y app sin episodio nuevo
+    python -m radio --solo-sitio       # rebuilds feed, blog and app without a new episode
 """
 from __future__ import annotations
 
@@ -20,7 +20,7 @@ from zoneinfo import ZoneInfo
 
 from . import analisis, blog, feeds, guion, podcast, voz
 
-try:  # en la PC las claves están en secrets.env; en GitHub llegan como secretos
+try:  # on the PC keys are in secrets.env; on GitHub they arrive as secrets
     from dotenv import load_dotenv
     load_dotenv(Path.home() / ".config/javier/secrets.env")
 except ImportError:
@@ -29,7 +29,7 @@ except ImportError:
 RAIZ = Path(__file__).resolve().parent.parent
 ZONA = ZoneInfo("America/Argentina/Buenos_Aires")
 INTENTOS_FEED = 2
-MINIMO_RELLENO = 0.85  # si el guion no llega a este porcentaje de la duración, se amplía la búsqueda
+MINIMO_RELLENO = 0.85  # if the script falls below this percentage of the duration, expand the search
 
 
 def cargar_config(ruta: Path) -> dict:
@@ -38,14 +38,14 @@ def cargar_config(ruta: Path) -> dict:
 
 
 def bajar_todo(fuentes: list[guion.Fuente]) -> list[tuple[guion.Fuente, list[feeds.Noticia]]]:
-    """Baja todas las fuentes en paralelo. Una fuente caída no frena el episodio."""
+    """Downloads all sources in parallel. A failed source does not stop the episode."""
 
     def una(fuente: guion.Fuente) -> tuple[guion.Fuente, list[feeds.Noticia]]:
         for intento in range(1, INTENTOS_FEED + 1):
             try:
                 noticias = feeds.leer(feeds.bajar(fuente.url))
                 break
-            except Exception as exc:  # red, XML roto, etc.
+            except Exception as exc:  # network, broken XML, etc.
                 if intento == INTENTOS_FEED:
                     print(f"  ! {fuente.seccion} / {fuente.nombre}: {exc}", file=sys.stderr)
                     return fuente, []
@@ -60,12 +60,12 @@ def bajar_todo(fuentes: list[guion.Fuente]) -> list[tuple[guion.Fuente, list[fee
 
 def ampliar(por_fuente: list[tuple[guion.Fuente, list[feeds.Noticia]]]
             ) -> list[tuple[guion.Fuente, list[feeds.Noticia]]]:
-    """Para días con pocas noticias (fines de semana): el doble de horas y una noticia más por fuente."""
+    """For days with few stories (weekends): twice the hours and one more story per source."""
     return [(replace(f, horas=f.horas * 2, maximo=f.maximo + 1), ns) for f, ns in por_fuente]
 
 
 def avisar_github(nuevo: bool) -> None:
-    """Le dice al workflow de GitHub Actions si hay un episodio nuevo para publicar."""
+    """Tells the GitHub Actions workflow whether a new episode is ready to publish."""
     if salida := os.environ.get("GITHUB_OUTPUT"):
         with open(salida, "a", encoding="utf-8") as archivo:
             archivo.write(f"nuevo={'true' if nuevo else 'false'}\n")
@@ -102,7 +102,7 @@ def main(argv: list[str] | None = None) -> int:
         if not args.forzar:
             print(f"Ya hay episodio del {hoy}; para rehacerlo: --forzar")
             return 0
-        vistos = {e: f for e, f in vistos.items() if f < hoy}  # se vuelve a leer lo de hoy
+        vistos = {e: f for e, f in vistos.items() if f < hoy}  # today's entries are read again
 
     por_fuente = bajar_todo(guion.fuentes_de(config))
     programa = None
@@ -123,7 +123,7 @@ def main(argv: list[str] | None = None) -> int:
 
     enlaces = [n.enlace for _, n in noticias]
     notas = guion.notas_html(noticias)
-    # sin IA, el blog guarda solo títulos y enlaces: el texto de las fuentes no es nuestro
+    # without AI, the blog stores only titles and links: source text is not ours
     contenido = {"piezas": [{"seccion": f.seccion, "fuente": f.nombre, "titulo": n.titulo, "titulo_original": n.titulo,
                              "enlace": n.enlace, "resumen": "", "analisis": ""} for f, n in noticias],
                  "ingles": None, "modelos": []}

@@ -1,8 +1,8 @@
-// Service worker de la app: hace que se pueda instalar en el celular y que las páginas
-// y el último texto abran aunque no haya señal. Siempre prueba la red primero (los
-// episodios cambian todos los días) y usa lo guardado solo si la red falla.
-// Los MP3 no se guardan: pesan unos 10 MB cada uno.
-const CACHE = "ldc-v3";  // cambiar el número fuerza a los celulares a bajar todo de nuevo
+// App service worker: makes the app installable on mobile and lets pages
+// and the latest text open without a connection. Always checks the network first
+// (episodes change every day) and uses cached content only if the network fails.
+// MP3 files are not cached: each weighs about 10 MB.
+const CACHE = "ldc-v3";  // changing the number forces phones to download everything again
 
 self.addEventListener("install", evento => {
   evento.waitUntil(caches.open(CACHE).then(c => c.addAll(["./", "escuchar.html", "episodios.json"])));

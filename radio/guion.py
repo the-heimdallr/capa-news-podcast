@@ -1,7 +1,7 @@
-"""Elegir las noticias del día y armar el guion que se lee en voz alta (sin IA).
+"""Choose today's stories and build the script read aloud (without AI).
 
-El episodio tiene dos partes: primero todas las noticias en español y después todas
-las de fuentes en inglés (anunciadas en inglés, para practicar el idioma).
+The episode has two parts: first all Spanish-language stories, then all stories
+from English sources (announced in English to practice the language).
 """
 from __future__ import annotations
 
@@ -15,19 +15,19 @@ from .feeds import Noticia
 DIAS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
          "septiembre", "octubre", "noviembre", "diciembre"]
-COSTO_FIJO = 30  # caracteres de "De Fuente: " y pausas que suma cada noticia
+COSTO_FIJO = 30  # characters from "De Fuente: " and pauses added for each story
 
 
 @dataclass
 class Segmento:
-    idioma: str        # "es" o "en": define la voz
+    idioma: str        # "es" or "en": defines the voice
     texto: str
-    tipo: str = "texto"  # "seccion", "titulo" o "texto": cómo se muestra en la transcripción
+    tipo: str = "texto"  # "seccion", "titulo" or "texto": how it appears in the transcript
 
 
 @dataclass
 class Fuente:
-    """Una fuente de feeds.toml, con los valores por defecto de [radio] ya aplicados."""
+    """A source from feeds.toml with the [radio] defaults already applied."""
     nombre: str
     url: str
     idioma: str
@@ -60,7 +60,7 @@ def fecha_hablada(dia: datetime) -> str:
 
 
 def recortar(texto: str, limite: int) -> str:
-    """Corta en el último fin de oración antes del límite; si no hay, en la última palabra."""
+    """Cuts at the last sentence ending before the limit; if none exists, at the last word."""
     texto = texto.strip()
     if len(texto) <= limite:
         return texto
@@ -72,13 +72,13 @@ def recortar(texto: str, limite: int) -> str:
 
 
 def cuerpo(n: Noticia, fuente: Fuente, max_caracteres: int) -> str:
-    """El texto que se lee después del título."""
+    """The text read after the title."""
     if not fuente.resumen:
         return ""
-    if fuente.repo:  # en las tendencias de GitHub, el primer párrafo es la descripción del repo
+    if fuente.repo:  # in GitHub trends, the first paragraph is the repository description
         return recortar(n.resumen, max_caracteres)
     texto = n.texto or n.resumen
-    if texto.lower().startswith(n.titulo.lower().rstrip(".")):  # algunos feeds repiten el título
+    if texto.lower().startswith(n.titulo.lower().rstrip(".")):  # some feeds repeat the title
         texto = texto[len(n.titulo):].lstrip(" .:-")
     return recortar(texto, max_caracteres)
 
@@ -92,7 +92,7 @@ def _pasa_filtro(n: Noticia, fuente: Fuente) -> bool:
 
 def candidatas(por_fuente: list[tuple[Fuente, list[Noticia]]], vistos: set[str],
                ahora: datetime) -> list[tuple[Fuente, list[Noticia]]]:
-    """Por fuente, las noticias que se pueden leer hoy: recientes, nuevas, del tema y sin repetir."""
+    """Per source, the stories that can be read today: recent, new, relevant and not repeated."""
     titulos: set[str] = set()
     resultado = []
     for fuente, noticias in por_fuente:
@@ -112,11 +112,11 @@ def candidatas(por_fuente: list[tuple[Fuente, list[Noticia]]], vistos: set[str],
 
 def elegir(por_fuente: list[tuple[Fuente, list[Noticia]]], vistos: set[str], ahora: datetime,
            caracteres: int, max_caracteres: int, proporcion_en: float = 0.5) -> list[tuple[Fuente, Noticia]]:
-    """Elige hasta llenar `caracteres` (la duración buscada), repartiendo según `proporcion_en`.
+    """Chooses up to `caracteres` (the target duration), distributing by `proporcion_en`.
 
-    Dentro de cada idioma toma una noticia de cada fuente por vuelta, así no se llena con
-    la primera fuente. Si un idioma no llega a su cupo, lo que sobra pasa al otro.
-    Devuelve las elegidas en el orden de lectura: español, inglés; sección y fuente según feeds.toml.
+    Within each language it takes one story from each source per round, so the first source
+    cannot fill everything. If a language does not reach its quota, the remainder goes to the other.
+    Returns selections in reading order: Spanish, English; section and source follow feeds.toml.
     """
     cola = candidatas(por_fuente, vistos, ahora)
     orden = {id(f): i for i, (f, _) in enumerate(cola)}
@@ -141,8 +141,8 @@ def elegir(por_fuente: list[tuple[Fuente, list[Noticia]]], vistos: set[str], aho
     tope_es = caracteres - tope_en
     tomar("es", tope_es)
     tomar("en", tope_en)
-    tomar("es", caracteres - usados["en"])  # lo que no usó el inglés
-    tomar("en", caracteres - usados["es"])  # y al revés
+    tomar("es", caracteres - usados["en"])  # what English did not use
+    tomar("en", caracteres - usados["es"])  # and vice versa
     idioma_orden = {"es": 0, "en": 1}
     posicion = {id(n): i for i, (_, n) in enumerate(elegidas)}
     elegidas.sort(key=lambda par: (idioma_orden[par[0].idioma], _orden_seccion(cola, par[0]),
@@ -159,13 +159,13 @@ def _orden_seccion(cola: list[tuple[Fuente, list[Noticia]]], fuente: Fuente) -> 
 
 
 def oracion(texto: str) -> str:
-    """Termina el texto con punto, salvo que ya cierre con un signo."""
+    """Ends text with a period unless it already ends with punctuation."""
     texto = texto.strip()
     return texto if texto[-1:] in ".?!…" else f"{texto}."
 
 
 def nombre_repo(titulo: str, idioma: str = "es") -> str:
-    """'dueño/repo-nombre' → 'repo nombre, de dueño' (la barra y los guiones no se leen bien)."""
+    """'owner/repo-name' → 'repo name, by owner' (slashes and hyphens are hard to read)."""
     duenio, _, repo = titulo.partition("/")
     if not repo:
         return titulo
@@ -214,7 +214,7 @@ def _bloque(elegidas: list[tuple[Fuente, Noticia]], idioma: str, max_caracteres:
 
 
 def notas_html(elegidas: list[tuple[Fuente, Noticia]]) -> str:
-    """Notas del episodio: las noticias con su enlace, separadas por idioma."""
+    """Episode notes: stories with links, separated by language."""
     partes = []
     for idioma, nombre in (("es", "En español"), ("en", "En inglés")):
         filas = "".join(

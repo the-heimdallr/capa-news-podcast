@@ -1,4 +1,4 @@
-"""Bajar y leer feeds RSS 2.0 y Atom con la librería estándar."""
+"""Download and read RSS 2.0 and Atom feeds with the standard library."""
 from __future__ import annotations
 
 import html
@@ -13,9 +13,9 @@ ATOM = "{http://www.w3.org/2005/Atom}"
 CONTENIDO = "{http://purl.org/rss/1.0/modules/content/}encoded"
 USER_AGENT = "Mozilla/5.0 (Radio Tecno; podcast personal de noticias)"
 TIMEOUT = 20
-MAX_BYTES = 10_000_000  # tope por feed (el de Hugging Face pesa ~1 MB)
-MAX_TEXTO = 3000  # caracteres de cada nota que se guardan (después se recortan en guion.py)
-# Pies que agregan WordPress y otros al final de cada nota.
+MAX_BYTES = 10_000_000  # feed limit (Hugging Face is about 1 MB)
+MAX_TEXTO = 3000  # characters saved from each item (later trimmed in guion.py)
+# Footers that WordPress and others append to the end of each item.
 PIES = re.compile(r"(The post .{0,200}? appeared first on .*$|La entrada .{0,200}? se publicó primero en .*$"
                   r"|\[(…|\.\.\.)\]|Continue reading.*$|Seguir leyendo.*$|Read more.*$|Leer más.*$)", re.S | re.I)
 
@@ -24,9 +24,9 @@ PIES = re.compile(r"(The post .{0,200}? appeared first on .*$|La entrada .{0,200
 class Noticia:
     titulo: str
     enlace: str
-    resumen: str  # el primer párrafo con texto
+    resumen: str  # the first paragraph containing text
     fecha: datetime | None
-    texto: str = ""  # varios párrafos (de content:encoded si el feed lo trae); "" = igual al resumen
+    texto: str = ""  # several paragraphs (from content:encoded if the feed provides it); "" = same as resumen
     fuente: str = ""
     idioma: str = "es"
     seccion: str = ""
@@ -39,7 +39,7 @@ def bajar(url: str, timeout: int = TIMEOUT) -> bytes:
 
 
 def texto_plano(fragmento: str) -> str:
-    """HTML → texto. Si hay párrafos, se queda con el primero que tenga texto."""
+    """HTML → text. If there are paragraphs, keeps the first one with text."""
     fragmento = fragmento or ""
     for parrafo in re.findall(r"<p[^>]*>(.*?)</p>", fragmento, flags=re.S | re.I):
         limpio = _sin_etiquetas(parrafo)
@@ -49,7 +49,7 @@ def texto_plano(fragmento: str) -> str:
 
 
 def parrafos(fragmento: str, limite: int = MAX_TEXTO) -> str:
-    """HTML → texto de varios párrafos seguidos, hasta `limite` caracteres."""
+    """HTML → text from several consecutive paragraphs, up to `limite` characters."""
     partes = [_sin_etiquetas(p) for p in re.findall(r"<p[^>]*>(.*?)</p>", fragmento or "", flags=re.S | re.I)]
     partes = [p for p in partes if len(p) > 20] or [_sin_etiquetas(fragmento or "")]
     texto = ""
@@ -88,7 +88,7 @@ def _texto(nodo: ET.Element | None) -> str:
 
 
 def leer(contenido: bytes) -> list[Noticia]:
-    """Devuelve las noticias de un feed RSS o Atom, en el orden del feed."""
+    """Returns feed stories in RSS or Atom feed order."""
     raiz = ET.fromstring(contenido)
     noticias: list[Noticia] = []
     for item in raiz.iter("item"):  # RSS 2.0

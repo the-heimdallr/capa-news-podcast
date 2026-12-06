@@ -1,15 +1,15 @@
-"""El blog de Línea de Comando: la portada del sitio, una entrada por día y el archivo completo.
+"""Línea de Comando's blog: site cover, one entry per day and the full archive.
 
-Cada episodio deja `contenido/AAAA-MM-DD.json` (secciones, títulos, resúmenes, análisis
-y enlaces). Esos archivos no se borran nunca: son el historial. El audio sí se borra
-a los pocos días (pesa unos 10 MB), así que las entradas viejas quedan solo con texto.
-Las páginas se rehacen enteras en cada corrida, así un cambio de diseño llega a todas.
+Each episode leaves `contenido/AAAA-MM-DD.json` (sections, titles, summaries, analyses
+and links). These files are never deleted: they are the history. Audio is deleted after
+a few days (it weighs about 10 MB), so older entries remain text-only.
+Pages are rebuilt entirely on each run so a design change reaches every page.
 
-    contenido/AAAA-MM-DD.json   lo que dijo el episodio (lo escribe guardar_contenido)
-    blog/AAAA-MM-DD.html        la entrada de ese día
-    index.html                  portada: último episodio, la app y las últimas entradas
-    archivo.html                todos los días, por mes
-    estilo.css                  el diseño (tema oscuro) que comparten todas las páginas
+    contenido/AAAA-MM-DD.json   what the episode said (written by guardar_contenido)
+    blog/AAAA-MM-DD.html        that day's entry
+    index.html                  cover: latest episode, app and recent entries
+    archivo.html                every day, organized by month
+    estilo.css                  the theme (dark) shared by every page
 """
 from __future__ import annotations
 
@@ -96,7 +96,7 @@ if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
 </script>"""
 
 
-# ---------------------------------------------------------------- contenido de cada día
+# ---------------------------------------------------------------- content for each day
 
 def guardar_contenido(carpeta: Path, dia: str, contenido: dict) -> None:
     (carpeta / "contenido").mkdir(parents=True, exist_ok=True)
@@ -105,7 +105,7 @@ def guardar_contenido(carpeta: Path, dia: str, contenido: dict) -> None:
 
 
 def rellenar_desde_notas(carpeta: Path) -> None:
-    """Episodios de antes del blog: arma su contenido con los títulos y enlaces de las notas."""
+    """Episodes from before the blog: builds their content from note titles and links."""
     try:
         episodios = json.loads((carpeta / "episodios.json").read_text(encoding="utf-8"))
     except (OSError, ValueError):
@@ -122,7 +122,7 @@ def rellenar_desde_notas(carpeta: Path) -> None:
 
 
 def cargar_historial(carpeta: Path) -> list[dict]:
-    """Todos los días guardados, del más nuevo al más viejo."""
+    """Every saved day, from newest to oldest."""
     dias = []
     for ruta in sorted((carpeta / "contenido").glob("*.json"), reverse=True):
         try:
@@ -140,11 +140,11 @@ def fecha_larga(dia: str) -> str:
     return f"{DIAS[f.weekday()].capitalize()} {f.day} de {MESES[f.month - 1]} de {f.year}"
 
 
-# ---------------------------------------------------------------- piezas de página
+# ---------------------------------------------------------------- page pieces
 
 def _pagina(cfg: dict, titulo: str, descripcion: str, cuerpo: str, raiz: str = "", url: str = "",
             imagen: str = "") -> str:
-    """Esqueleto común. `raiz` es "../" para las páginas dentro de blog/."""
+    """Shared skeleton. `raiz` is "../" for pages inside blog/."""
     og = (f'<meta property="og:title" content="{escape(titulo)}">'
           f'<meta property="og:description" content="{escape(descripcion)}">'
           f'<meta property="og:type" content="article">'
@@ -191,7 +191,7 @@ def _analizadas(datos: dict) -> list[dict]:
 
 
 def titular(datos: dict) -> str:
-    """El título de la tarjeta: la primera noticia analizada (o la primera del día) y cuántas más hay."""
+    """Card title: the first analyzed story (or first story of the day), plus how many remain."""
     piezas = datos.get("piezas", [])
     if not piezas:
         return "Episodio del día"
@@ -205,7 +205,7 @@ def descripcion_de(datos: dict) -> str:
     return (texto[:157] + "…") if len(texto) > 160 else texto
 
 
-# ---------------------------------------------------------------- páginas
+# ---------------------------------------------------------------- pages
 
 def _entrada(carpeta: Path, cfg: dict, datos: dict, base: str) -> str:
     dia = datos["dia"]
@@ -274,7 +274,7 @@ def _archivo(cfg: dict, historial: list[dict]) -> str:
 
 
 def escribir(carpeta: Path, cfg: dict, base_url: str = "") -> None:
-    """Rehace todo el blog a partir de contenido/*.json."""
+    """Rebuilds the full blog from contenido/*.json."""
     base = base_url.rstrip("/")
     rellenar_desde_notas(carpeta)
     historial = cargar_historial(carpeta)

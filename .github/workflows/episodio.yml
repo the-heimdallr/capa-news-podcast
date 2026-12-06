@@ -1,17 +1,17 @@
-# Arma el episodio del día en GitHub y lo publica en la rama gh-pages (GitHub Pages).
-# No usa claves ni IA: lee los feeds de feeds.toml y los pasa a voz con edge-tts.
-# La rama gh-pages se reescribe en cada corrida con un solo commit, así los MP3 viejos
-# no se acumulan en el historial del repo (quedan solo los últimos episodios).
+# Builds today's episode on GitHub and publishes it to the gh-pages branch (GitHub Pages).
+# It does not use keys or AI: reads feeds.toml and sends the feeds to edge-tts.
+# The gh-pages branch is rewritten on every run with a single commit, so old MP3 files
+# do not accumulate in the repository history (only recent episodes remain).
 name: Episodio diario
 
 on:
   schedule:
-    # GitHub demora (o saltea) los horarios en punto cuando está cargado: por eso un minuto
-    # raro y dos corridas de respaldo. Si el episodio del día ya existe, no hacen nada.
-    - cron: "17 8 * * *"  # 05:17 de Argentina
-    - cron: "47 11 * * *" # 08:47, respaldo
-    - cron: "27 15 * * *" # 12:27, respaldo
-  workflow_dispatch:     # botón "Run workflow" para generarlo a mano
+    # GitHub delays (or skips) exact schedules when busy: hence an odd minute
+    # and two backup runs. If today's episode already exists, they do nothing.
+    - cron: "17 8 * * *"  # 05:17 Argentina time
+    - cron: "47 11 * * *" # 08:47 backup
+    - cron: "27 15 * * *" # 12:27 backup
+  workflow_dispatch:     # "Run workflow" button for manual generation
     inputs:
       forzar:
         description: "Rehacer el episodio de hoy si ya existe"
@@ -48,7 +48,7 @@ jobs:
           fi
       - name: Armar el episodio
         id: armar
-        env:  # claves de IA (secretos del repo); si faltan, sale con la lectura de las fuentes
+        env:  # AI keys (repository secrets); if missing, proceed with source reading
           RADIO_GROQ_API_KEY: ${{ secrets.RADIO_GROQ_API_KEY }}
           RADIO_NVIDIA_API_KEY: ${{ secrets.RADIO_NVIDIA_API_KEY }}
         run: python -m radio --salida publico --base-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}" ${{ inputs.forzar && '--forzar' || '' }} ${{ inputs.solo_sitio && '--solo-sitio' || '' }}
@@ -67,7 +67,7 @@ jobs:
           done
           exit 1
       - name: Publicar en los canales de Telegram
-        # solo con episodio nuevo del día (no al rehacerlo ni al rehacer el sitio), y sin frenar la corrida si falla
+        # only with a new episode for today (not when rebuilding or rebuilding the site), and do not stop the run if it fails
         if: steps.armar.outputs.nuevo == 'true' && !inputs.forzar && !inputs.solo_sitio
         continue-on-error: true
         env:

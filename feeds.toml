@@ -1,53 +1,53 @@
-# Configuración de Radio Tecno. Para sumar o sacar un feed, editá este archivo:
-# el código no cambia. Probá el resultado con:  python -m radio --dry-run
+# Radio Tecno configuration. To add or remove a feed, edit this file:
+# the code does not change. Test the result with:  python -m radio --dry-run
 #
-# El episodio tiene dos partes: primero las fuentes con idioma = "es" y después las de
-# idioma = "en" (leídas por la voz en inglés, un poco más despacio, para practicar).
+# The episode has two parts: first sources with idioma = "es", then sources with
+# idioma = "en" (read by the English voice, slightly slower, for practice).
 #
-# Opciones de cada fuente:
-#   max = 3          cuántas noticias como mucho por día (si no, max_por_fuente)
-#   horas = 168      ventana de tiempo propia (blogs que publican pocas veces por semana)
-#   resumen = false  leer solo el título (Hacker News trae solo enlaces y puntos)
-#   repo = true      el título es "dueño/repo" (tendencias de GitHub)
-#   filtro = [...]   solo noticias con alguna de esas palabras (para fuentes generales)
+# Options for each source:
+#   max = 3          maximum stories per day (otherwise max_por_fuente)
+#   horas = 168      source-specific time window (blogs that publish only a few times a week)
+#   resumen = false  read only the title (Hacker News provides only links and points)
+#   repo = true      title is "owner/repo" (GitHub trends)
+#   filtro = [...]   only stories containing one of these words (for general sources)
 
 [radio]
 titulo = "Línea de Comando"
-titulo_feed = "Línea de Comando · Tecnología, ciberdefensa y poder"   # nombre en Spotify y apps de podcast
+titulo_feed = "Línea de Comando · Tecnología, ciberdefensa y poder"   # name in Spotify and podcast apps
 descripcion = "Tecnología, ciberdefensa y poder: noticias diarias de IA, programación, seguridad y la política detrás de la tecnología, con la mirada de un programador, especialista en ciberdefensa y politólogo. Al final, la noticia del día en inglés."
 autor = "Javier Velazquez"
-email = "javiervelazquez9@proton.me"   # público en el feed: Spotify lo usa para verificar al dueño
+email = "javiervelazquez9@proton.me"   # public in the feed: Spotify uses it to verify the owner
 portada = "portada.png"        # 3000x3000, radio/app/portada.png
 idioma = "es"
-voz_es = "es-AR-ElenaNeural"   # siempre voces de mujer
+voz_es = "es-AR-ElenaNeural"   # always female voices
 voz_en = "en-US-AriaNeural"
-velocidad_es = "+5%"          # un poco más ágil (marca/MARCA.md)
-velocidad_en = "-10%"          # más lento para entender mejor; "+0%" es la velocidad normal
-minutos = 32                   # duración buscada (si las fuentes traen poco, sale más corto)
-proporcion_en = 0.3            # sin IA: parte del episodio en inglés (0.5 = mitad y mitad; lo que sobra pasa al otro idioma)
-caracteres_por_minuto = 850    # medido: 30.196 caracteres dieron 35 min 54 s con el inglés al -10%
-horas = 36                     # noticias publicadas en las últimas N horas
+velocidad_es = "+5%"          # slightly faster (marca/MARCA.md)
+velocidad_en = "-10%"          # slower for easier comprehension; "+0%" is normal speed
+minutos = 32                   # target duration (if sources provide little, it is shorter)
+proporcion_en = 0.3            # without AI: share of episode in English (0.5 = half and half; remainder goes to the other language)
+caracteres_por_minuto = 850    # measured: 30,196 characters yielded 35 min 54 s with English at -10%
+horas = 36                     # stories published in the past N hours
 max_por_fuente = 2
-max_caracteres_resumen = 700   # cuánto se lee de cada noticia (unos 40 segundos)
-episodios_guardados = 7        # los más viejos se borran del sitio
+max_caracteres_resumen = 700   # how much is read from each story (about 40 seconds)
+episodios_guardados = 7        # oldest episodes are removed from the site
 
-# Línea de Comando con IA: elige las noticias, las resume con palabras propias y analiza las más
-# fuertes con la mirada de Javier. Si no hay clave o la IA falla, el episodio sale como
-# antes (lectura de las fuentes). Las claves van en secretos de GitHub, nunca acá.
+# Línea de Comando with AI: chooses stories, summarizes them in original words and analyzes the
+# strongest ones through Javier's perspective. If no key is available or AI fails, the episode runs
+# as before (reading the sources). Keys go in GitHub secrets, never here.
 [ia]
-noticias = 22               # cuántas noticias resume
-comentarios = 3             # cuántas analiza
+noticias = 22               # how many stories it summarizes
+comentarios = 3             # how many it analyzes
 caracteres_resumen = 650
 caracteres_analisis = 1400
-caracteres_ingles = 700     # la noticia del día en inglés, al final
+caracteres_ingles = 700     # the story of the day in English, at the end
 proveedores = [
   { nombre = "Groq", url = "https://api.groq.com/openai/v1/chat/completions", clave = "RADIO_GROQ_API_KEY", modelos = ["openai/gpt-oss-120b", "llama-3.3-70b-versatile", "openai/gpt-oss-20b"] },
   { nombre = "NVIDIA", url = "https://integrate.api.nvidia.com/v1/chat/completions", clave = "RADIO_NVIDIA_API_KEY", modelos = ["meta/llama-3.3-70b-instruct"] },
 ]
 
-# Canales de Telegram de Javier: cada uno recibe las noticias de sus secciones, el audio y el
-# link al blog. chat = "@usuario" del canal (o su id numérico si es privado); vacío = no se publica.
-# max = cuántas noticias por día (5 si no se dice). El bot tiene que ser administrador del canal. El token va en el secreto LINEA_TELEGRAM_TOKEN.
+# Javier's Telegram channels: each receives stories from its sections, the audio and
+# a link to the blog. chat = the channel "@username" (or numeric id if private); empty = do not publish.
+# max = stories per day (5 if omitted). The bot must be a channel administrator. The token goes in the LINEA_TELEGRAM_TOKEN secret.
 [telegram]
 token = "LINEA_TELEGRAM_TOKEN"
 audio = true

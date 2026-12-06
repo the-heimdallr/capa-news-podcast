@@ -7,7 +7,6 @@
 | T-014 | Voz Piper antes de monetizar | IA | pendiente | baja | - | edge-tts no es para uso comercial. Cuando se vaya a cobrar, cambiar una sola vez en voz.py por Piper (voz de mujer es_AR daniela y una voz de mujer en inglés), revisando que la licencia de cada voz permita uso comercial |
 | T-017 | Publicar cada episodio en los 3 canales de Telegram | IA | bloqueado | alta | - | Código listo y probado en seco (radio/telegram.py, paso del workflow): cada canal recibe hasta 5 noticias de sus secciones, con la analizada primero, el audio y el link al blog. Falta solo T-018: el token y el @usuario de cada canal, que se cargan en [telegram] de feeds.toml |
 | T-018 | Bot de Telegram para los canales | Javier | pendiente | alta | - | 1) En Telegram, @BotFather, /newbot, nombre Línea de Comando. 2) Agregar el bot como administrador con permiso de publicar en los 3 canales. 3) gh secret set LINEA_TELEGRAM_TOKEN -R the-heimdallr/capa-news-podcast y pegar el token. 4) Pasarle a Claude el @usuario de cada canal (o el link si es privado). Bot nuevo, no el de Jarvis, para no mezclar |
-| T-020 | Traducir README, código y comentarios al inglés | IA | pendiente | media | - | Regla de portfolio: README, código, comentarios y commits en inglés. TASKS.md y AGENTS.md siguen en español. Tarea grande y mecánica: va a Copilot CLI (R-39) con revisión de Claude. La persona y los textos del podcast siguen en español |
 | T-024 | Sumar el link de Spotify al blog, la app y la guía de marca | IA | bloqueado | media | - | Bloqueado hasta que Javier pase el link del show (open.spotify.com/show/...) que muestra Spotify for Creators cuando el podcast ya aparece |
 | T-007 | Probar la app en el celular | Javier | pendiente | media | - | Cuando salga el próximo episodio: abrir https://the-heimdallr.github.io/capa-news-podcast/ en Chrome del celular, tocar Instalar la app, entrar a un episodio y probar los botones Audio, Texto y Link mandándoselos a alguien por WhatsApp. Avisar si algo no anda |
 | T-002 | Suscribirse al podcast en el celular | Javier | pendiente | media | - | Si ya estaba suscripto con la dirección vieja (radio-tecno), borrarlo y volver a agregarlo. Instalar AntennaPod, Agregar podcast por dirección RSS: https://the-heimdallr.github.io/capa-news-podcast/feed.xml y dejar apagada la Descarga automática para escucharlo por streaming. Para leer mientras escucha: https://the-heimdallr.github.io/capa-news-podcast/ y Escuchar leyendo el texto |
@@ -16,6 +15,7 @@
 
 | ID | Tarea | Responsable | Cerrada |
 |----|-------|-------------|---------|
+| T-020 | Portfolio en inglés: README nuevo (Claude) y comentarios y docstrings traducidos (Copilot CLI, revisado comparando el árbol de sintaxis: no cambió ningún nombre, texto del podcast ni prompt). Los nombres del código siguen en español porque el podcast es en español | IA | 2026-12-06 |
 | T-013 | Aporte a 03_Perfil (aportes/2026-12-06_linea-de-comando.md): qué es, habilidades, números, links, textos listos para LinkedIn y el portfolio | IA | 2026-12-06 |
 | T-023 | Control de datos inventados reforzado: cantidades en palabras (miles, millones, cientos, también en inglés) y un verificador con IA que revisa cada análisis contra la noticia; si encuentra un dato nuevo pide reescribirlo una vez y si no, sale sin análisis | IA | 2026-12-06 |
 | T-030 | Velocidades de 0.8× a 2× en escuchar leyendo, y la elegida se recuerda entre episodios | IA | 2026-12-06 |
@@ -35,6 +35,3 @@
 | T-011 | Feed listo para Spotify: nombre Capa 8, portada de 3000 px, dueño con mail y categorías Technology y Tech News | IA | 2026-12-05 |
 | T-006 | App instalable en el celular (PWA) con tema oscuro y botones para compartir audio, texto y link por WhatsApp | IA | 2026-12-05 |
 | T-005 | A prueba de fallas: horario que no sea en punto con dos respaldos, publicar solo si hay episodio nuevo, reintentos de feeds y subida, y búsqueda ampliada en días con pocas noticias | IA | 2026-12-05 |
-| T-004 | Proporción de inglés configurable y 70 % en inglés | IA | 2026-11-24 |
-| T-003 | Noticias en español primero y después en inglés, unos 30 minutos, más temas (Google, Microsoft, NVIDIA, IA) y texto marcado mientras suena | IA | 2026-11-21 |
-| T-001 | Completar la sección "Sobre el proyecto" de AGENTS.md | IA | 2026-11-21 |

@@ -1,14 +1,14 @@
-"""Publica el episodio del día en los canales de Telegram de Javier (uno por tema).
+"""Publishes today's episode to Javier's Telegram channels (one per topic).
 
-Cada canal recibe solo las noticias de sus secciones (sección [telegram] de feeds.toml):
-título, resumen, análisis si lo hay y enlace a la fuente; después el audio y el enlace a
-la entrada del blog. Lee contenido/AAAA-MM-DD.json, el mismo que usa el blog.
+Each channel receives only stories from its configured sections ([telegram] in feeds.toml):
+title, summary, analysis if available and source link; then the audio and link to
+the blog entry. Reads contenido/AAAA-MM-DD.json, the same source used by the blog.
 
-    python -m radio.telegram --salida publico --base-url https://...   # publica (necesita el token)
-    python -m radio.telegram --salida publico --dry-run                 # muestra los mensajes
+    python -m radio.telegram --salida publico --base-url https://...   # publishes (requires the token)
+    python -m radio.telegram --salida publico --dry-run                 # shows the messages
 
-El token del bot va en un secreto (variable de entorno, nombre en [telegram].token). Nunca
-se imprime: los errores muestran solo el código y la descripción que devuelve Telegram.
+The bot token is stored in a secret (environment variable named in [telegram].token). It is
+never printed: errors show only Telegram's response code and description.
 """
 from __future__ import annotations
 
@@ -30,14 +30,14 @@ from zoneinfo import ZoneInfo
 from .blog import fecha_larga
 
 API = "https://api.telegram.org"
-LIMITE = 3800          # Telegram corta en 4096 caracteres; queda margen para las etiquetas
-MAX_NOTICIAS = 5       # por canal y por día: más que eso satura el canal
-ESPERA_BLOG = 360      # segundos que se espera a que la entrada del blog esté en línea
+LIMITE = 3800          # Telegram truncates at 4096 characters; keep room for markup
+MAX_NOTICIAS = 5       # per channel per day: more would overwhelm the channel
+ESPERA_BLOG = 360      # seconds to wait for the blog entry to come online
 RAIZ = Path(__file__).resolve().parent.parent
 ZONA = ZoneInfo("America/Argentina/Buenos_Aires")
 
 
-# ---------------------------------------------------------------- mensajes
+# ---------------------------------------------------------------- messages
 
 def _bloque(pieza: dict) -> str:
     partes = [f"<b>{escape(pieza['titulo'])}</b>"]
@@ -50,11 +50,11 @@ def _bloque(pieza: dict) -> str:
 
 
 def mensajes(canal: dict, datos: dict, titulo_radio: str, url_entrada: str, dia: str) -> list[str]:
-    """Los mensajes de texto para un canal, partidos para no pasar el límite de Telegram."""
+    """Text messages for one channel, split to stay below Telegram's limit."""
     secciones = set(canal["secciones"])
     piezas = [p for p in datos.get("piezas", []) if p["seccion"] in secciones]
-    piezas.sort(key=lambda p: not p.get("analisis"))  # las analizadas primero
-    piezas = piezas[:canal.get("max", MAX_NOTICIAS)]  # el resto queda en el blog
+    piezas.sort(key=lambda p: not p.get("analisis"))  # analyzed stories first
+    piezas = piezas[:canal.get("max", MAX_NOTICIAS)]  # the rest remains on the blog
     encabezado = f"&gt;_ <b>{escape(titulo_radio)}</b> · {escape(canal['nombre'])} · {escape(fecha_larga(dia))}"
     cierre = f'🎧 Episodio completo, con el texto y todas las fuentes: <a href="{escape(url_entrada)}">escuchar y leer</a>'
     if not piezas:
@@ -74,7 +74,7 @@ def mensajes(canal: dict, datos: dict, titulo_radio: str, url_entrada: str, dia:
     return salida
 
 
-# ---------------------------------------------------------------- llamadas a Telegram
+# ---------------------------------------------------------------- Telegram calls
 
 def _multipart(campos: dict, archivo: tuple[str, str, bytes, str]) -> tuple[bytes, str]:
     limite = uuid.uuid4().hex
@@ -97,7 +97,7 @@ def llamar(token: str, metodo: str, campos: dict, archivo: tuple | None = None) 
     try:
         with urllib.request.urlopen(pedido, timeout=180) as respuesta:
             return json.loads(respuesta.read())
-    except urllib.error.HTTPError as error:  # sin el token: solo código y descripción
+    except urllib.error.HTTPError as error:  # missing token: code and description only
         try:
             descripcion = json.loads(error.read()).get("description", "")
         except ValueError:
@@ -108,7 +108,7 @@ def llamar(token: str, metodo: str, campos: dict, archivo: tuple | None = None) 
 
 
 def esperar_en_linea(url: str, segundos: int = ESPERA_BLOG) -> bool:
-    """GitHub Pages tarda un poco en publicar: espera a que la entrada responda."""
+    """GitHub Pages takes a moment to publish: waits for the entry to respond."""
     limite = time.time() + segundos
     while time.time() < limite:
         try:
@@ -122,7 +122,7 @@ def esperar_en_linea(url: str, segundos: int = ESPERA_BLOG) -> bool:
 
 
 def publicar(carpeta: Path, cfg: dict, cfg_tg: dict, base_url: str, dia: str, token: str) -> int:
-    """Publica en cada canal configurado. Devuelve cuántos canales fallaron."""
+    """Publishes to every configured channel. Returns the number of failed channels."""
     datos = json.loads((carpeta / f"contenido/{dia}.json").read_text(encoding="utf-8"))
     url_entrada = f"{base_url.rstrip('/')}/blog/{dia}.html"
     if not esperar_en_linea(url_entrada):
@@ -135,7 +135,7 @@ def publicar(carpeta: Path, cfg: dict, cfg_tg: dict, base_url: str, dia: str, to
         try:
             textos = mensajes(canal, datos, cfg["titulo"], url_entrada, dia)
             for i, texto in enumerate(textos):
-                vista_previa = i == len(textos) - 1  # solo el último mensaje muestra la vista previa del blog
+                vista_previa = i == len(textos) - 1  # only the last message shows the blog preview
                 llamar(token, "sendMessage", {"chat_id": canal["chat"], "text": texto, "parse_mode": "HTML",
                                               "link_preview_options": json.dumps({"is_disabled": not vista_previa})})
             if cfg_tg.get("audio", True) and audio.exists():

@@ -1,9 +1,8 @@
-"""Texto → MP3 con edge-tts (sin clave ni cupo; el texto va al servicio de Microsoft Edge).
+"""Text → MP3 with edge-tts (no key or quota; text goes to the Microsoft Edge service).
 
-edge-tts devuelve MP3 mono de 24 kHz a 48 kbit/s con todas las voces, así que los
-pedazos en español e inglés se pueden pegar uno detrás del otro sin convertir nada.
-También avisa en qué momento empieza cada palabra (WordBoundary): con eso se arma la
-transcripción que se va marcando mientras suena el audio.
+edge-tts returns 24 kHz, 48 kbit/s mono MP3 for every voice, so Spanish and English
+segments can be joined without converting either one. It also reports when each word
+starts (WordBoundary), which builds the transcript highlighted while the audio plays.
 """
 from __future__ import annotations
 
@@ -15,28 +14,28 @@ from .guion import Segmento
 
 BYTES_POR_SEGUNDO = 48_000 // 8
 INTENTOS = 3
-TICKS_POR_MS = 10_000  # edge-tts mide el tiempo en unidades de 100 nanosegundos
+TICKS_POR_MS = 10_000  # edge-tts measures time in 100-nanosecond units
 
 
 @dataclass
 class Tramo:
-    """Un segmento ya sintetizado: dónde empieza en el episodio y sus palabras con su tiempo."""
+    """A synthesized segment: where it starts in the episode and when each word occurs."""
     idioma: str
     tipo: str
     texto: str
     inicio_ms: int
     fin_ms: int
-    palabras: list[tuple[int, str]] = field(default_factory=list)  # (ms desde el inicio del episodio, palabra)
+    palabras: list[tuple[int, str]] = field(default_factory=list)  # (ms from episode start, word)
 
 
 def limpiar(texto: str) -> str:
-    """Saca emojis, símbolos y escrituras asiáticas, que las voces en español e inglés no leen."""
+    """Removes emojis, symbols and Asian scripts that the Spanish and English voices cannot read."""
     t = "".join(c for c in texto if unicodedata.category(c) not in ("So", "Cs") and ord(c) < 0x2E80)
     return " ".join(t.split()).strip(" ,;:")
 
 
 async def _sintetizar(texto: str, voz: str, velocidad: str) -> tuple[bytes, list[tuple[int, str]]]:
-    import edge_tts  # se importa acá para que --dry-run y las pruebas no lo necesiten
+    import edge_tts  # imported here so --dry-run and tests do not need it
 
     partes: list[bytes] = []
     palabras: list[tuple[int, str]] = []
@@ -91,13 +90,13 @@ def duracion_segundos(cantidad_bytes: int) -> int:
 
 
 def fichas(tramo: Tramo) -> list[list]:
-    """Parte el texto del tramo en fichas [ms, texto]: palabras con su tiempo y, entre ellas,
-    los espacios y signos con ms = -1. Así la página muestra el texto tal cual y marca cada palabra."""
+    """Splits the segment text into [ms, text] entries: timed words and, between them,
+    spaces and punctuation with ms = -1. This shows the original text and highlights each word."""
     resultado: list[list] = []
     cursor = 0
     for ms, palabra in tramo.palabras:
         pos = tramo.texto.find(palabra, cursor)
-        if pos < 0:  # la voz leyó algo distinto (por ejemplo, un número): no se marca
+        if pos < 0:  # the voice read something differently (for example, a number): do not highlight it
             continue
         if pos > cursor:
             resultado.append([-1, tramo.texto[cursor:pos]])

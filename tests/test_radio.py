@@ -1,4 +1,4 @@
-"""Pruebas sin red ni audio:  python -m unittest discover tests"""
+"""Offline tests with no network or audio:  python -m unittest discover tests"""
 from __future__ import annotations
 
 import json
@@ -33,7 +33,7 @@ def noticia(titulo: str, enlace: str, horas: float | None = 1, **extra) -> feeds
 
 class FeedsTest(unittest.TestCase):
     def test_rss(self):
-        [n] = feeds.leer(RSS)  # el item sin enlace se descarta
+        [n] = feeds.leer(RSS)  # the item without a link is discarded
         self.assertEqual(n.titulo, "Sale Python 3.15")
         self.assertEqual(n.resumen, "Novedades del intérprete. Mas info en")
         self.assertEqual(n.fecha, datetime(2026, 11, 21, 8, tzinfo=timezone.utc))
@@ -75,7 +75,7 @@ class GuionTest(unittest.TestCase):
         [(_, elegidas)] = guion.candidatas([(filtrada, [noticia("Google lanza algo", "g/1"),
                                                         noticia("Recetas de cocina", "g/2"),
                                                         noticia("googleado", "g/3")])], set(), AHORA)
-        self.assertEqual([n.enlace for n in elegidas], ["g/1"])  # palabra entera, no "googleado"
+        self.assertEqual([n.enlace for n in elegidas], ["g/1"])  # whole word, not "googleado"
 
     def test_candidatas_saca_titulos_repetidos_entre_fuentes(self):
         a = (fuente("A"), [noticia("Llega GPT-9", "a/1")])
@@ -92,7 +92,7 @@ class GuionTest(unittest.TestCase):
                       (es2, [noticia(f"dos {i}", f"es2/{i}", resumen="x" * 70) for i in range(5)])]
         elegidas = guion.elegir(por_fuente, set(), AHORA, caracteres=416, max_caracteres=700)
         titulos = [n.titulo for _, n in elegidas]
-        # 104 o 105 caracteres por noticia: 2 en español (una de cada fuente) y 2 en inglés
+        # 104 or 105 characters per story: 2 in Spanish (one per source) and 2 in English
         self.assertEqual(titulos, ["uno 0", "dos 0", "en 0", "en 1"])
 
     def test_elegir_pasa_lo_que_sobra_al_otro_idioma(self):
@@ -106,7 +106,7 @@ class GuionTest(unittest.TestCase):
     def test_elegir_respeta_proporcion_en_y_pasa_sobrante(self):
         es = fuente("ES", maximo=10)
         en = fuente("EN", idioma="en", maximo=10)
-        # Cada noticia pesa ~104 caracteres (len("en 0") + 70 + 30 = 104). Con 1040 chars: 10 noticias.
+        # Each story weighs about 104 characters (len("en 0") + 70 + 30 = 104). With 1040 chars: 10 stories.
         por_fuente = [
             (es, [noticia(f"es {i}", f"es/{i}", resumen="x" * 70) for i in range(10)]),
             (en, [noticia(f"en {i}", f"en/{i}", resumen="x" * 70) for i in range(10)]),
@@ -117,7 +117,7 @@ class GuionTest(unittest.TestCase):
         self.assertEqual(cant_es, 3)
         self.assertEqual(cant_en, 7)
 
-        # Si faltan noticias en inglés, lo que sobra pasa al español
+        # If English stories are missing, the remainder goes to Spanish
         por_fuente_poco_en = [
             (es, [noticia(f"es {i}", f"es/{i}", resumen="x" * 70) for i in range(10)]),
             (en, [noticia(f"en {i}", f"en/{i}", resumen="x" * 70) for i in range(2)]),
@@ -151,8 +151,8 @@ class GuionTest(unittest.TestCase):
         self.assertIn("sábado 21 de noviembre", segs[0].texto)
         self.assertLess(textos.index(("es", "De MuyLinux: Nuevo Debian.")), textos.index(("en", "And now, the news in English.")))
         self.assertIn(("es", "Linux."), textos)
-        self.assertIn(("en", "Linux EN."), textos)  # la sección se anuncia en inglés
-        self.assertIn(("en", "From Blog: Big release?"), textos)  # sin "?." doble
+        self.assertIn(("en", "Linux EN."), textos)  # the section is announced in English
+        self.assertIn(("en", "From Blog: Big release?"), textos)  # avoid double "?."
         self.assertIn(("en", "Repository mi repo genial, by dueño."), textos)
         self.assertIn(("en", "A tool."), textos)
         self.assertIn(("en", "From HN: Título HN."), textos)
@@ -172,8 +172,8 @@ class VozTest(unittest.TestCase):
         t = voz.Tramo("es", "texto", "Hola, mundo: 3,5 GB.", 1000, 3000,
                       [(1100, "Hola"), (1500, "mundo"), (1900, "tres coma cinco"), (2400, "GB")])
         fichas = voz.fichas(t)
-        self.assertEqual("".join(x for _, x in fichas), t.texto)  # el texto queda igual
-        self.assertEqual([m for m, x in fichas if m >= 0], [1100, 1500, 2400])  # lo que no está tal cual, no se marca
+        self.assertEqual("".join(x for _, x in fichas), t.texto)  # text remains unchanged
+        self.assertEqual([m for m, x in fichas if m >= 0], [1100, 1500, 2400])  # unmatched text is not highlighted
 
     def test_duracion(self):
         self.assertEqual(voz.duracion_segundos(1_210_464), 202)
@@ -189,7 +189,7 @@ class PodcastTest(unittest.TestCase):
                       "archivo": f"episodios/2026-11-0{dia}.mp3", "bytes": 3, "segundos": 61, "notas": "<ul></ul>"}
                 episodios = podcast.agregar_episodio(carpeta, b"mp3", ep, guardar=3)
             self.assertEqual([e["id"][-2:] for e in episodios], ["04", "03", "02"])
-            self.assertFalse((carpeta / "episodios/2026-11-01.mp3").exists())  # el viejo se borró
+            self.assertFalse((carpeta / "episodios/2026-11-01.mp3").exists())  # the old one was deleted
             self.assertTrue(podcast.hay_episodio(carpeta, "2026-11-04"))
             self.assertFalse(podcast.hay_episodio(carpeta, "2026-11-01"))
 
@@ -204,7 +204,7 @@ class PodcastTest(unittest.TestCase):
             podcast.escribir_feed(carpeta, episodios, cfg, "https://x.github.io/radio/")
             self.assertIsNone(items[0].find("{https://podcastindex.org/namespace/1.0}transcript"))
             itunes = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
-            self.assertIsNone(raiz.find(f"channel/{itunes}owner"))  # sin mail no hay dueño
+            self.assertIsNone(raiz.find(f"channel/{itunes}owner"))  # no owner without email
             podcast.escribir_feed(carpeta, episodios, {**cfg, "email": "a@b.c", "portada": "portada.png"},
                                   "https://x.github.io/radio/")
             canal = ET.parse(carpeta / "feed.xml").getroot().find("channel")
@@ -223,7 +223,7 @@ class PodcastTest(unittest.TestCase):
                              "https://x.github.io/radio/episodios/2026-11-04.vtt")
             podcast.escribir_pagina(carpeta, episodios, cfg)
             self.assertIn("Radio &amp; Co", (carpeta / "escuchar.html").read_text())
-            manifiesto = json.loads((carpeta / "manifest.webmanifest").read_text())  # app instalable
+            manifiesto = json.loads((carpeta / "manifest.webmanifest").read_text())  # installable app
             self.assertEqual(manifiesto["name"], "Radio & Co")
             self.assertEqual(manifiesto["display"], "standalone")
             for nombre in ("sw.js", "icono-192.png", "icono-512.png"):
@@ -267,7 +267,7 @@ class AnalisisTest(unittest.TestCase):
             return '{"title": "A new malware warning", "summary": "The agency published 2 advisories."}'
         if "Filtran" in usuario:
             return '{"titulo": "Filtración masiva", "resumen": "Un ataque expuso 3 millones de registros."}'
-        return '{"titulo": "Aviso por malware", "resumen": "La agencia publicó 99 avisos."}'  # 99 es inventado
+        return '{"titulo": "Aviso por malware", "resumen": "La agencia publicó 99 avisos."}'  # 99 is invented
 
     def test_sin_clave_no_usa_ia(self):
         with unittest.mock.patch.dict("os.environ", {}, clear=True):
@@ -277,7 +277,7 @@ class AnalisisTest(unittest.TestCase):
         with unittest.mock.patch.dict("os.environ", {"CLAVE_FALSA": "x"}), \
              unittest.mock.patch.object(analisis, "preguntar", side_effect=self.respuestas):
             programa = analisis.preparar(self.CFG, self.cola())
-        # la segunda noticia se descarta: su resumen trae un número que no está en la fuente
+        # the second story is discarded: its summary contains a number absent from the source
         self.assertEqual([p.titulo for p in programa.piezas], ["Filtración masiva"])
         self.assertIn("3 millones", programa.piezas[0].analisis)
         self.assertEqual(programa.titulo_en, "A new malware warning")
@@ -286,7 +286,7 @@ class AnalisisTest(unittest.TestCase):
         self.assertIn("Según Segu-Info: Filtración masiva.", textos)
         self.assertIn("Análisis desde la Línea de Comando.", textos)
         self.assertTrue(any("inteligencia artificial" in t and "Javier Velazquez" in t for t in textos))
-        self.assertEqual([s.idioma for s in segmentos if s.idioma == "en"], ["en", "en"])  # solo el bloque final
+        self.assertEqual([s.idioma for s in segmentos if s.idioma == "en"], ["en", "en"])  # only the final block
         notas = analisis.notas_html(programa)
         self.assertIn("https://a/1", notas)
         self.assertIn("generados con inteligencia artificial", notas)
@@ -303,7 +303,7 @@ class AnalisisTest(unittest.TestCase):
         self.assertEqual(analisis.numeros_inventados("Afectó a miles de usuarios", "Hit some users"), {"miles"})
         self.assertEqual(analisis.numeros_inventados("Afectó a miles de usuarios", "Thousands of users"), set())
         self.assertEqual(analisis.numeros_inventados("Expuso millones de datos", "Expuso 3 millones"), set())
-        self.assertEqual(analisis.numeros_inventados("Una milla", "nada"), set())  # "mil" como palabra entera
+        self.assertEqual(analisis.numeros_inventados("Una milla", "nada"), set())  # "mil" as a whole word
 
     def test_verificador_hace_reescribir_y_si_insiste_descarta(self):
         llamadas = []
@@ -316,7 +316,7 @@ class AnalisisTest(unittest.TestCase):
         pieza.titulo = "Algo pasó"
         with unittest.mock.patch.object(analisis, "preguntar", side_effect=responder):
             self.assertFalse(analisis.analizar({}, pieza, set()))
-        self.assertEqual(len(llamadas), 4)  # análisis, verificación, reescritura, verificación
+        self.assertEqual(len(llamadas), 4)  # analysis, verification, rewrite, verification
         self.assertIn("nombra a una empresa que no está", llamadas[2])
         self.assertEqual(pieza.analisis, "")
 
@@ -334,14 +334,14 @@ class TitulosYCapitulosTest(unittest.TestCase):
         self.assertEqual(podcast.titulo_episodio("Línea de Comando", "6/12", ["Hackeo a Mixpanel", "La NSA frena a la IA"]),
                          "Hackeo a Mixpanel, La NSA frena a la IA | Línea de Comando 6/12")
         largo = podcast.titulo_episodio("Línea de Comando", "6/12", ["A" * 60, "B" * 30])
-        self.assertNotIn("B", largo)  # no se pasa del largo
+        self.assertNotIn("B", largo)  # stays within the limit
 
     def test_capitulos_desde_las_secciones(self):
         tramos = [voz.Tramo("es", "texto", "Hola.", 0, 900), voz.Tramo("es", "seccion", "Ciberdefensa.", 65_000, 66_000),
                   voz.Tramo("es", "seccion", "Poder y tecnología.", 3_725_000, 3_726_000)]
         self.assertEqual(podcast.capitulos_html(tramos), "<p><b>Capítulos</b><br>(00:00) Apertura<br>"
                          "(01:05) Ciberdefensa<br>(1:02:05) Poder y tecnología</p>")
-        self.assertEqual(podcast.capitulos_html(tramos[:2]), "")  # menos de tres: sin capítulos
+        self.assertEqual(podcast.capitulos_html(tramos[:2]), "")  # fewer than three: no chapters
 
 
 class BlogTest(unittest.TestCase):
@@ -358,14 +358,14 @@ class BlogTest(unittest.TestCase):
                                    "ingles": {"fuente": "The Verge", "titulo": "Story", "resumen": "Simple text.",
                                               "enlace": "https://v/1", "titulo_original": "Orig"}})
             (carpeta / "episodios").mkdir()
-            (carpeta / "episodios/2026-12-05.mp3").write_bytes(b"x")  # solo el último tiene audio
-            # un episodio de antes del blog: se rellena con los títulos de sus notas
+            (carpeta / "episodios/2026-12-05.mp3").write_bytes(b"x")  # only the latest one has audio
+            # an episode from before the blog: fill it from the titles in its notes
             notas = '<ul><li>Linux · MuyLinux: <a href="https://m/1">Sale el kernel &amp; más</a></li></ul>'
             (carpeta / "episodios.json").write_text(json.dumps([{"archivo": "episodios/2026-11-20.mp3", "notas": notas}]))
             blog.escribir(carpeta, self.CFG, "https://x.github.io/ldc/")
 
             vieja = (carpeta / "blog/2026-11-30.html").read_text()
-            self.assertIn("Filtración &lt;masiva&gt;", vieja)  # escapado
+            self.assertIn("Filtración &lt;masiva&gt;", vieja)  # escaped
             self.assertIn("Análisis desde la Línea de Comando.", vieja)
             self.assertIn("ya no está disponible", vieja)
             self.assertIn('og:url" content="https://x.github.io/ldc/blog/2026-11-30.html"', vieja)
@@ -394,8 +394,8 @@ class TelegramTest(unittest.TestCase):
         textos = telegram.mensajes(self.CANAL, self.DATOS, "Línea de Comando", "https://x/blog/2026-12-06.html", "2026-12-06")
         self.assertEqual(len(textos), 1)
         texto = textos[0]
-        self.assertNotIn("Kernel", texto)  # otra sección
-        self.assertLess(texto.index("Con &lt;análisis&gt;"), texto.index("Sin análisis"))  # analizadas primero
+        self.assertNotIn("Kernel", texto)  # another section
+        self.assertLess(texto.index("Con &lt;análisis&gt;"), texto.index("Sin análisis"))  # analyzed first
         self.assertIn("Fuente: B &amp; C", texto)
         self.assertIn("&gt;_ <b>Línea de Comando</b> · Ciberdefensa · Domingo 6 de diciembre de 2026", texto)
         self.assertIn("https://x/blog/2026-12-06.html", texto)
@@ -437,7 +437,7 @@ class MainTest(unittest.TestCase):
                                    "seccion": [{"nombre": "S", "fuentes": [{"nombre": "F", "url": "u", "idioma": "es"}]}]})[0]
         ampliada, = principal.ampliar([(fuente, [])])
         self.assertEqual((ampliada[0].horas, ampliada[0].maximo), (72, 3))
-        self.assertEqual((fuente.horas, fuente.maximo), (36, 2))  # la original no cambia
+        self.assertEqual((fuente.horas, fuente.maximo), (36, 2))  # the original is unchanged
 
     def test_solo_sitio_rehace_con_la_direccion_nueva(self):
         with tempfile.TemporaryDirectory() as tmp:
@@ -448,7 +448,7 @@ class MainTest(unittest.TestCase):
             self.assertEqual(principal.main(["--salida", tmp, "--solo-sitio", "--base-url", "https://x.github.io/nuevo"]), 0)
             item = ET.parse(carpeta / "feed.xml").getroot().find("channel/item")
             self.assertEqual(item.find("enclosure").get("url"), "https://x.github.io/nuevo/episodios/2026-12-05.mp3")
-            self.assertEqual(item.find("guid").text, "radio-tecno-2026-12-05")  # el id no cambia: sin duplicados
+            self.assertEqual(item.find("guid").text, "radio-tecno-2026-12-05")  # id stays unchanged: no duplicates
             self.assertTrue((carpeta / "index.html").exists())
 
     def test_avisar_github_escribe_la_salida(self):

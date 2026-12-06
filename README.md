@@ -1,73 +1,92 @@
-# Radio Tecno
+# Línea de Comando · AI news podcast
 
-Un podcast diario de unos 30 minutos con noticias de IA, Google, Microsoft, NVIDIA,
-programación, Python, Linux y repos de GitHub, armado con Python. Lee los feeds RSS de
-`feeds.toml`, elige las noticias nuevas y las pasa a voz con
-[edge-tts](https://github.com/rany2/edge-tts): **primero todas en español** (voz de Elena) y
-**después todas en inglés** (voz de Aria, un 10 % más lenta), para practicar el idioma.
+**A daily Spanish-language tech news podcast that produces itself.** Every morning a GitHub
+Actions job reads ~50 RSS feeds, has an LLM pick and summarize the most relevant stories in its
+own words, writes an opinionated analysis of the top three, turns everything into audio with a
+female neural voice, and publishes it as a podcast (Spotify, RSS), a blog with a permanent
+archive, and an installable phone app that highlights each word as it is spoken.
 
-- **Escuchar leyendo:** `escuchar.html` muestra el texto del episodio y marca cada palabra
-  mientras suena (sirve para aprender inglés). Tocar una palabra salta a ese momento; se puede
-  bajar la velocidad a 0.8× y retoma donde quedó. AntennaPod también muestra la transcripción
-  (subtítulos `.vtt` en el feed).
-- **Blog con historial:** la portada del sitio es el blog de Línea de Comando: el último episodio, la app
-  para instalar y una entrada por día con resúmenes, análisis y fuentes, que queda para siempre
-  (el audio, solo 7 días). Archivo completo en `archivo.html`.
-- **App para el celular y compartir:** el sitio se instala como app (PWA, sin tienda) y cada
-  episodio se puede mandar por WhatsApp u otra app: el audio (MP3, menos de 16 MB), el texto
-  completo o el link.
+The show's angle is **technology, cyber defense and power**: every story is read through three
+lenses at once: the code, the security risk, and who gains or loses power.
 
-- **No usa IA ni claves:** lee el título y la bajada que trae cada fuente.
-- **No llena el celular:** se escucha por streaming y el sitio guarda solo los últimos 7
-  episodios (unos 13 MB cada uno: ojo con los datos móviles, mejor con wifi).
-- **No usa la PC:** GitHub Actions lo arma todos los días a la madrugada (hora de Argentina) y lo
-  publica en GitHub Pages. Tiene dos corridas de respaldo más tarde, reintenta los feeds y la
-  subida, y si un día trae pocas noticias amplía la búsqueda para acercarse a los 30 minutos.
+🎧 **Listen / install the app:** [the-heimdallr.github.io/capa-news-podcast](https://the-heimdallr.github.io/capa-news-podcast/) ·
+📡 **RSS:** [feed.xml](https://the-heimdallr.github.io/capa-news-podcast/feed.xml)
 
-## Cómo está hecho
+## Highlights
 
-| Archivo | Qué hace |
-|---------|----------|
-| `feeds.toml` | Configuración: fuentes por sección, voces y topes. Para cambiar las noticias, se toca solo esto |
-| `radio/feeds.py` | Baja los feeds y lee RSS 2.0 y Atom con `urllib` y `xml.etree` (librería estándar) |
-| `radio/guion.py` | Elige las noticias hasta llenar unos 30 minutos (proporción configurable con `proporcion_en`, por defecto 70 % en inglés, una por fuente por vuelta, sin repetir) y arma el guion |
-| `radio/voz.py` | Pasa cada segmento a MP3 con edge-tts (`asyncio`), los pega y guarda el momento de cada palabra |
-| `radio/podcast.py` | Guarda el episodio y su transcripción (JSON y VTT), borra los viejos y escribe `feed.xml` e `index.html` |
-| `radio/escuchar.html` | La página que marca la palabra que suena y comparte audio, texto o link (JavaScript: en el navegador no corre Python) |
-| `radio/app/` | Service worker e íconos para instalarlo como app en el celular |
-| `radio/__main__.py` | El programa: `python -m radio` |
-| `.github/workflows/episodio.yml` | La corrida diaria en GitHub y la publicación en la rama `gh-pages` |
+- **Zero-cost pipeline.** Python standard library + [edge-tts](https://github.com/rany2/edge-tts),
+  GitHub Actions as the scheduler and GitHub Pages as the host. No servers, no paid services.
+- **LLM with guardrails.** The model (Groq, with fallback providers) selects, summarizes and
+  analyzes, but generated text is thrown away if it contains any number or quantity word that
+  is not in the source, and a second model pass checks each analysis against the article for
+  invented facts (one rewrite, then it is dropped). If the AI is unavailable the episode is
+  still built, in a plain "read the sources" format.
+- **Word-level sync.** Audio is synthesized per segment and stitched together while keeping each
+  word's timestamp, which feeds a WebVTT transcript, Spotify chapters and a "listen while
+  reading" page that highlights the current word (0.8× to 2×, resumes where you left off).
+- **Installable PWA.** Manifest, service worker (network-first, offline text) and native share
+  sheet: send the MP3, the full transcript or the link to WhatsApp or any app.
+- **Blog with history.** Each episode leaves a JSON file with its content, which is the single
+  source for the blog entry, the archive page and the Telegram posts. Text stays forever; audio
+  is kept for the last 7 days.
+- **Resilient scheduling.** Off-the-hour cron plus two backup runs that no-op if today's episode
+  exists, retries for feeds, TTS and the Pages push, and a wider search on slow news days.
+- **Learning feature.** The episode ends with "the story of the day in English", in simple
+  B1-level English read more slowly.
 
-## Usarlo en la PC
+## How it works
+
+```mermaid
+flowchart LR
+    A[RSS feeds<br/>feeds.toml] --> B[feeds.py<br/>download + parse]
+    B --> C[analisis.py<br/>LLM: pick, summarize,<br/>analyze, verify]
+    C -- AI unavailable --> D[guion.py<br/>plain script]
+    C --> E[voz.py<br/>edge-tts + word timings]
+    D --> E
+    E --> F[podcast.py<br/>MP3, VTT, RSS feed]
+    F --> G[blog.py<br/>blog + archive]
+    G --> H[(gh-pages)]
+    H --> I[Spotify / podcast apps]
+    H --> J[PWA + blog]
+    H --> K[telegram.py<br/>3 topic channels]
+```
+
+| File | Role |
+|---|---|
+| `feeds.toml` | All configuration: sources by section, voices, AI providers, Telegram channels |
+| `radio/feeds.py` | Downloads and parses RSS 2.0 and Atom with `urllib` and `xml.etree` |
+| `radio/analisis.py` | LLM step: selection, own-words summaries, persona-driven analysis, fact checks |
+| `radio/guion.py` | Fallback script without AI (titles and source text, by language and section) |
+| `radio/voz.py` | Text to MP3 with edge-tts (`asyncio`), keeping each word's timestamp |
+| `radio/podcast.py` | Episode files, transcript (JSON + VTT), chapters, RSS feed, PWA files |
+| `radio/blog.py` | Blog home, one page per day, monthly archive, Open Graph previews |
+| `radio/telegram.py` | Posts each day's stories to three Telegram channels by topic |
+| `radio/escuchar.html` | "Listen while reading" page with word highlighting and sharing (the only sizable JavaScript, because it runs in the browser) |
+| `marca/` | Brand kit: tone of voice, logo, cover art and the script that draws them |
+| `.github/workflows/episodio.yml` | Daily build and publish to the `gh-pages` branch |
+
+## Run it locally
 
 ```bash
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
-.venv/bin/python -m radio --dry-run        # muestra el guion, sin audio
-.venv/bin/python -m radio                  # arma publico/episodios/AAAA-MM-DD.mp3
-.venv/bin/python -m http.server -d publico # http://localhost:8000 (este servidor no deja saltar en el audio; GitHub Pages sí)
+.venv/bin/python -m radio --dry-run          # print today's script, no audio
+.venv/bin/python -m radio                    # build publico/episodios/YYYY-MM-DD.mp3 and the site
+.venv/bin/python -m radio --sin-ia           # force the plain format without AI
+.venv/bin/python -m radio --solo-sitio       # rebuild feed, blog and app without a new episode
+.venv/bin/python -m radio.telegram --dry-run # show the Telegram posts without sending them
+.venv/bin/python -m http.server -d publico   # http://localhost:8000
 .venv/bin/python -m unittest discover tests
 ```
 
-## Escucharlo en el celular
+The AI step needs `RADIO_GROQ_API_KEY` (optionally `RADIO_NVIDIA_API_KEY`) in the environment;
+without it the episode falls back to the plain format. In GitHub they are repository secrets,
+as is `LINEA_TELEGRAM_TOKEN` for the channels.
 
-**Para leer mientras escuchás:** abrí https://the-heimdallr.github.io/capa-news-podcast/ en el navegador
-del celular con Chrome y tocá «📲 Instalar la app en el celular» (o menú ⋮ → Instalar app).
-Queda con ícono propio y abre sin barra del navegador. En cada episodio, «📖 Escuchar leyendo y
-compartir» tiene los botones **🎧 Audio**, **📝 Texto** y **🔗 Link**, que abren el menú de compartir
-del celular (WhatsApp, Telegram, etc.). Si el audio tarda en bajar, hay que tocar 🎧 una segunda vez.
+## Notes
 
-**Como podcast:**
-
-1. Instalá **AntennaPod** (gratis, de código abierto; F-Droid o Play Store).
-2. **Agregar podcast → Agregar podcast por dirección RSS**:
-   `https://the-heimdallr.github.io/capa-news-podcast/feed.xml`
-3. En la configuración del podcast, dejá **Descarga automática** apagada: con el botón ▶ se escucha
-   por streaming, sin ocupar memoria.
-
-## Ideas para seguir experimentando
-
-- Sumar un feed nuevo en `feeds.toml` y ver el resultado con `--dry-run`.
-- Cambiar las voces o la velocidad del inglés en `feeds.toml` (`edge-tts --list-voices`; siempre de mujer).
-- Agregar una música de entrada (pegar un MP3 corto al principio, con el mismo formato: 24 kHz mono).
-- Leer el resumen de cada noticia de la página original cuando el feed trae poco texto.
+- The code identifiers and the podcast content are in Spanish because the show is in Spanish;
+  comments and documentation are in English.
+- Summaries are written in the model's own words and always credit and link the original
+  outlet; without AI, the blog stores only titles and links, never the outlets' text.
+- The voice is always a female voice (`es-AR-ElenaNeural`, `en-US-AriaNeural`).

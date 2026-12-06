@@ -1,6 +1,6 @@
-"""Rehace el logo, los íconos de la app y la portada de Línea de Comando (ver marca/MARCA.md).
+"""Rebuilds the Línea de Comando logo, app icons and cover (see marca/MARCA.md).
 
-Necesita Pillow, que no es dependencia del podcast: instalarlo aparte y solo para esto.
+Requires Pillow, which is not a podcast dependency: install it separately and only for this.
     pip install --target /tmp/pil pillow && python3 marca/generar.py /tmp/pil
 """
 import sys
@@ -13,19 +13,19 @@ AMARILLO, TEXTO, GRIS, AZUL = "#FFD54A", "#E5E7EB", "#9CA3AF", "#60A5FA"
 MONO = "/usr/share/fonts/truetype/dejavu/DejaVuSansMono-Bold.ttf"
 SANS = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"
 
-# Logo en una grilla de 512: una ventana de terminal con el cursor >_ en amarillo.
-# Todo queda dentro del 80 % central, así el ícono se puede recortar en círculo (maskable).
+# Logo on a 512 grid: a terminal window with a yellow >_ cursor.
+# Everything stays inside the central 80%, so the icon can be cropped to a circle (maskable).
 VENTANA = (80, 112, 432, 400)
 ALTO_BARRA = 50
 PUNTOS = [(118, 137), (150, 137), (182, 137)]
-SIGNO = (205, 262, 150)        # el ">": x, y, tamaño de letra
-BLOQUE = (262, 298, 352, 320)  # el cursor "_" como bloque: x0, y0, x1, y1
+SIGNO = (205, 262, 150)        # the ">": x, y, font size
+BLOQUE = (262, 298, 352, 320)  # the "_" cursor as a block: x0, y0, x1, y1
 
 
 def _ventana(d: ImageDraw.ImageDraw, x0, y0, x1, y1, barra, radio, puntos, r_punto) -> None:
-    d.rounded_rectangle([x0, y0, x1, y1], radius=radio, fill=BARRA)          # toda la ventana del color de la barra
-    d.rounded_rectangle([x0, y0 + barra, x1, y1], radius=radio, fill=PANEL)  # el cuerpo encima
-    d.rectangle([x0, y0 + barra, x1, y0 + barra + radio], fill=PANEL)       # el cuerpo arranca recto bajo la barra
+    d.rounded_rectangle([x0, y0, x1, y1], radius=radio, fill=BARRA)          # entire window in bar color
+    d.rounded_rectangle([x0, y0 + barra, x1, y1], radius=radio, fill=PANEL)  # panel above
+    d.rectangle([x0, y0 + barra, x1, y0 + barra + radio], fill=PANEL)       # panel starts flush below the bar
     for cx, cy in puntos:
         d.ellipse([cx - r_punto, cy - r_punto, cx + r_punto, cy + r_punto], fill=PUNTO)
 
@@ -60,7 +60,7 @@ def logo_svg(ruta: str) -> None:
 
 
 def portada(ruta: str, n: int = 3000) -> None:
-    """Una terminal con los tres temas como comandos, el nombre, el lema y la firma."""
+    """A terminal with the three topics as commands, name, tagline and signature."""
     img = Image.new("RGB", (n, n), FONDO)
     d = ImageDraw.Draw(img)
     x0, y0, x1, y1 = 420, 380, 2580, 1640
@@ -70,7 +70,7 @@ def portada(ruta: str, n: int = 3000) -> None:
         y = y0 + 380 + i * 300
         d.text((x0 + 160, y), ">", font=mono, anchor="lm", fill=AMARILLO)
         d.text((x0 + 330, y), palabra, font=mono, anchor="lm", fill=TEXTO)
-        if i == 2:  # el cursor al final de la última línea
+        if i == 2:  # cursor at the end of the last line
             fin = x0 + 330 + d.textlength(palabra, font=mono) + 40
             d.text((fin, y), "_", font=mono, anchor="lm", fill=AMARILLO)
     d.text((n / 2, 2040), "LÍNEA DE COMANDO", font=ImageFont.truetype(MONO, 250), anchor="mm", fill=AMARILLO)

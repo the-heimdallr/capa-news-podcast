@@ -1,4 +1,4 @@
-"""El blog de Capa 8: la portada del sitio, una entrada por día y el archivo completo.
+"""El blog de Línea de Comando: la portada del sitio, una entrada por día y el archivo completo.
 
 Cada episodio deja `contenido/AAAA-MM-DD.json` (secciones, títulos, resúmenes, análisis
 y enlaces). Esos archivos no se borran nunca: son el historial. El audio sí se borra
@@ -54,7 +54,7 @@ footer{color:var(--suave);font-size:.85rem;border-top:1px solid #fff2;margin-top
 """
 
 INSTALAR = """<div class="panel" id="app">
-<h2>📲 La app de Capa 8</h2>
+<h2>📲 La app de Línea de Comando</h2>
 <p>Instalala en el celular para escuchar cada mañana, leer el texto mientras suena y compartir el audio o el texto por WhatsApp.
 Es gratis, no ocupa casi lugar y no pide datos.</p>
 <p class="botones"><button id="instalar" hidden>Instalar la app</button>
@@ -198,7 +198,7 @@ def _entrada(carpeta: Path, cfg: dict, datos: dict, base: str) -> str:
         partes.append(f'<p class="fuente">Fuente: {escape(p["fuente"])} · '
                       f'<a href="{escape(p["enlace"])}" rel="noopener">{escape(p.get("titulo_original") or p["titulo"])}</a></p>')
         if p.get("analisis"):
-            partes.append(f'<blockquote><b>El análisis de Capa 8.</b> {escape(p["analisis"])}</blockquote>')
+            partes.append(f'<blockquote><b>Análisis desde la Línea de Comando.</b> {escape(p["analisis"])}</blockquote>')
         partes.append("</div>")
     if ingles := datos.get("ingles"):
         partes.append(f'<h2 class="seccion">La noticia del día en inglés</h2><blockquote class="ingles" lang="en">'

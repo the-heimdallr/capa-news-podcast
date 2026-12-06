@@ -1,4 +1,4 @@
-"""Capa 8 con IA: elegir las noticias, resumirlas con palabras propias y comentarlas.
+"""Línea de Comando con IA: elegir las noticias, resumirlas con palabras propias y comentarlas.
 
 La IA reemplaza la lectura textual de las fuentes (que no son nuestras) por resúmenes
 propios, y suma un análisis con la mirada de Javier Velazquez. Si no hay clave o la IA
@@ -30,9 +30,9 @@ MAX_TEXTO_FUENTE = 3000
 MAX_CANDIDATAS = 100
 ESPERA_MAXIMA = 65  # segundos que se espera si el proveedor pide frenar (429)
 INTENTOS = 3
-PERMITIDOS = {"7", "8"}  # «Capa 8» y las 7 capas de red: no son datos de la noticia
+PERMITIDOS = {"7", "8"}  # las 7 capas de red y la «capa 8» (el factor humano): no son datos de la noticia
 
-PERSONA = """Sos el analista de «Capa 8», un podcast diario de tecnología, ciberdefensa y poder.
+PERSONA = """Sos el analista de «Línea de Comando», un podcast diario de tecnología, ciberdefensa y poder.
 Escribís con la mirada de Javier Velazquez: programador, especialista en ciberdefensa y politólogo, desde Argentina.
 Tu análisis cruza tres capas: la técnica (cómo funciona y qué cambia para quienes programan o usan la tecnología),
 la de seguridad (riesgos, amenazas y cómo defenderse) y la política (quién gana o pierde poder, regulación,
@@ -46,7 +46,7 @@ Tono (ver marca/MARCA.md): informado, directo y con ironía para el humo; serio 
 - Cerrá con un remate: una idea filosa o una pregunta que quede picando.
 - No imites a ningún locutor ni persona real, ni uses frases o muletillas conocidas de nadie.
 - Las tres capas se notan sin anunciarlas: no arranques párrafos con "Técnicamente", "En el plano de seguridad" ni "Políticamente".
-- No inventes experiencia propia, clientes, casos ni anécdotas: Capa 8 es un podcast, no una empresa.
+- No inventes experiencia propia, clientes, casos ni anécdotas: Línea de Comando es un podcast, no una empresa.
 Reglas:
 - Usá solo los hechos del texto de la noticia. No agregues cifras, fechas, nombres ni datos que no estén.
 - Si algo no se sabe, decilo. No especules como si fuera un hecho.
@@ -92,7 +92,7 @@ def disponible(cfg_ia: dict) -> bool:
 
 def _post(url: str, clave: str, cuerpo: dict) -> dict:
     pedido = urllib.request.Request(url, data=json.dumps(cuerpo).encode(), method="POST", headers={
-        "Authorization": f"Bearer {clave}", "Content-Type": "application/json", "User-Agent": "capa8-podcast"})
+        "Authorization": f"Bearer {clave}", "Content-Type": "application/json", "User-Agent": "linea-de-comando-podcast"})
     with urllib.request.urlopen(pedido, timeout=120) as respuesta:
         return json.loads(respuesta.read())
 
@@ -182,7 +182,7 @@ def elegir(cfg_ia: dict, candidatas: list[tuple[Fuente, Noticia]], usados: set[s
     cantidad, comentarios = cfg_ia.get("noticias", 20), cfg_ia.get("comentarios", 3)
     lista = "\n".join(f"{i}. [{f.seccion}] {f.nombre}: {n.titulo}" for i, (f, n) in enumerate(candidatas))
     pedido = (f"Estas son las noticias candidatas de hoy:\n{lista}\n\n"
-              f"Elegí las {cantidad} más relevantes para Capa 8, con equilibrio entre secciones y sin repetir el mismo "
+              f"Elegí las {cantidad} más relevantes para Línea de Comando, con equilibrio entre secciones y sin repetir el mismo "
               f"tema. Priorizá el impacto en seguridad, en el poder (empresas, Estados, regulación) y en quienes "
               f"programan. De esas, marcá las {comentarios} más fuertes para analizar y 1 para contarla en inglés. "
               'Respondé solo con JSON: {"noticias": [números], "analizar": [números], "ingles": número}')
@@ -225,17 +225,17 @@ No hizo falta ningún hacker de película: alcanzaba con saber la dirección. El
 de lanzar rápido y asegurar después, si sobra tiempo. Y nunca sobra. Para quien programa, la lección es aburrida pero \
 efectiva: lo que no tiene contraseña es público. Para quien se atendió en esa clínica, el riesgo es concreto: con esos \
 datos se arman estafas a medida. Y del lado del Estado, la pregunta incómoda: si contrata estos sistemas, ¿quién los \
-revisa antes de que lleguen a la gente? Porque la capa 8 no falla sola: alguien decide no mirar."""
+revisa antes de que lleguen a la gente? Porque el error casi nunca está en el código: está en quien decide no mirar."""
 
 
 def analizar(cfg_ia: dict, pieza: Pieza, usados: set[str]) -> bool:
     original = f"{pieza.noticia.titulo}\n{texto_de(pieza.noticia)}"
-    pedido = (f"Así suena un análisis de Capa 8 (es un caso inventado: copiá el estilo, no los datos):\n"
+    pedido = (f"Así suena un análisis de Línea de Comando (es un caso inventado: copiá el estilo, no los datos):\n"
               f"{EJEMPLO_ANALISIS}\n\n"
               f"Noticia de {pieza.fuente.nombre}:\n{original}\n\n"
-              f"Escribí el análisis de Capa 8 sobre esta noticia, con ese estilo: entre 120 y 200 palabras, cruzando "
+              f"Escribí el análisis de Línea de Comando sobre esta noticia, con ese estilo: entre 120 y 200 palabras, cruzando "
               f"lo técnico, la seguridad y el poder solo donde aporten y sin anunciar cada capa. No empieces con "
-              f"\"En Capa 8\". Usá solo hechos de la noticia: no agregues detalles técnicos que no dice. Cerrá con un "
+              f"\"En Línea de Comando\" ni con \"Desde la Línea de Comando\". Usá solo hechos de la noticia: no agregues detalles técnicos que no dice. Cerrá con un "
               "remate o una pregunta para quien escucha. Respondé solo con el texto del análisis.")
     try:
         texto = _limpio(preguntar(cfg_ia, PERSONA, pedido, 1500, usados, temperatura=0.7),
@@ -314,7 +314,7 @@ def armar(programa: Programa, titulo_radio: str, autor: str, dia: datetime) -> l
         segmentos.append(Segmento("es", oracion(f"Según {p.fuente.nombre}: {p.titulo}"), "titulo"))
         segmentos.append(Segmento("es", p.resumen))
         if p.analisis:
-            segmentos.append(Segmento("es", "El análisis de Capa 8.", "titulo"))
+            segmentos.append(Segmento("es", "Análisis desde la Línea de Comando.", "titulo"))
             segmentos.append(Segmento("es", p.analisis))
     if programa.ingles:
         segmentos.append(Segmento("es", "Y para practicar, la noticia del día en inglés.", "seccion"))

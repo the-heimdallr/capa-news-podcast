@@ -12,8 +12,8 @@
 #   filtro = [...]   solo noticias con alguna de esas palabras (para fuentes generales)
 
 [radio]
-titulo = "Capa 8"
-titulo_feed = "Capa 8 · Tecnología, ciberdefensa y poder"   # nombre en Spotify y apps de podcast (hay otros "Capa 8")
+titulo = "Línea de Comando"
+titulo_feed = "Línea de Comando · Tecnología, ciberdefensa y poder"   # nombre en Spotify y apps de podcast
 descripcion = "Tecnología, ciberdefensa y poder: noticias diarias de IA, programación, seguridad y la política detrás de la tecnología, con la mirada de un programador, especialista en ciberdefensa y politólogo. Al final, la noticia del día en inglés."
 autor = "Javier Velazquez"
 email = "javiervelazquez9@proton.me"   # público en el feed: Spotify lo usa para verificar al dueño
@@ -31,7 +31,7 @@ max_por_fuente = 2
 max_caracteres_resumen = 700   # cuánto se lee de cada noticia (unos 40 segundos)
 episodios_guardados = 7        # los más viejos se borran del sitio
 
-# Capa 8 con IA: elige las noticias, las resume con palabras propias y analiza las más
+# Línea de Comando con IA: elige las noticias, las resume con palabras propias y analiza las más
 # fuertes con la mirada de Javier. Si no hay clave o la IA falla, el episodio sale como
 # antes (lectura de las fuentes). Las claves van en secretos de GitHub, nunca acá.
 [ia]

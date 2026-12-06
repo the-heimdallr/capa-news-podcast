@@ -1,12 +1,12 @@
-# Kit de marca · Capa 8
+# Kit de marca · Línea de Comando
 
-Guía para cualquier persona o IA que escriba, diseñe o grabe algo de Capa 8: el podcast,
+Guía para cualquier persona o IA que escriba, diseñe o grabe algo de Línea de Comando: el podcast,
 el blog, la app, los canales de Telegram y los perfiles. Si algo no está acá, se decide
 con Javier y se suma.
 
 ## 1. Qué es
 
-**Capa 8 · Tecnología, ciberdefensa y poder.** Un podcast diario, con blog y app, que
+**Línea de Comando · Tecnología, ciberdefensa y poder.** Un podcast diario, con blog y app, que
 cuenta las noticias de tecnología y las analiza desde tres capas a la vez:
 
 | Capa | Pregunta que se hace | De dónde viene |
@@ -15,17 +15,22 @@ cuenta las noticias de tecnología y las analiza desde tres capas a la vez:
 | Seguridad | ¿Qué riesgo abre, quién puede atacar y cómo se defiende? | Javier en ciberdefensa |
 | Poder | ¿Quién gana y quién pierde poder? ¿Qué regula o desregula el Estado? | Javier politólogo |
 
-**El nombre.** En redes, el modelo OSI tiene 7 capas técnicas. "Capa 8" es el chiste de
-la gente de sistemas para decir que el problema no está en los cables sino en las
-personas. Acá la capa 8 también es la política, el poder y las decisiones humanas que
-hay detrás de cada tecnología.
+**El nombre.** "Línea de Comando" tiene doble sentido, y los dos son el podcast:
+- la **línea de comandos**, la terminal donde se programa y se administran sistemas
+  (la capa técnica y la de seguridad);
+- la **línea de mando**, la cadena de decisiones de un Estado, unas fuerzas armadas o una
+  empresa (la capa del poder).
+Elegido por Javier el 06/12/2026, después de descartar "Capa 8": había al menos 7
+podcasts con ese nombre y uno es la marca comercial Capa8® de una consultora de
+ciberseguridad (ver `marca/COMPETENCIA.md`). La idea de la "capa 8" (el factor humano)
+sigue viva en el tono: el problema casi nunca está en el código, sino en quien decide.
 
 **Para quién.** Gente de habla hispana (sobre todo de Argentina y Latinoamérica) que
 trabaja o estudia programación, seguridad informática o ciencias sociales, y quiere
 entender la tecnología más allá del anuncio de prensa. Escuchan mientras viajan o
 trabajan: 15 a 25 minutos, todas las mañanas.
 
-**Firma.** "Capa 8, con Javier Velazquez". Los resúmenes y el análisis los escribe una
+**Firma.** "Línea de Comando, con Javier Velazquez". Los resúmenes y el análisis los escribe una
 IA con la mirada de Javier, y eso se dice siempre (en el audio, en el blog y en las
 notas). Cuando Javier grabe su propia voz, esa parte se presenta como suya.
 
@@ -38,7 +43,7 @@ notas). Cuando Javier grabe su propia voz, esa parte se presenta como suya.
 El estilo de la radio de tecnología rioplatense irreverente de los 90 y 2000, con
 referentes como Mario Pergolini: alguien que sabe del tema, no se deja impresionar por
 el marketing, habla rápido y claro, se ríe de la exageración y le habla al oyente como a
-un par. Es una **inspiración de actitud**, no una imitación: Capa 8 no copia frases,
+un par. Es una **inspiración de actitud**, no una imitación: Línea de Comando no copia frases,
 muletillas ni la voz de nadie, y nunca dice ni insinúa ser esa persona. Por eso las
 instrucciones de la IA describen los rasgos y no nombran a nadie.
 
@@ -74,7 +79,7 @@ instrucciones de la IA describen los rasgos y no nombran a nadie.
 | Pieza | Tono |
 |---|---|
 | Resúmenes de noticias | Neutros y claros. Sin opinión ni ironía: son los hechos. |
-| "El análisis de Capa 8" | Acá va todo el estilo: ironía con el humo, las tres capas y el remate. |
+| "Análisis desde la Línea de Comando" | Acá va todo el estilo: ironía con el humo, las tres capas y el remate. |
 | Apertura y cierre | Cortos, con energía, de entrada directa. |
 | Noticia del día en inglés | Inglés simple, nivel B1, neutro: es para practicar. |
 | Telegram | Una línea con gancho, el análisis y el link. Sin emojis de más (uno o dos como máximo). |
@@ -102,19 +107,19 @@ una voz de mujer de licencia comercial (T-014).
 | `marca/logo-1024.png` | Perfiles: Telegram, Spotify, GitHub, redes. |
 | `radio/app/icono-192.png`, `icono-512.png` | La app y el ícono del sitio. |
 
-**Idea.** Cuatro capas apiladas. Las tres de abajo, grises, son las capas técnicas. La de
-arriba, amarilla y con el 8, es la capa humana: las personas, la política y el poder.
+**Idea.** Una ventana de terminal con el cursor `>_` en amarillo: el lugar donde se dan
+las órdenes. Es la línea de comandos y, a la vez, la línea de mando.
 
 **Reglas.** Siempre sobre el fondo oscuro de la marca, con margen libre alrededor de al
-menos la altura de una capa gris. No se estira, no se rota, no se cambian los colores y
-no se le agregan sombras ni efectos. En tamaños de menos de 32 px se usa solo la capa
-amarilla con el 8.
+menos la altura de la barra de la ventana. No se estira, no se rota, no se cambian los
+colores y no se le agregan sombras ni efectos. En tamaños de menos de 32 px se usa solo
+el `>_` amarillo sobre el fondo.
 
 ## 5. Portada
 
 `marca/portada-3000.png` (la publica el sitio como `portada.png`): 3000 × 3000 px, para
-Spotify y el feed. Las 8 capas numeradas, "CAPA 8" en amarillo, el lema y "con Javier
-Velazquez". Se rehace con `marca/generar.py` (logo, íconos y portada; instrucciones adentro) si
+Spotify y el feed. Una terminal con tres comandos (`> tecnología`, `> ciberdefensa`,
+`> poder_`), "LÍNEA DE COMANDO" en amarillo, el lema y "con Javier Velazquez". Se rehace con `marca/generar.py` (logo, íconos y portada; instrucciones adentro) si
 cambia el lema o la firma.
 
 ## 6. Colores
@@ -123,7 +128,7 @@ cambia el lema o la firma.
 |---|---|---|
 | Fondo | `#111827` | Fondo de todo: sitio, app, portada y logo. La marca es oscura. |
 | Panel | `#1F2937` | Tarjetas y recuadros del blog. |
-| Capa 8 (amarillo) | `#FFD54A` | El acento: logo, títulos de sección, botones y la capa humana. Usarlo poco. |
+| Línea de Comando (amarillo) | `#FFD54A` | El acento: logo, títulos de sección, botones y la capa humana. Usarlo poco. |
 | Texto | `#E5E7EB` | Texto principal. |
 | Gris suave | `#9CA3AF` | Fechas, fuentes y textos secundarios. |
 | Azul enlace | `#60A5FA` | Links y todo lo que está en inglés. |
@@ -150,15 +155,14 @@ Velazquez.
 
 **Descripción larga:** la de `feeds.toml` (`descripcion`).
 
-**Apertura del episodio:** "Hola, ¿qué tal? Esto es Capa 8: tecnología, ciberdefensa y
+**Apertura del episodio:** "Hola, ¿qué tal? Esto es Línea de Comando: tecnología, ciberdefensa y
 poder. Hoy es (día). Vienen (N) noticias y el análisis de las (K) que más pesan."
 
-**Nombre en Spotify y apps de podcast:** "Capa 8 · Tecnología, ciberdefensa y poder"
-(`titulo_feed`). Hay al menos otros 7 podcasts llamados "Capa 8": el subtítulo nos
-distingue y suma palabras que la gente busca. En el audio, el blog y la app se dice
-"Capa 8" a secas.
+**Nombre en Spotify y apps de podcast:** "Línea de Comando · Tecnología, ciberdefensa y
+poder" (`titulo_feed`): el subtítulo suma palabras que la gente busca. En el audio, el
+blog y la app se dice "Línea de Comando" a secas.
 
-**Cierre:** "Eso fue Capa 8. Si te sirvió, seguinos en Spotify o en tu app de podcasts,
+**Cierre:** "Eso fue Línea de Comando. Si te sirvió, seguinos en Spotify o en tu app de podcasts,
 dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana, más."
 
 **Aviso de IA (siempre):** "Los resúmenes y el análisis están hechos con inteligencia
@@ -167,7 +171,7 @@ artificial a partir de las noticias, con la mirada de Javier Velazquez."
 **Formato para Telegram (T-017):**
 
 ```
-🟨 Capa 8 · (sección) · (fecha)
+>_ Línea de Comando · (sección) · (fecha)
 (Título del análisis)
 
 (Análisis)

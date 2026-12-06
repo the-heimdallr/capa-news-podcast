@@ -1,4 +1,8 @@
-# Competencia de Capa 8 (06/12/2026)
+# Competencia de Línea de Comando (06/12/2026)
+
+> **Decisión del 06/12/2026:** por lo que muestra este relevamiento, el podcast dejó de
+> llamarse Capa 8 y pasó a ser **Línea de Comando**. Las tablas de abajo quedan como
+> registro de por qué.
 
 Relevamiento hecho buscando en la web el 06/12/2026, más la captura de la búsqueda
 "capa 8" en Spotify (celular de Javier). Se repite cada tanto, porque los podcasts

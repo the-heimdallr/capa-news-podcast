@@ -2,7 +2,7 @@
 // y el último texto abran aunque no haya señal. Siempre prueba la red primero (los
 // episodios cambian todos los días) y usa lo guardado solo si la red falla.
 // Los MP3 no se guardan: pesan unos 10 MB cada uno.
-const CACHE = "capa8-v2";  // cambiar el número fuerza a los celulares a bajar todo de nuevo
+const CACHE = "ldc-v3";  // cambiar el número fuerza a los celulares a bajar todo de nuevo
 
 self.addEventListener("install", evento => {
   evento.waitUntil(caches.open(CACHE).then(c => c.addAll(["./", "escuchar.html", "episodios.json"])));

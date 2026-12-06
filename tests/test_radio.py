@@ -259,8 +259,8 @@ class AnalisisTest(unittest.TestCase):
         usados.add("Falsa m")
         if "candidatas" in usuario:
             return '```json\n{"noticias": [0, 1], "analizar": [0], "ingles": 1}\n```'
-        if "análisis de Capa 8" in usuario:
-            return "En Capa 8 vemos que 3 millones de registros expuestos son un problema político. " * 4
+        if "análisis de Línea de Comando" in usuario:
+            return "En Línea de Comando vemos que 3 millones de registros expuestos son un problema político. " * 4
         if "News from" in usuario:
             return '{"title": "A new malware warning", "summary": "The agency published 2 advisories."}'
         if "Filtran" in usuario:
@@ -279,10 +279,10 @@ class AnalisisTest(unittest.TestCase):
         self.assertEqual([p.titulo for p in programa.piezas], ["Filtración masiva"])
         self.assertIn("3 millones", programa.piezas[0].analisis)
         self.assertEqual(programa.titulo_en, "A new malware warning")
-        segmentos = analisis.armar(programa, "Capa 8", "Javier Velazquez", AHORA)
+        segmentos = analisis.armar(programa, "Línea de Comando", "Javier Velazquez", AHORA)
         textos = [s.texto for s in segmentos]
         self.assertIn("Según Segu-Info: Filtración masiva.", textos)
-        self.assertIn("El análisis de Capa 8.", textos)
+        self.assertIn("Análisis desde la Línea de Comando.", textos)
         self.assertTrue(any("inteligencia artificial" in t and "Javier Velazquez" in t for t in textos))
         self.assertEqual([s.idioma for s in segmentos if s.idioma == "en"], ["en", "en"])  # solo el bloque final
         notas = analisis.notas_html(programa)
@@ -299,7 +299,7 @@ class AnalisisTest(unittest.TestCase):
 
     def test_numeros_inventados_y_json(self):
         self.assertEqual(analisis.numeros_inventados("Hubo 1.500 casos y 20 %", "hubo 1500 casos"), {"20"})
-        self.assertEqual(analisis.numeros_inventados("En Capa 8", "nada", analisis.PERMITIDOS), set())
+        self.assertEqual(analisis.numeros_inventados("En Línea de Comando", "nada", analisis.PERMITIDOS), set())
         self.assertEqual(analisis.leer_json('Claro: {"a": 1} listo'), {"a": 1})
         with self.assertRaises(ValueError):
             analisis.leer_json("sin json")
@@ -307,10 +307,10 @@ class AnalisisTest(unittest.TestCase):
 
 class TitulosYCapitulosTest(unittest.TestCase):
     def test_titulo_con_temas_y_fecha(self):
-        self.assertEqual(podcast.titulo_episodio("Capa 8", "6/12", []), "Capa 8 · 6/12")
-        self.assertEqual(podcast.titulo_episodio("Capa 8", "6/12", ["Hackeo a Mixpanel", "La NSA frena a la IA"]),
-                         "Hackeo a Mixpanel, La NSA frena a la IA | Capa 8 6/12")
-        largo = podcast.titulo_episodio("Capa 8", "6/12", ["A" * 60, "B" * 30])
+        self.assertEqual(podcast.titulo_episodio("Línea de Comando", "6/12", []), "Línea de Comando · 6/12")
+        self.assertEqual(podcast.titulo_episodio("Línea de Comando", "6/12", ["Hackeo a Mixpanel", "La NSA frena a la IA"]),
+                         "Hackeo a Mixpanel, La NSA frena a la IA | Línea de Comando 6/12")
+        largo = podcast.titulo_episodio("Línea de Comando", "6/12", ["A" * 60, "B" * 30])
         self.assertNotIn("B", largo)  # no se pasa del largo
 
     def test_capitulos_desde_las_secciones(self):
@@ -322,14 +322,14 @@ class TitulosYCapitulosTest(unittest.TestCase):
 
 
 class BlogTest(unittest.TestCase):
-    CFG = {"titulo": "Capa 8", "descripcion": "Tecnología & poder", "autor": "Javier Velazquez"}
+    CFG = {"titulo": "Línea de Comando", "descripcion": "Tecnología & poder", "autor": "Javier Velazquez"}
 
     def test_historial_entradas_archivo_y_portada(self):
         with tempfile.TemporaryDirectory() as tmp:
             carpeta = Path(tmp)
             pieza = {"seccion": "Ciberdefensa", "fuente": "Segu-Info", "titulo": "Filtración <masiva>",
                      "titulo_original": "Filtran datos", "enlace": "https://a/1", "resumen": "Un ataque.",
-                     "analisis": "En Capa 8 vemos un riesgo."}
+                     "analisis": "En Línea de Comando vemos un riesgo."}
             blog.guardar_contenido(carpeta, "2026-11-30", {"piezas": [pieza], "ingles": None, "modelos": []})
             blog.guardar_contenido(carpeta, "2026-12-05", {"piezas": [{**pieza, "analisis": ""}], "modelos": [],
                                    "ingles": {"fuente": "The Verge", "titulo": "Story", "resumen": "Simple text.",
@@ -339,13 +339,13 @@ class BlogTest(unittest.TestCase):
             # un episodio de antes del blog: se rellena con los títulos de sus notas
             notas = '<ul><li>Linux · MuyLinux: <a href="https://m/1">Sale el kernel &amp; más</a></li></ul>'
             (carpeta / "episodios.json").write_text(json.dumps([{"archivo": "episodios/2026-11-20.mp3", "notas": notas}]))
-            blog.escribir(carpeta, self.CFG, "https://x.github.io/capa8/")
+            blog.escribir(carpeta, self.CFG, "https://x.github.io/ldc/")
 
             vieja = (carpeta / "blog/2026-11-30.html").read_text()
             self.assertIn("Filtración &lt;masiva&gt;", vieja)  # escapado
-            self.assertIn("El análisis de Capa 8.", vieja)
+            self.assertIn("Análisis desde la Línea de Comando.", vieja)
             self.assertIn("ya no está disponible", vieja)
-            self.assertIn('og:url" content="https://x.github.io/capa8/blog/2026-11-30.html"', vieja)
+            self.assertIn('og:url" content="https://x.github.io/ldc/blog/2026-11-30.html"', vieja)
             nueva = (carpeta / "blog/2026-12-05.html").read_text()
             self.assertIn('src="../episodios/2026-12-05.mp3"', nueva)
             self.assertIn('lang="en"', nueva)
@@ -370,7 +370,7 @@ class MainTest(unittest.TestCase):
     def test_solo_sitio_rehace_con_la_direccion_nueva(self):
         with tempfile.TemporaryDirectory() as tmp:
             carpeta = Path(tmp)
-            ep = {"id": "radio-tecno-2026-12-05", "titulo": "Capa 8", "publicado": "2026-12-05T06:00:00-03:00",
+            ep = {"id": "radio-tecno-2026-12-05", "titulo": "Línea de Comando", "publicado": "2026-12-05T06:00:00-03:00",
                   "archivo": "episodios/2026-12-05.mp3", "bytes": 3, "segundos": 61, "notas": "<ul></ul>"}
             podcast.agregar_episodio(carpeta, b"mp3", ep, guardar=7)
             self.assertEqual(principal.main(["--salida", tmp, "--solo-sitio", "--base-url", "https://x.github.io/nuevo"]), 0)

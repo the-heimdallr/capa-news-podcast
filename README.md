@@ -10,7 +10,7 @@ programación, Python, Linux y repos de GitHub, armado con Python. Lee los feeds
   mientras suena (sirve para aprender inglés). Tocar una palabra salta a ese momento; se puede
   bajar la velocidad a 0.8× y retoma donde quedó. AntennaPod también muestra la transcripción
   (subtítulos `.vtt` en el feed).
-- **Blog con historial:** la portada del sitio es el blog de Capa 8: el último episodio, la app
+- **Blog con historial:** la portada del sitio es el blog de Línea de Comando: el último episodio, la app
   para instalar y una entrada por día con resúmenes, análisis y fuentes, que queda para siempre
   (el audio, solo 7 días). Archivo completo en `archivo.html`.
 - **App para el celular y compartir:** el sitio se instala como app (PWA, sin tienda) y cada

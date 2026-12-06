@@ -259,6 +259,8 @@ class AnalisisTest(unittest.TestCase):
         usados.add("Falsa m")
         if "candidatas" in usuario:
             return '```json\n{"noticias": [0, 1], "analizar": [0], "ingles": 1}\n```'
+        if "¿El análisis afirma" in usuario:
+            return '{"inventado": false, "detalle": ""}'
         if "análisis de Línea de Comando" in usuario:
             return "En Línea de Comando vemos que 3 millones de registros expuestos son un problema político. " * 4
         if "News from" in usuario:
@@ -296,6 +298,27 @@ class AnalisisTest(unittest.TestCase):
         with unittest.mock.patch.dict("os.environ", {"CLAVE_FALSA": "x"}), \
              unittest.mock.patch.object(analisis, "preguntar", side_effect=falla):
             self.assertIsNone(analisis.preparar(self.CFG, self.cola()))
+
+    def test_cantidades_en_palabras(self):
+        self.assertEqual(analisis.numeros_inventados("Afectó a miles de usuarios", "Hit some users"), {"miles"})
+        self.assertEqual(analisis.numeros_inventados("Afectó a miles de usuarios", "Thousands of users"), set())
+        self.assertEqual(analisis.numeros_inventados("Expuso millones de datos", "Expuso 3 millones"), set())
+        self.assertEqual(analisis.numeros_inventados("Una milla", "nada"), set())  # "mil" como palabra entera
+
+    def test_verificador_hace_reescribir_y_si_insiste_descarta(self):
+        llamadas = []
+        def responder(_cfg, sistema, usuario, max_tokens, usados, temperatura=0.4):
+            llamadas.append(usuario)
+            if "¿El análisis afirma" in usuario:
+                return '{"inventado": true, "detalle": "nombra a una empresa que no está"}'
+            return "Un análisis largo con ironía y sin cifras raras. " * 6
+        pieza = analisis.Pieza(fuente_de("X", "Ciberdefensa"), noticia("Algo pasó", "https://x/1", texto="Pasó algo."))
+        pieza.titulo = "Algo pasó"
+        with unittest.mock.patch.object(analisis, "preguntar", side_effect=responder):
+            self.assertFalse(analisis.analizar({}, pieza, set()))
+        self.assertEqual(len(llamadas), 4)  # análisis, verificación, reescritura, verificación
+        self.assertIn("nombra a una empresa que no está", llamadas[2])
+        self.assertEqual(pieza.analisis, "")
 
     def test_numeros_inventados_y_json(self):
         self.assertEqual(analisis.numeros_inventados("Hubo 1.500 casos y 20 %", "hubo 1500 casos"), {"20"})

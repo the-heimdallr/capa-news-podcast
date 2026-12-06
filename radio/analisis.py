@@ -141,9 +141,25 @@ def _numeros(texto: str) -> set[str]:
     return {re.sub(r"[.,]", "", n) for n in re.findall(r"\d+(?:[.,]\d+)*", texto)}
 
 
+# Cantidades escritas en palabras: si el texto generado dice "miles" y la noticia no dice ni "miles"
+# ni "thousands" (las fuentes en inglés se resumen en español), es un dato inventado.
+CANTIDADES = {
+    "cientos": ("cientos", "centenares", "hundreds", "hundred"),
+    "miles": ("miles", "mil", "thousands", "thousand"),
+    "millones": ("millones", "millón", "millon", "millions", "million"),
+    "miles de millones": ("miles de millones", "billion", "billions"),
+    "decenas": ("decenas", "docenas", "dozens", "tens of"),
+}
+
+
 def numeros_inventados(generado: str, original: str, permitidos: set[str] = frozenset()) -> set[str]:
-    """Los números del texto generado que no están en el original (posible dato inventado)."""
-    return _numeros(generado) - _numeros(original) - set(permitidos)
+    """Los números (en cifras o en palabras de cantidad) del texto generado que no están en el original."""
+    inventados = _numeros(generado) - _numeros(original) - set(permitidos)
+    gen, ori = f" {generado.lower()} ", f" {original.lower()} "
+    for palabra, equivalentes in CANTIDADES.items():
+        if re.search(rf"\b{palabra}\b", gen) and not any(re.search(rf"\b{e}\b", ori) for e in equivalentes):
+            inventados.add(palabra)
+    return inventados
 
 
 def _limpio(texto: str, limite: int) -> str:
@@ -228,8 +244,41 @@ datos se arman estafas a medida. Y del lado del Estado, la pregunta incómoda: s
 revisa antes de que lleguen a la gente? Porque el error casi nunca está en el código: está en quien decide no mirar."""
 
 
+def verificar(cfg_ia: dict, analisis: str, original: str, usados: set[str]) -> str:
+    """Segunda lectura: qué dato afirma el análisis que no está en la noticia ("" si está todo bien).
+
+    Las opiniones, preguntas e interpretaciones valen; lo que no vale es un hecho nuevo.
+    Si la verificación misma falla (sin IA o sin JSON), se toma como no verificado.
+    """
+    pedido = (f"Noticia:\n{original}\n\nAnálisis:\n{analisis}\n\n"
+              "¿El análisis afirma como hecho algún dato que NO está en la noticia (una cifra, cantidad, fecha, "
+              "nombre, empresa, país, producto, técnica de ataque o acción de alguien)? Las opiniones, preguntas, "
+              "ironías e interpretaciones están permitidas. "
+              'Respondé solo con JSON: {"inventado": true o false, "detalle": "el dato inventado, o vacío"}')
+    try:
+        datos = leer_json(preguntar(cfg_ia, "Sos un verificador de datos estricto y breve.", pedido, 800, usados,
+                                    temperatura=0.0))
+        return str(datos.get("detalle") or "dato sin especificar") if datos.get("inventado") else ""
+    except (SinIA, ValueError, TypeError, AttributeError):
+        return "no se pudo verificar"
+
+
 def analizar(cfg_ia: dict, pieza: Pieza, usados: set[str]) -> bool:
     original = f"{pieza.noticia.titulo}\n{texto_de(pieza.noticia)}"
+    problema = ""
+    for _ in range(2):  # si el verificador encuentra un dato inventado, se reescribe una vez
+        texto = _un_analisis(cfg_ia, pieza, original, usados, evitar=problema)
+        if texto is None:
+            return False
+        problema = verificar(cfg_ia, texto, original, usados) if cfg_ia.get("verificar", True) else ""
+        if not problema:
+            pieza.analisis = texto
+            return True
+        print(f"  ! IA: análisis de «{pieza.titulo[:50]}» con dato no verificado: {problema[:80]}", file=sys.stderr)
+    return False
+
+
+def _un_analisis(cfg_ia: dict, pieza: Pieza, original: str, usados: set[str], evitar: str = "") -> str | None:
     pedido = (f"Así suena un análisis de Línea de Comando (es un caso inventado: copiá el estilo, no los datos):\n"
               f"{EJEMPLO_ANALISIS}\n\n"
               f"Noticia de {pieza.fuente.nombre}:\n{original}\n\n"
@@ -237,15 +286,16 @@ def analizar(cfg_ia: dict, pieza: Pieza, usados: set[str]) -> bool:
               f"lo técnico, la seguridad y el poder solo donde aporten y sin anunciar cada capa. No empieces con "
               f"\"En Línea de Comando\" ni con \"Desde la Línea de Comando\". Usá solo hechos de la noticia: no agregues detalles técnicos que no dice. Cerrá con un "
               "remate o una pregunta para quien escucha. Respondé solo con el texto del análisis.")
+    if evitar:
+        pedido += f"\nOjo: en un intento anterior agregaste un dato que no está en la noticia ({evitar}). No lo repitas."
     try:
         texto = _limpio(preguntar(cfg_ia, PERSONA, pedido, 1500, usados, temperatura=0.7),
                         cfg_ia.get("caracteres_analisis", 1400))
     except SinIA:
-        return False
+        return None
     if len(texto) < 200 or numeros_inventados(texto, original, PERMITIDOS):
-        return False
-    pieza.analisis = texto
-    return True
+        return None
+    return texto
 
 
 def en_ingles(cfg_ia: dict, pieza: Pieza, usados: set[str]) -> tuple[str, str] | None:

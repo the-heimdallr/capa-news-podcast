@@ -45,6 +45,18 @@ proveedores = [
   { nombre = "NVIDIA", url = "https://integrate.api.nvidia.com/v1/chat/completions", clave = "RADIO_NVIDIA_API_KEY", modelos = ["meta/llama-3.3-70b-instruct"] },
 ]
 
+# Canales de Telegram de Javier: cada uno recibe las noticias de sus secciones, el audio y el
+# link al blog. chat = "@usuario" del canal (o su id numérico si es privado); vacío = no se publica.
+# max = cuántas noticias por día (5 si no se dice). El bot tiene que ser administrador del canal. El token va en el secreto LINEA_TELEGRAM_TOKEN.
+[telegram]
+token = "LINEA_TELEGRAM_TOKEN"
+audio = true
+canales = [
+  { nombre = "Ciberdefensa", chat = "", secciones = ["Ciberdefensa"] },
+  { nombre = "Ciencias políticas", chat = "", secciones = ["Poder y tecnología"] },
+  { nombre = "Programación", chat = "", secciones = ["Inteligencia artificial", "Google, Microsoft y NVIDIA", "Programación", "Python", "Linux", "Más tecnología", "Repositorios de GitHub"] },
+]
+
 [[seccion]]
 nombre = "Inteligencia artificial"
 nombre_en = "Artificial intelligence"

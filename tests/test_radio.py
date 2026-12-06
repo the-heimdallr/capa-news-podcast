@@ -10,7 +10,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from radio import __main__ as principal
-from radio import analisis, blog, feeds, guion, podcast, voz
+from radio import analisis, blog, feeds, guion, podcast, telegram, voz
 
 RSS = b"""<?xml version="1.0"?><rss version="2.0"><channel><title>X</title>
 <item><title><![CDATA[Sale Python 3.15]]></title><link>https://a/1</link>
@@ -380,6 +380,55 @@ class BlogTest(unittest.TestCase):
             self.assertEqual([m for m in ("Diciembre de 2026", "Noviembre de 2026") if m in archivo],
                              ["Diciembre de 2026", "Noviembre de 2026"])
             self.assertEqual(len(blog.cargar_historial(carpeta)), 3)
+
+
+class TelegramTest(unittest.TestCase):
+    CANAL = {"nombre": "Ciberdefensa", "chat": "@canal", "secciones": ["Ciberdefensa"]}
+    DATOS = {"piezas": [
+        {"seccion": "Linux", "fuente": "MuyLinux", "titulo": "Kernel", "enlace": "https://l/1", "resumen": "r", "analisis": ""},
+        {"seccion": "Ciberdefensa", "fuente": "A", "titulo": "Sin análisis", "enlace": "https://a/1", "resumen": "r1", "analisis": ""},
+        {"seccion": "Ciberdefensa", "fuente": "B & C", "titulo": "Con <análisis>", "enlace": "https://b/1", "resumen": "r2",
+         "analisis": "Ironía."}]}
+
+    def test_mensajes_filtra_ordena_y_escapa(self):
+        textos = telegram.mensajes(self.CANAL, self.DATOS, "Línea de Comando", "https://x/blog/2026-12-06.html", "2026-12-06")
+        self.assertEqual(len(textos), 1)
+        texto = textos[0]
+        self.assertNotIn("Kernel", texto)  # otra sección
+        self.assertLess(texto.index("Con &lt;análisis&gt;"), texto.index("Sin análisis"))  # analizadas primero
+        self.assertIn("Fuente: B &amp; C", texto)
+        self.assertIn("&gt;_ <b>Línea de Comando</b> · Ciberdefensa · Domingo 6 de diciembre de 2026", texto)
+        self.assertIn("https://x/blog/2026-12-06.html", texto)
+
+    def test_mensajes_largos_se_parten_y_dia_sin_noticias(self):
+        muchas = {"piezas": [{"seccion": "Ciberdefensa", "fuente": "F", "titulo": f"T{i}", "enlace": "https://f",
+                              "resumen": "x" * 900, "analisis": ""} for i in range(10)]}
+        textos = telegram.mensajes(self.CANAL, muchas, "LdC", "https://x", "2026-12-06")
+        self.assertGreater(len(textos), 1)
+        self.assertTrue(all(len(t) <= 4096 for t in textos))
+        vacio = telegram.mensajes(self.CANAL, {"piezas": []}, "LdC", "https://x", "2026-12-06")
+        self.assertIn("Hoy no hubo noticias de ciberdefensa", vacio[0])
+
+    def test_publicar_manda_texto_y_audio_y_saltea_canales_vacios(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            carpeta = Path(tmp)
+            blog.guardar_contenido(carpeta, "2026-12-06", self.DATOS)
+            (carpeta / "episodios").mkdir()
+            (carpeta / "episodios/2026-12-06.mp3").write_bytes(b"mp3")
+            cfg_tg = {"canales": [self.CANAL, {"nombre": "Otro", "chat": "", "secciones": ["Linux"]}]}
+            with unittest.mock.patch.object(telegram, "llamar") as llamar, \
+                 unittest.mock.patch.object(telegram, "esperar_en_linea", return_value=True):
+                fallas = telegram.publicar(carpeta, {"titulo": "LdC", "autor": "J"}, cfg_tg, "https://x", "2026-12-06", "T")
+        self.assertEqual(fallas, 0)
+        self.assertEqual([c.args[1] for c in llamar.call_args_list], ["sendMessage", "sendAudio"])
+        self.assertEqual(llamar.call_args_list[1].args[3][2], b"mp3")
+
+    def test_multipart_lleva_campos_y_archivo(self):
+        cuerpo, tipo = telegram._multipart({"chat_id": "@c"}, ("audio", "a.mp3", b"DATOS", "audio/mpeg"))
+        self.assertIn(b'name="chat_id"', cuerpo)
+        self.assertIn(b'filename="a.mp3"', cuerpo)
+        self.assertIn(b"DATOS", cuerpo)
+        self.assertTrue(tipo.startswith("multipart/form-data; boundary="))
 
 
 class MainTest(unittest.TestCase):

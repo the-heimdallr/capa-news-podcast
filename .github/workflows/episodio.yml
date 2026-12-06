@@ -66,3 +66,10 @@ jobs:
             sleep $((intento * 20))
           done
           exit 1
+      - name: Publicar en los canales de Telegram
+        # solo con episodio nuevo del día (no al rehacerlo ni al rehacer el sitio), y sin frenar la corrida si falla
+        if: steps.armar.outputs.nuevo == 'true' && !inputs.forzar && !inputs.solo_sitio
+        continue-on-error: true
+        env:
+          LINEA_TELEGRAM_TOKEN: ${{ secrets.LINEA_TELEGRAM_TOKEN }}
+        run: python -m radio.telegram --salida publico --base-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}"

@@ -4,13 +4,13 @@
 
 | ID | Tarea | Responsable | Estado | Prioridad | Fecha | Detalle |
 |----|-------|-------------|--------|-----------|-------|---------|
-| T-012 | Dar de alta Capa 8 en Spotify for Creators | Javier | pendiente | media | - | Ya se puede: así lo primero que ve Spotify ya es el formato nuevo con textos propios. Entrar a creators.spotify.com con javiervelazquez9@proton.me, elegir Agregar un podcast existente y pegar https://the-heimdallr.github.io/capa-news-podcast/feed.xml. Spotify manda un código a ese mail para verificar (se puede hacer con Antigravity paso a paso) |
 | T-013 | Aporte a 03_Perfil con el podcast | IA | pendiente | baja | - | Dejar en 03_Perfil/aportes/ el nombre, la bio y el enfoque del podcast (código, ciberdefensa y política) para sumarlo a los perfiles públicos. Nombre y bio ya definidos: Capa 8, tecnología, ciberdefensa y poder |
 | T-014 | Voz Piper antes de monetizar | IA | pendiente | baja | - | edge-tts no es para uso comercial. Cuando se vaya a cobrar, cambiar una sola vez en voz.py por Piper (voz de mujer es_AR daniela y una voz de mujer en inglés), revisando que la licencia de cada voz permita uso comercial |
 | T-017 | Publicar cada episodio en los 3 canales de Telegram | IA | bloqueado | alta | - | Después de publicar, el workflow manda a cada canal sus noticias con el análisis y el audio: Ciberdefensa al canal de ciberdefensa, Poder y tecnología al de ciencias políticas, y Código (IA, programación, Python, Linux, GitHub) al de programación. Bloqueado por T-018 |
 | T-018 | Bot de Telegram para los canales | Javier | pendiente | alta | - | 1) En Telegram, @BotFather, /newbot, nombre Capa 8. 2) Agregar el bot como administrador con permiso de publicar en los 3 canales. 3) gh secret set CAPA8_TELEGRAM_TOKEN -R the-heimdallr/capa-news-podcast y pegar el token. 4) Pasarle a Claude el @usuario de cada canal (o el link si es privado). Bot nuevo, no el de Jarvis, para no mezclar |
 | T-020 | Traducir README, código y comentarios al inglés | IA | pendiente | media | - | Regla de portfolio: README, código, comentarios y commits en inglés. TASKS.md y AGENTS.md siguen en español. Tarea grande y mecánica: va a Copilot CLI (R-39) con revisión de Claude. La persona y los textos del podcast siguen en español |
 | T-023 | Revisar si el análisis agrega datos escritos en palabras que no están en la noticia | IA | pendiente | baja | - | El control actual solo atrapa números en cifras. En la prueba del 05/12/2026 apareció 'miles de usuarios' sin estar en la fuente. Opción: una segunda llamada barata que verifique cada afirmación contra el texto |
+| T-024 | Sumar el link de Spotify al blog, la app y la guía de marca | IA | bloqueado | media | - | Bloqueado hasta que Javier pase el link del show (open.spotify.com/show/...) que muestra Spotify for Creators cuando el podcast ya aparece |
 | T-007 | Probar la app en el celular | Javier | pendiente | media | - | Cuando salga el próximo episodio: abrir https://the-heimdallr.github.io/capa-news-podcast/ en Chrome del celular, tocar Instalar la app, entrar a un episodio y probar los botones Audio, Texto y Link mandándoselos a alguien por WhatsApp. Avisar si algo no anda |
 | T-002 | Suscribirse al podcast en el celular | Javier | pendiente | media | - | Si ya estaba suscripto con la dirección vieja (radio-tecno), borrarlo y volver a agregarlo. Instalar AntennaPod, Agregar podcast por dirección RSS: https://the-heimdallr.github.io/capa-news-podcast/feed.xml y dejar apagada la Descarga automática para escucharlo por streaming. Para leer mientras escucha: https://the-heimdallr.github.io/capa-news-podcast/ y Escuchar leyendo el texto |
 
@@ -18,6 +18,7 @@
 
 | ID | Tarea | Responsable | Cerrada |
 |----|-------|-------------|---------|
+| T-012 | Capa 8 dado de alta en Spotify for Creators con el feed propio (Somewhere else) y verificado con el mail de Proton; Spotify avisa que tarda unas horas en aparecer | Javier | 2026-12-06 |
 | T-015 | Repo renombrado a capa-news-podcast (elegido por Javier); sitio y feed en la dirección nueva, con --solo-sitio para rehacerlos sin gastar IA | IA | 2026-12-05 |
 | T-010 | Clave propia RADIO_GROQ_API_KEY en GitHub y en secrets.env | Javier | 2026-12-05 |
 | T-022 | Kit de marca Capa 8 (marca/MARCA.md): tono informado, directo e irónico con el humo (inspirado en la radio tech rioplatense, sin imitar a nadie), límites, voz de mujer al +5 %, logo nuevo de capas, portada, colores, tipografía y textos listos. Tono aplicado a la IA con un ejemplo de estilo | IA | 2026-12-05 |

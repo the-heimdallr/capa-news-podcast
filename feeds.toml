@@ -13,6 +13,7 @@
 
 [radio]
 titulo = "Capa 8"
+titulo_feed = "Capa 8 · Tecnología, ciberdefensa y poder"   # nombre en Spotify y apps de podcast (hay otros "Capa 8")
 descripcion = "Tecnología, ciberdefensa y poder: noticias diarias de IA, programación, seguridad y la política detrás de la tecnología, con la mirada de un programador, especialista en ciberdefensa y politólogo. Al final, la noticia del día en inglés."
 autor = "Javier Velazquez"
 email = "javiervelazquez9@proton.me"   # público en el feed: Spotify lo usa para verificar al dueño

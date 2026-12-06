@@ -148,7 +148,7 @@ def escribir_feed(carpeta: Path, episodios: list[dict], cfg: dict, base_url: str
     feed = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:podcast="https://podcastindex.org/namespace/1.0">
   <channel>
-    <title>{xml_escape(cfg["titulo"])}</title>
+    <title>{xml_escape(cfg.get("titulo_feed", cfg["titulo"]))}</title>
     <link>{xml_escape(base)}/</link>
     <atom:link href="{xml_escape(base)}/feed.xml" rel="self" type="application/rss+xml"/>
     <description>{xml_escape(cfg["descripcion"])}</description>

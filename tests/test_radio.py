@@ -199,6 +199,9 @@ class PodcastTest(unittest.TestCase):
             self.assertEqual(len(items), 3)
             self.assertEqual(items[0].find("enclosure").get("url"), "https://x.github.io/radio/episodios/2026-11-04.mp3")
             self.assertEqual(raiz.find("channel/title").text, "Radio & Co")
+            podcast.escribir_feed(carpeta, episodios, {**cfg, "titulo_feed": "Radio · Sub"}, "https://x.github.io/radio/")
+            self.assertEqual(ET.parse(carpeta / "feed.xml").getroot().find("channel/title").text, "Radio · Sub")
+            podcast.escribir_feed(carpeta, episodios, cfg, "https://x.github.io/radio/")
             self.assertIsNone(items[0].find("{https://podcastindex.org/namespace/1.0}transcript"))
             itunes = "{http://www.itunes.com/dtds/podcast-1.0.dtd}"
             self.assertIsNone(raiz.find(f"channel/{itunes}owner"))  # sin mail no hay dueño

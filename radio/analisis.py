@@ -320,8 +320,8 @@ def armar(programa: Programa, titulo_radio: str, autor: str, dia: datetime) -> l
         segmentos.append(Segmento("es", "Y para practicar, la noticia del día en inglés.", "seccion"))
         segmentos.append(Segmento("en", oracion(f"From {programa.ingles.fuente.nombre}: {programa.titulo_en}"), "titulo"))
         segmentos.append(Segmento("en", programa.resumen_en))
-    segmentos.append(Segmento("es", f"Eso fue {titulo_radio}. Si te sirvió, compartilo con alguien que lo necesite. "
-                                    "Mañana, más."))
+    segmentos.append(Segmento("es", f"Eso fue {titulo_radio}. Si te sirvió, seguinos en Spotify o en tu app de podcasts, "
+                                    "dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana, más."))
     return segmentos
 
 

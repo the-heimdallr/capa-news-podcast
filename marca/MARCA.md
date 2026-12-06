@@ -153,8 +153,13 @@ Velazquez.
 **Apertura del episodio:** "Hola, ¿qué tal? Esto es Capa 8: tecnología, ciberdefensa y
 poder. Hoy es (día). Vienen (N) noticias y el análisis de las (K) que más pesan."
 
-**Cierre:** "Eso fue Capa 8. Si te sirvió, compartilo con alguien que lo necesite.
-Mañana, más."
+**Nombre en Spotify y apps de podcast:** "Capa 8 · Tecnología, ciberdefensa y poder"
+(`titulo_feed`). Hay al menos otros 7 podcasts llamados "Capa 8": el subtítulo nos
+distingue y suma palabras que la gente busca. En el audio, el blog y la app se dice
+"Capa 8" a secas.
+
+**Cierre:** "Eso fue Capa 8. Si te sirvió, seguinos en Spotify o en tu app de podcasts,
+dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana, más."
 
 **Aviso de IA (siempre):** "Los resúmenes y el análisis están hechos con inteligencia
 artificial a partir de las noticias, con la mirada de Javier Velazquez."

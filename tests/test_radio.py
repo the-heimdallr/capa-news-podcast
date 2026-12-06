@@ -305,6 +305,22 @@ class AnalisisTest(unittest.TestCase):
             analisis.leer_json("sin json")
 
 
+class TitulosYCapitulosTest(unittest.TestCase):
+    def test_titulo_con_temas_y_fecha(self):
+        self.assertEqual(podcast.titulo_episodio("Capa 8", "6/12", []), "Capa 8 · 6/12")
+        self.assertEqual(podcast.titulo_episodio("Capa 8", "6/12", ["Hackeo a Mixpanel", "La NSA frena a la IA"]),
+                         "Hackeo a Mixpanel, La NSA frena a la IA | Capa 8 6/12")
+        largo = podcast.titulo_episodio("Capa 8", "6/12", ["A" * 60, "B" * 30])
+        self.assertNotIn("B", largo)  # no se pasa del largo
+
+    def test_capitulos_desde_las_secciones(self):
+        tramos = [voz.Tramo("es", "texto", "Hola.", 0, 900), voz.Tramo("es", "seccion", "Ciberdefensa.", 65_000, 66_000),
+                  voz.Tramo("es", "seccion", "Poder y tecnología.", 3_725_000, 3_726_000)]
+        self.assertEqual(podcast.capitulos_html(tramos), "<p><b>Capítulos</b><br>(00:00) Apertura<br>"
+                         "(01:05) Ciberdefensa<br>(1:02:05) Poder y tecnología</p>")
+        self.assertEqual(podcast.capitulos_html(tramos[:2]), "")  # menos de tres: sin capítulos
+
+
 class BlogTest(unittest.TestCase):
     CFG = {"titulo": "Capa 8", "descripcion": "Tecnología & poder", "autor": "Javier Velazquez"}
 

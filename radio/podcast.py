@@ -74,6 +74,31 @@ def agregar_episodio(carpeta: Path, audio: bytes, episodio: dict, guardar: int) 
     return episodios
 
 
+def _hora_capitulo(ms: int) -> str:
+    s = ms // 1000
+    return f"{s // 3600}:{s % 3600 // 60:02d}:{s % 60:02d}" if s >= 3600 else f"{s // 60:02d}:{s % 60:02d}"
+
+
+def capitulos_html(tramos: list[Tramo]) -> str:
+    """Capítulos para Spotify y otras apps: "(mm:ss) Sección" en la descripción, el primero en 00:00."""
+    marcas = [(0, "Apertura")] + [(t.inicio_ms, t.texto.rstrip(".")) for t in tramos if t.tipo == "seccion"]
+    if len(marcas) < 3:  # Spotify pide al menos tres
+        return ""
+    return "<p><b>Capítulos</b><br>" + "<br>".join(f"({_hora_capitulo(ms)}) {escape(nombre)}" for ms, nombre in marcas) + "</p>"
+
+
+def titulo_episodio(nombre: str, fecha: str, destacados: list[str], largo: int = 95) -> str:
+    """Título con los temas del día (lo que la gente busca) y la fecha corta al final."""
+    if not destacados:
+        return f"{nombre} · {fecha}"
+    titulo = destacados[0]
+    for otro in destacados[1:]:
+        if len(f"{titulo}, {otro}") > largo - 20:
+            break
+        titulo = f"{titulo}, {otro}"
+    return f"{titulo} | {nombre} {fecha}"
+
+
 def guardar_transcripcion(carpeta: Path, dia: str, tramos: list[Tramo]) -> None:
     """Escribe la transcripción del episodio en JSON (para escuchar.html) y en VTT (subtítulos)."""
     (carpeta / "episodios").mkdir(parents=True, exist_ok=True)

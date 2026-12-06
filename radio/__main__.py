@@ -148,12 +148,13 @@ def main(argv: list[str] | None = None) -> int:
     dia = hoy
     episodio = {
         "id": f"radio-tecno-{dia}",
-        "titulo": f"{cfg['titulo']} · {guion.fecha_hablada(ahora).capitalize()}",
+        "titulo": podcast.titulo_episodio(cfg["titulo"], f"{ahora.day}/{ahora.month}",
+                                          [p["titulo"] for p in contenido["piezas"] if p.get("analisis")]),
         "publicado": ahora.isoformat(timespec="seconds"),
         "archivo": f"episodios/{dia}.mp3",
         "bytes": len(audio),
         "segundos": voz.duracion_segundos(len(audio)),
-        "notas": notas,
+        "notas": podcast.capitulos_html(tramos) + notas,
         "vtt": f"episodios/{dia}.vtt",
     }
     args.salida.mkdir(parents=True, exist_ok=True)

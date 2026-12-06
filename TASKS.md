@@ -11,7 +11,7 @@
 | T-020 | Traducir README, código y comentarios al inglés | IA | pendiente | media | - | Regla de portfolio: README, código, comentarios y commits en inglés. TASKS.md y AGENTS.md siguen en español. Tarea grande y mecánica: va a Copilot CLI (R-39) con revisión de Claude. La persona y los textos del podcast siguen en español |
 | T-023 | Revisar si el análisis agrega datos escritos en palabras que no están en la noticia | IA | pendiente | baja | - | El control actual solo atrapa números en cifras. En la prueba del 05/12/2026 apareció 'miles de usuarios' sin estar en la fuente. Opción: una segunda llamada barata que verifique cada afirmación contra el texto |
 | T-024 | Sumar el link de Spotify al blog, la app y la guía de marca | IA | bloqueado | media | - | Bloqueado hasta que Javier pase el link del show (open.spotify.com/show/...) que muestra Spotify for Creators cuando el podcast ya aparece |
-| T-026 | Analizar la competencia en Spotify (los otros Capa 8 y podcasts de tecnología y ciberseguridad en español) y proponer mejoras | IA | en curso | alta | - | Pedido de Javier del 06/12/2026: estar primero en la búsqueda y mejorar el podcast |
+| T-028 | Decidir si se mantiene el nombre Capa 8 | Javier | pendiente | alta | - | Hay al menos 7 podcasts Capa 8 y uno es Día Zero por Capa8®, de una consultora de ciberseguridad de México que usa la marca con ®. Riesgo de reclamo por confusión. Opciones en la respuesta de Claude del 06/12/2026. Cambiar el nombre ahora (0 oyentes) es barato; después, no |
 | T-007 | Probar la app en el celular | Javier | pendiente | media | - | Cuando salga el próximo episodio: abrir https://the-heimdallr.github.io/capa-news-podcast/ en Chrome del celular, tocar Instalar la app, entrar a un episodio y probar los botones Audio, Texto y Link mandándoselos a alguien por WhatsApp. Avisar si algo no anda |
 | T-002 | Suscribirse al podcast en el celular | Javier | pendiente | media | - | Si ya estaba suscripto con la dirección vieja (radio-tecno), borrarlo y volver a agregarlo. Instalar AntennaPod, Agregar podcast por dirección RSS: https://the-heimdallr.github.io/capa-news-podcast/feed.xml y dejar apagada la Descarga automática para escucharlo por streaming. Para leer mientras escucha: https://the-heimdallr.github.io/capa-news-podcast/ y Escuchar leyendo el texto |
 
@@ -19,6 +19,8 @@
 
 | ID | Tarea | Responsable | Cerrada |
 |----|-------|-------------|---------|
+| T-026 | Análisis de competencia en marca/COMPETENCIA.md: 7 Capa 8 en Spotify (uno es la marca comercial Capa8® de ciberseguridad), y diarios de ciberseguridad y de geopolítica en español. Nadie cruza código, ciberdefensa y poder a diario | IA | 2026-12-06 |
+| T-027 | Títulos de episodio con los temas analizados y capítulos con tiempos en la descripción (Spotify los muestra) | IA | 2026-12-06 |
 | T-025 | Nombre distintivo en Spotify (Capa 8 · Tecnología, ciberdefensa y poder) y pedido de seguir y calificar al cierre del episodio, para subir en la búsqueda frente a otros 7 Capa 8 | IA | 2026-12-06 |
 | T-012 | Capa 8 dado de alta en Spotify for Creators con el feed propio (Somewhere else) y verificado con el mail de Proton; Spotify avisa que tarda unas horas en aparecer | Javier | 2026-12-06 |
 | T-015 | Repo renombrado a capa-news-podcast (elegido por Javier); sitio y feed en la dirección nueva, con --solo-sitio para rehacerlos sin gastar IA | IA | 2026-12-05 |

@@ -17,6 +17,10 @@ on:
         description: "Rehacer el episodio de hoy si ya existe"
         type: boolean
         default: false
+      solo_sitio:
+        description: "Solo rehacer el feed, el blog y la app (sin episodio nuevo)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -47,7 +51,7 @@ jobs:
         env:  # claves de IA (secretos del repo); si faltan, sale con la lectura de las fuentes
           RADIO_GROQ_API_KEY: ${{ secrets.RADIO_GROQ_API_KEY }}
           RADIO_NVIDIA_API_KEY: ${{ secrets.RADIO_NVIDIA_API_KEY }}
-        run: python -m radio --salida publico --base-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}" ${{ inputs.forzar && '--forzar' || '' }}
+        run: python -m radio --salida publico --base-url "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}" ${{ inputs.forzar && '--forzar' || '' }} ${{ inputs.solo_sitio && '--solo-sitio' || '' }}
       - name: Publicar en gh-pages
         if: steps.armar.outputs.nuevo == 'true'
         working-directory: publico

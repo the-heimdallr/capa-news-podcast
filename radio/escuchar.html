@@ -186,7 +186,7 @@ document.getElementById("c-audio").onclick = async () => {
     const inicio = Date.now();
     try {
       const blob = await (await fetch(`episodios/${dia}.mp3`)).blob();
-      archivo = new File([blob], `radio-tecno-${dia}.mp3`, { type: "audio/mpeg" });
+      archivo = new File([blob], `capa8-${dia}.mp3`, { type: "audio/mpeg" });
     } catch { return avisar("No pude bajar el audio. Probá de nuevo con señal."); }
     // El celular solo abre el menú de compartir justo después de un toque: si la bajada
     // tardó, hace falta un toque nuevo.

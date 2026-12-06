@@ -52,6 +52,10 @@ def guardar_vistos(carpeta: Path, vistos: dict[str, str], enlaces: list[str], ho
     _guardar_json(carpeta / "vistos.json", vistos)
 
 
+def cargar_episodios(carpeta: Path) -> list[dict]:
+    return _leer_json(carpeta / "episodios.json", [])
+
+
 def hay_episodio(carpeta: Path, dia: str) -> bool:
     return any(e["archivo"] == f"episodios/{dia}.mp3" for e in _leer_json(carpeta / "episodios.json", []))
 

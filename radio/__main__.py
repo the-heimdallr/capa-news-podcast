@@ -2,7 +2,8 @@
 
     python -m radio --dry-run          # muestra el guion, no genera audio
     python -m radio                    # genera el MP3 y actualiza publico/
-    python -m radio --base-url https://usuario.github.io/radio-tecno
+    python -m radio --base-url https://usuario.github.io/capa-news-podcast
+    python -m radio --solo-sitio       # rehace feed, blog y app sin episodio nuevo
 """
 from __future__ import annotations
 
@@ -78,10 +79,22 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument("--dry-run", action="store_true", help="solo mostrar el guion")
     p.add_argument("--forzar", action="store_true", help="rehacer el episodio de hoy si ya existe")
     p.add_argument("--sin-ia", action="store_true", help="no usar IA: leer las fuentes como antes")
+    p.add_argument("--solo-sitio", action="store_true",
+                   help="rehacer el feed, el blog y la app con lo ya publicado, sin episodio nuevo (cambio de diseño o de dirección)")
     args = p.parse_args(argv)
 
     config = cargar_config(args.config)
     cfg = config["radio"]
+    if args.solo_sitio:
+        episodios = podcast.cargar_episodios(args.salida)
+        if not episodios:
+            print("No hay episodios publicados: nada que rehacer.")
+            return 0
+        podcast.escribir_feed(args.salida, episodios, cfg, args.base_url)
+        podcast.escribir_pagina(args.salida, episodios, cfg, args.base_url)
+        avisar_github(True)
+        print(f"Sitio rehecho con {len(episodios)} episodios para {args.base_url}")
+        return 0
     ahora = datetime.now(ZONA)
     vistos = podcast.cargar_vistos(args.salida)
     hoy = ahora.date().isoformat()

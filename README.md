@@ -51,7 +51,7 @@ python3 -m venv .venv
 
 ## Escucharlo en el celular
 
-**Para leer mientras escuchás:** abrí https://the-heimdallr.github.io/radio-tecno/ en el navegador
+**Para leer mientras escuchás:** abrí https://the-heimdallr.github.io/capa-news-podcast/ en el navegador
 del celular con Chrome y tocá «📲 Instalar la app en el celular» (o menú ⋮ → Instalar app).
 Queda con ícono propio y abre sin barra del navegador. En cada episodio, «📖 Escuchar leyendo y
 compartir» tiene los botones **🎧 Audio**, **📝 Texto** y **🔗 Link**, que abren el menú de compartir
@@ -61,7 +61,7 @@ del celular (WhatsApp, Telegram, etc.). Si el audio tarda en bajar, hay que toca
 
 1. Instalá **AntennaPod** (gratis, de código abierto; F-Droid o Play Store).
 2. **Agregar podcast → Agregar podcast por dirección RSS**:
-   `https://the-heimdallr.github.io/radio-tecno/feed.xml`
+   `https://the-heimdallr.github.io/capa-news-podcast/feed.xml`
 3. En la configuración del podcast, dejá **Descarga automática** apagada: con el botón ▶ se escucha
    por streaming, sin ocupar memoria.
 

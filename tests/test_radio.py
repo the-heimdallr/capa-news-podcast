@@ -348,6 +348,18 @@ class MainTest(unittest.TestCase):
         self.assertEqual((ampliada[0].horas, ampliada[0].maximo), (72, 3))
         self.assertEqual((fuente.horas, fuente.maximo), (36, 2))  # la original no cambia
 
+    def test_solo_sitio_rehace_con_la_direccion_nueva(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            carpeta = Path(tmp)
+            ep = {"id": "radio-tecno-2026-12-05", "titulo": "Capa 8", "publicado": "2026-12-05T06:00:00-03:00",
+                  "archivo": "episodios/2026-12-05.mp3", "bytes": 3, "segundos": 61, "notas": "<ul></ul>"}
+            podcast.agregar_episodio(carpeta, b"mp3", ep, guardar=7)
+            self.assertEqual(principal.main(["--salida", tmp, "--solo-sitio", "--base-url", "https://x.github.io/nuevo"]), 0)
+            item = ET.parse(carpeta / "feed.xml").getroot().find("channel/item")
+            self.assertEqual(item.find("enclosure").get("url"), "https://x.github.io/nuevo/episodios/2026-12-05.mp3")
+            self.assertEqual(item.find("guid").text, "radio-tecno-2026-12-05")  # el id no cambia: sin duplicados
+            self.assertTrue((carpeta / "index.html").exists())
+
     def test_avisar_github_escribe_la_salida(self):
         with tempfile.TemporaryDirectory() as tmp:
             salida = Path(tmp, "salida")

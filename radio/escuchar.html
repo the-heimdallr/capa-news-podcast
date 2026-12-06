@@ -41,7 +41,7 @@
   <audio id="audio" controls preload="metadata"></audio>
   <div class="controles">
     Velocidad:
-    <button data-vel="0.8">0.8×</button><button data-vel="0.9">0.9×</button><button data-vel="1" class="activo">1×</button><button data-vel="1.15">1.15×</button>
+    <button data-vel="0.8">0.8×</button><button data-vel="0.9">0.9×</button><button data-vel="1" class="activo">1×</button><button data-vel="1.15">1.15×</button><button data-vel="1.25">1.25×</button><button data-vel="1.5">1.5×</button><button data-vel="1.75">1.75×</button><button data-vel="2">2×</button>
     <label><input type="checkbox" id="seguir" checked> Seguir el texto</label>
   </div>
   <div class="compartir">
@@ -132,12 +132,15 @@ function marcar() {
 audio.addEventListener("play", () => requestAnimationFrame(marcar));
 audio.addEventListener("seeked", marcar);
 audio.addEventListener("timeupdate", () => localStorage.setItem(`radio-${dia}`, audio.currentTime.toFixed(1)));
-for (const boton of document.querySelectorAll("[data-vel]")) {
-  boton.onclick = () => {
-    audio.playbackRate = Number(boton.dataset.vel);
-    document.querySelectorAll("[data-vel]").forEach(b => b.classList.toggle("activo", b === boton));
-  };
+// Velocidad: se recuerda entre episodios. defaultPlaybackRate la mantiene aunque cambie el audio.
+function velocidad(valor) {
+  audio.defaultPlaybackRate = audio.playbackRate = valor;
+  document.querySelectorAll("[data-vel]").forEach(b => b.classList.toggle("activo", Number(b.dataset.vel) === valor));
+  try { localStorage.setItem("radio-velocidad", valor); } catch {}
 }
+for (const boton of document.querySelectorAll("[data-vel]")) boton.onclick = () => velocidad(Number(boton.dataset.vel));
+try { const guardada = Number(localStorage.getItem("radio-velocidad")); if (guardada) velocidad(guardada); } catch {}
+audio.addEventListener("loadedmetadata", () => { audio.playbackRate = audio.defaultPlaybackRate; });
 
 // ---- Compartir (WhatsApp u otra app) con el menú de compartir del celular ----
 const linkEpisodio = () => new URL(`escuchar.html?e=${dia}`, location.href).href;

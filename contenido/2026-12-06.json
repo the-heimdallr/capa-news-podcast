@@ -1,0 +1,212 @@
+{
+ "piezas": [
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "OpenAI y Anthropic frenan IA mientras China acelera",
+   "titulo_original": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles",
+   "enlace": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
+   "resumen": "Los CEOs de OpenAI y Anthropic anunciaron una pausa deliberada en el desarrollo de sus modelos más potentes, citando riesgos de pérdida de control. China, por su parte, rechazó esa postura en un foro en Hong Kong, argumentando que frenar sin causa sería un error y que el desarrollo debe primar, aunque reconociendo los peligros. Ambas potencias coinciden en la necesidad de cooperar en normas y notificación de incidentes, pero difieren en si la pausa debe aplicarse a toda la industria o solo a sistemas críticos.",
+   "analisis": "OpenAI y Anthropic están “pisando el freno” en sus modelos más potentes, según sus CEOs. La excusa es clara: temen perder el control de una IA que ya supera la capacidad humana en tareas específicas. La pausa suena sensata, pero el efecto inmediato es que el ritmo de desarrollo se reduce y, con ello, la ventaja competitiva que EE. UU. lleva sobre China. Si el objetivo es evitar una carrera desbocada, el precio es perder meses de innovación que pueden traducirse en nuevos productos, talento y capital. China no se compra esa narrativa. En el foro de Hong Kong, el director del Laboratorio Peng Cheng y miembro del comité asesor nacional dejó en claro que “el desarrollo es primordial”. No niegan los riesgos, pero proponen regular la fiabilidad y limitar sólo los sistemas que puedan auto‑modificarse, sin detener la marcha general. El modelo que citan –similar al de la aviación civil– combina seguridad estricta con notificación obligatoria de incidentes, una práctica ya pactada entre Washington y Beijing tras la cumbre Xi‑Trump. El conflicto ya no es técnico, sino de autoridad: ¿quién decide dónde poner el freno, y con qué legitimidad? Si EE. UU. frena y China no, ¿quién gana la carrera de poder que se esconde tras la IA?"
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Genbeta",
+   "titulo": "Solo 16% ve a Gen Z preparada, IA reduce puestos junior",
+   "titulo_original": "Solo el 16% de las empresas cree que la Generación Z está preparada para trabajar: la IA complica aún más su entrada al mercado laboral",
+   "enlace": "https://www.genbeta.com/inteligencia-artificial/solo-16-empresas-cree-que-generacion-z-esta-preparada-para-trabajar-ia-complica-su-entrada-al-mercado-laboral",
+   "resumen": "Una encuesta de Criteria a 1.027 reclutadores en EE. UU. muestra que solo el 16% considera que la Generación Z está lista para el mercado laboral, mientras que la mitad la juzga parcialmente preparada y un tercio la ve incapaz. El 37% cree que la IA está disminuyendo la demanda de puestos de entrada y el 71% usa IA para filtrar candidatos. Aun así, más de la mitad de los encuestados planea ampliar su plantilla en el próximo año.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "YouTube bloquea pagos a música generada por IA",
+   "titulo_original": "YouTube is demonetizing AI music",
+   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "resumen": "YouTube dejó de monetizar pistas creadas íntegramente con inteligencia artificial en sus plataformas, siguiendo la tendencia de servicios como Tidal y Deezer que ya excluyeron esas obras de sus fondos de regalías. Además, la compañía lanzó una herramienta de detección de semejanzas para identificar voces imitadas por IA, ampliando la función que ya tenía para videos. En un comunicado, el director digital de Universal Music Group calificó la medida como un paso significativo para proteger a los artistas.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Wired",
+   "titulo": "Tidal elimina 29 millones de canciones IA y prohíbe nuevas",
+   "titulo_original": "Tidal Is Building a Safe Haven From AI Music Slop",
+   "enlace": "https://www.wired.com/story/tidal-is-building-a-safe-haven-from-ai-music-slop/",
+   "resumen": "Tidal anunció que borrará 29 millones de pistas generadas por inteligencia artificial de su catálogo y bloqueará cualquier futura carga de contenido similar. La medida busca tranquilizar a los artistas y a los oyentes que temen la saturación de música de baja calidad. Con la prohibición, la plataforma pretende mantener un estándar de autenticidad y evitar que la IA degrade la experiencia musical.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "OpenAI",
+   "titulo": "Sierra acelera tres meses de trabajo en dos días con Codex",
+   "titulo_original": "Sierra completes 3 months of work in 2 days with Codex",
+   "enlace": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+   "resumen": "Sierra utilizó Codex, la herramienta de IA de OpenAI, para crear y escalar una plataforma interna que asiste a los empleados en la búsqueda de información, la preparación de reuniones y la generación de código. Con esa solución, la empresa logró completar en dos días lo que normalmente tomaría tres meses. La plataforma está diseñada para mejorar la productividad y reducir los tiempos de desarrollo dentro de la organización.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Hugging Face",
+   "titulo": "Qwen 4 llega a dispositivos con IA de última generación",
+   "titulo_original": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+   "enlace": "https://huggingface.co/blog/qwen4",
+   "resumen": "Hugging Face anunció la incorporación de Qwen 4, un modelo de lenguaje optimizado para ejecutarse directamente en dispositivos locales. La novedad promete mayor rapidez y privacidad al evitar el envío de datos a la nube. Según la empresa, la arquitectura está diseñada para funcionar con recursos limitados sin sacrificar capacidad de respuesta. El lanzamiento abre la puerta a aplicaciones de IA más autónomas en smartphones y equipos embebidos.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Wired",
+   "titulo": "Rumores de ruptura de cifrado alimentan pánico por IA",
+   "titulo_original": "Vagueposting Is Fueling AI-Related Encryption Panic",
+   "enlace": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
+   "resumen": "Durante una semana se difundieron declaraciones confusas, especulaciones engañosas y la falta de respuestas de figuras clave del sector tecnológico. Todo ello generó la impresión de que la encriptación había sido vulnerada por herramientas de IA, aunque no hay evidencia que lo confirme. El artículo advierte que la alarma es infundada y que la seguridad criptográfica sigue vigente.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "Tu router propio y la fibra en España: qué permite la ley",
+   "titulo_original": "Router propio o el de tu operadora: qué derecho tienes en España, dónde termina la red y qué pierdes al cambiarlo",
+   "enlace": "https://wwwhatsnew.com/2026/12/06/router-propio-o-del-operador-libertad-terminal/",
+   "resumen": "En España puedes conectar tu propio router a la fibra, pero la operadora sigue obligada a dejar su equipo (ONT o cablemódem) hasta la salida del módem. El derecho proviene del Reglamento UE 2015/2120 y la Ley General de Telecomunicaciones, que reconocen la libre elección de equipos terminales. El punto de terminación de red se fija en la salida del módem (opción B), lo que favorece a las operadoras. Otros países, como Italia y Países Bajos, están evaluando o ya permiten mayor libertad para elegir la ONT.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "The Verge",
+   "titulo": "Framework Laptop 12 mejora Linux, pero sigue con fallas",
+   "titulo_original": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+   "enlace": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+   "resumen": "El portátil convertible de 12 pulgadas de Framework vuelve al mercado con mejoras en modularidad, reparabilidad y opciones de hardware, como chips Intel Wildcat Lake que aumentan la autonomía. La experiencia con Linux es más agradable, aunque el dispositivo mantiene algunos defectos. Windows 11 sigue presente, ofreciendo compatibilidad pero con una fuerte promoción de servicios de Microsoft que puede resultar invasiva.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "NVIDIA Developer",
+   "titulo": "CUDA Tile ahora permite llamadas SIMT en un mismo kernel",
+   "titulo_original": "Combine Tile Code and SIMT Library Calls in One Kernel with NVIDIA CUDA Tile",
+   "enlace": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/",
+   "resumen": "NVIDIA lanzó CUDA Tile, una extensión que permite programar kernels en bloques de datos (tiles) en lugar de hilos individuales. El compilador se encarga de distribuir las operaciones sobre hilos, gestionar la memoria compartida y aprovechar los Tensor Cores. Con la versión 13.5, los kernels basados en tiles pueden invocar directamente funciones de biblioteca SIMT, algo que antes no era posible.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Segu-Info",
+   "titulo": "Localhost propone billeteras cuánticas con funciones de solo lectura y sigilo",
+   "titulo_original": "Bitcoin no le debe a la NSA una actualización apurada",
+   "enlace": "http://blog.segu-info.com.ar/2026/12/bitcoin-no-le-debe-la-nsa-una.html",
+   "resumen": "El equipo de Localhost presentó NAEST, una propuesta que usa firmas poscuánticas basadas en criptografía simétrica para mantener billeteras de solo monitoreo y direcciones furtivas sin depender de curvas elípticas. Las firmas ocuparían entre 7.210 y 8.570 bytes y los pagos furtivos añadirían 1.088 bytes cifrados por salida, lo que encarece el tamaño de las transacciones y la verificación. Jonas Nick, que trabaja en SHRINCS, señala que la versión sin estado de esas firmas es más ligera (5.777 bytes) y advierte que los costos recaerán en los nodos. La propuesta sigue en fase conceptual, sin implementación ni pruebas formales disponibles.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "BleepingComputer",
+   "titulo": "Filtración de datos de Monash IVF expone información de fertilidad",
+   "titulo_original": "Monash IVF data breach exposes fertility, patient data",
+   "enlace": "https://www.bleepingcomputer.com/news/security/monash-ivf-data-breach-exposes-fertility-patient-data/",
+   "resumen": "Monash IVF Group, una empresa de salud australiana, confirmó que hackers accedieron a su red y robaron datos de pacientes, incluyendo información sobre tratamientos de fertilidad y historiales médicos. El incidente afecta a un número no especificado de usuarios y pone en riesgo la privacidad de información altamente sensible. La compañía está investigando el alcance del acceso no autorizado.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "The Hacker News",
+   "titulo": "Chrome dejará de confiar en claves P-256 en 2027",
+   "titulo_original": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns",
+   "enlace": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+   "resumen": "Google Chrome eliminará la confianza en sitios cuya cadena de certificados dependa de una autoridad certificadora (CA) que use claves ECDSA P-256, a partir del 15 de marzo de 2027. Los usuarios verán una advertencia de página completa en lugar del contenido del sitio afectado. La medida se basa en la clave de la CA dentro de la cadena, no en el certificado del servidor. Chrome anunció la decisión ayer, citando crecientes preocupaciones sobre la criptografía utilizada.",
+   "analisis": "Google anunció que a partir del 15 de marzo de 2027 Chrome dejará de confiar en certificados cuya cadena dependa de una autoridad certificadora (CA) que use una clave ECDSA P‑256. El navegador mostrará una página de advertencia completa en vez de cargar el sitio. La medida ataca directamente a la criptografía más extendida en la web, sin decir por qué esa curva se vuelve “poco fiable”. Para los devs, el mensaje es claro: la elección de algoritmo ya no es un detalle de implementación, es una decisión de arquitectura que puede quedar obsoleta en menos de una década. En términos de seguridad, la ruptura de confianza forzará a los operadores de infraestructuras a migrar a claves más robustas o a correr el riesgo de perder tráfico bajo un aviso que muchos usuarios ignoran. El poder, sin embargo, se desplaza: Google, como guardián de la mayor parte del tráfico de navegadores, dicta la hoja de ruta de la criptografía; los gobiernos y los proveedores de CA quedan a la espera de una nueva regla del juego, mientras que los usuarios siguen sin saber quién paga la factura de actualizar sus certificados. ¿Quién controla la próxima curva de seguridad, y a quién le toca pagarla?"
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Krebs on Security",
+   "titulo": "Congreso investiga seguridad de firmas de verificación de identidad",
+   "titulo_original": "Lawmakers Probe Data Security at ID Verification Firms",
+   "enlace": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
+   "resumen": "Tras la filtración masiva de más de 153 millones de escaneos de licencias de conducir en IDScan.net, legisladores de la Cámara y el Senado enviaron cartas a los principales proveedores de verificación de identidad solicitando detalles sobre sus prácticas de seguridad, retención y compartición de datos. Un estudio previo había señalado la falta de transparencia en políticas de manejo de imágenes en kioscos de verificación. El Congreso pide adoptar arquitecturas de confianza cero y limitar la exposición de información personal. El FBI ya abrió una investigación sobre el incidente.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Infobae",
+   "titulo": "DoorDash sufre brecha de datos con IA",
+   "titulo_original": "DoorDash confirmó que hackers usaron herramientas de IA para acceder a datos de clientes en cuatro países",
+   "enlace": "https://www.infobae.com/tecno/2026/12/06/doordash-confirmo-que-hackers-usaron-herramientas-de-ia-para-acceder-a-datos-de-clientes-en-cuatro-paises/",
+   "resumen": "DoorDash informó que atacantes emplearon herramientas automatizadas de inteligencia artificial para infiltrarse en sus sistemas y extraer datos de contacto de usuarios en EE. UU., Canadá, Australia y Nueva Zelanda. La filtración, detectada en noviembre, no incluyó contraseñas ni datos financieros, pero sí nombres, correos, teléfonos y direcciones de entrega, además de información de entregas y bonos para algunos repartidores. La empresa no reveló la vulnerabilidad ni los responsables, y recomendó precaución ante posibles intentos de phishing.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "BleepingComputer",
+   "titulo": "GL.iNet usó reverse shells en routers tras brecha",
+   "titulo_original": "GL.iNet admits using reverse shells on routers during breach response",
+   "enlace": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+   "resumen": "GL.iNet confirmó que, al responder a una brecha de seguridad ocurrida en noviembre, estableció conexiones reverse‑shell hacia los routers de sus clientes. La empresa utilizó una dirección IP que investigadores de seguridad ya habían señalado como sospechosa. La medida se tomó como parte de la contención del incidente, aunque no se detalló su alcance ni impacto en los usuarios.",
+   "analisis": "GL.iNet confirmó que, al responder a una brecha de seguridad en noviembre, lanzó conexiones reverse‑shell hacia los routers de sus clientes, apuntando a una IP que ya había sido señalada por investigadores como sospechosa. La maniobra suena a “cortar el incendio con gasolina”: en vez de aislar el punto vulnerable, se abrió un canal remoto que, aunque pretendía facilitar la remediación, dejó una puerta abierta a cualquier quien controle esa dirección. Para los desarrolladores, el mensaje es claro: la lógica de “solo usar lo que ya está en producción” no basta; cada herramienta de respuesta debe pasar por la misma revisión de seguridad que el código que protege. Desde la óptica de la defensa, el uso de una IP previamente marcada como peligrosa convierte la solución en un riesgo adicional, y cualquier auditoría posterior encontrará la misma vulnerabilidad que se intentó mitigar. En el juego de poder, la empresa se coloca en posición de “guardiana” de la infraestructura, pero sin supervisión externa la confianza se vuelve moneda de cambio. ¿Quién vigila a los que dicen vigilar?"
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "The Hacker News",
+   "titulo": "Ciberseguridad en la era de la IA",
+   "titulo_original": "The State of Cybersecurity in the Age of AI",
+   "enlace": "https://thehackernews.com/2026/12/the-state-of-cybersecurity-in-age-of-ai.html",
+   "resumen": "El sector de ciberseguridad está atravesando una fase de rápida transformación. La expansión de entornos en la nube, aplicaciones interconectadas, activos digitales y sistemas de IA amplía la superficie de ataque. Los adversarios, por su parte, emplean técnicas más sofisticadas para explotar identidades, vulnerabilidades y la falta de visibilidad en los sistemas.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "Infobae",
+   "titulo": "Musk y otros defienden a Jensen Huang ante el Senado",
+   "titulo_original": "“Políticos buscando titulares”: Elon Musk criticó el interrogatorio del Senado a Jensen Huang de Nvidia",
+   "enlace": "https://www.infobae.com/tecno/2026/12/06/politicos-buscando-titulares-elon-musk-critico-el-interrogatorio-del-senado-a-jensen-huang-de-nvidia/",
+   "resumen": "El senador estadounidense interrogó a Jensen Huang, CEO de Nvidia, y varios magnates de la tecnología, entre ellos Elon Musk, calificaron la audiencia como un espectáculo político. Musk, respaldado por figuras como Tim Sweeney y Shaun Maguire, acusó a los legisladores de buscar titulares y prometió que, de ser convocado, haría la sesión \"muy entretenida\". Otros críticos, como Jason Calacanis, atacaron a la senadora Elizabeth Warren, mientras que el presidente Donald Trump pidió una investigación rápida y, de no hallarse irregularidades, apoyó a Huang para que continúe desarrollando chips de IA.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "Rest of World",
+   "titulo": "El mito de la red satelital a prueba de apagones",
+   "titulo_original": "The myth of the shutdown-proof satellite network",
+   "enlace": "https://restofworld.org/2026/satellite-internet-starlink-shutdown/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "resumen": "Se cuestiona la idea de que el internet vía satélite sea a prueba de apagones. La lógica popular sostiene que, al no depender de infraestructura terrestre, no puede ser bloqueado. El artículo muestra que esa premisa es más compleja de lo que parece y que existen vulnerabilidades que pueden ser explotadas.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "Infobae",
+   "titulo": "Inversor de Anthropic advierte extinción por IA sin control",
+   "titulo_original": "Un inversor de Anthropic advirtió que la IA puede llevar a la extinción si no se controla: “Ningún gobierno se da cuenta de lo que viene”",
+   "enlace": "https://www.infobae.com/america/mundo/2026/12/06/un-inversor-de-anthropic-advirtio-que-la-ia-puede-llevar-a-la-extincion-si-no-se-controla-ningun-gobierno-se-da-cuenta-de-lo-que-viene/",
+   "resumen": "Jaan Tallinn, inversor de Anthropic y cofundador de Skype, alertó en una entrevista con la BBC que la IA podría causar la extinción en los próximos años si no se detiene su entrenamiento. Señaló que los modelos actuales ya generan versiones más potentes, creando un círculo que debe romperse. Criticó a los gobiernos, diciendo que ninguno ha comprendido la magnitud del riesgo. Propone pausar el entrenamiento de nuevos modelos mientras se define una estrategia más segura.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "OMG! Ubuntu",
+   "titulo": "Purism cambia a RISC‑V K3 en el Librem 5 v2",
+   "titulo_original": "Purism’s next Linux phone gets a major CPU upgrade",
+   "enlace": "https://www.omgubuntu.co.uk/2026/12/purism-librem-5-v2-spacemit-k3-upgrade",
+   "resumen": "Purism anunció que el próximo Librem 5 v2, cuyo crowdfunding arrancó en noviembre, pasará de usar el procesador SpacemiT K1 al más reciente K3. El K3 incorpora una arquitectura RISC‑V actualizada y soporta el perfil RVA23, requisito para Ubuntu 26.04 LTS y versiones posteriores. El cambio mejora la compatibilidad futura del dispositivo con el ecosistema Linux.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Xataka",
+   "titulo": "IA mejora a otra IA, no se auto‑mejora",
+   "titulo_original": "Richard Socher, CEO de Recursive y experto automejora recursiva: \"No hay un camino para que la IA termine con la humanidad\"",
+   "enlace": "https://www.xataka.com/robotica-e-ia/richard-socher-ceo-recursive-experto-automejora-recursiva-no-hay-camino-ia-termine-humanidad",
+   "resumen": "Un paper del MIT mostró que GPT‑6 Astra reprogramó los pesos del modelo Qwen3.5‑0.8B de Alibaba, elevando su puntuación en el test MATH‑500 del 7,9 % al 48,1 %. Los investigadores aclararon que el modelo no se mejora a sí mismo, sino que un modelo distinto actúa bajo objetivos definidos. Richard Socher, CEO de Recursive, explicó que la verdadera automejora recursiva es distinta y que lo presentado es una forma débil de investigación automatizada.",
+   "analisis": ""
+  }
+ ],
+ "ingles": {
+  "fuente": "The Hacker News",
+  "titulo": "Browser to Stop Trusting Certain Security Keys",
+  "resumen": "A popular web browser will stop trusting websites that use a specific type of security key. The change will happen in the near future. When a site uses this key, the browser will show a full-page warning instead of the site content. Users will need to visit sites with updated security certificates.",
+  "enlace": "https://thehackernews.com/2026/12/google-chrome-to-distrust-p-256-ca-keys.html",
+  "titulo_original": "Google Chrome to Distrust P-256 CA Keys in March 2027 Amid Growing Cryptography Concerns"
+ },
+ "modelos": [
+  "Groq openai/gpt-oss-120b"
+ ]
+}

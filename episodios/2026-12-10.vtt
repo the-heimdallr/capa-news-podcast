@@ -1,0 +1,634 @@
+WEBVTT
+
+00:00:00.098 --> 00:00:07.035
+Hola, ¿qué tal? Esto es Línea de Comando: tecnología, ciberdefensa y poder. Hoy es
+
+00:00:07.035 --> 00:00:13.368
+jueves 10 de diciembre. Vienen 22 noticias y el análisis de las 3 que más pesan.
+
+00:00:13.465 --> 00:00:17.382
+Los resúmenes y el análisis están hechos con inteligencia artificial a partir de las
+
+00:00:17.382 --> 00:00:22.368
+noticias, con la mirada de Javier Velazquez. Las fuentes están en las notas del
+
+00:00:22.368 --> 00:00:23.880
+episodio.
+
+00:00:23.978 --> 00:00:26.304
+Inteligencia artificial.
+
+00:00:26.401 --> 00:00:32.400
+Según Wired: OpenAI: usuarios intensivos elevan consumo de agua y energía.
+
+00:00:32.497 --> 00:00:37.366
+Un informe reciente muestra que los ‘power users’ de los modelos de OpenAI incrementan
+
+00:00:37.366 --> 00:00:43.221
+significativamente el consumo de recursos por cada consulta, tanto en agua como en energía.
+
+00:00:43.221 --> 00:00:47.376
+El estudio detalla el costo medio de una petición, pero la compañía sigue sin
+
+00:00:47.376 --> 00:00:52.971
+publicar datos sobre su consumo total. La falta de transparencia dificulta evaluar el impacto
+
+00:00:52.971 --> 00:00:55.608
+ambiental global de sus servicios.
+
+00:00:55.705 --> 00:00:58.488
+Análisis desde la Línea de Comando.
+
+00:00:58.585 --> 00:01:02.930
+Los “power users” de ChatGPT están dejando una huella que ya no se mide
+
+00:01:02.930 --> 00:01:07.916
+en tokens sino en litros y kilovatios. El informe que salió muestra cuánto agua
+
+00:01:07.916 --> 00:01:12.583
+y energía consume cada consulta, y la curva sube cuando los usuarios hacen peticiones
+
+00:01:12.583 --> 00:01:18.440
+largas, entrenan modelos o usan la API sin filtros. Para los que escriben código,
+
+00:01:18.440 --> 00:01:23.309
+la moraleja es clara: la escalabilidad no es solo CPU y RAM, también implica
+
+00:01:23.309 --> 00:01:29.047
+infraestructura de refrigeración y suministro de agua; un algoritmo “ligero” en papel puede volverse
+
+00:01:29.047 --> 00:01:33.154
+un drenaje de recursos si se dispara a gran escala. En el lado de
+
+00:01:33.154 --> 00:01:38.083
+la seguridad, la exposición del consumo abre una nueva superficie de ataque indirecta: si
+
+00:01:38.083 --> 00:01:42.440
+alguien conoce el perfil de uso de un cliente, podría forzar consultas costosas y
+
+00:01:42.440 --> 00:01:46.797
+obligar a la empresa a absorber gastos inesperados, o bien usar esa información para
+
+00:01:46.797 --> 00:01:52.035
+presionar a proveedores de energía. No es un hackeo tradicional, pero sí una forma
+
+00:01:52.035 --> 00:01:56.892
+de “extorsión de recursos”. Y en la arena del poder, la falta de datos
+
+00:01:56.892 --> 00:02:01.297
+agregados de OpenAI sobre su consumo total deja al regulador sin base para evaluar
+
+00:02:01.297 --> 00:02:06.488
+el impacto ambiental ni para imponer límites. ¿Quién controla la factura cuando la nube
+
+00:02:06.488 --> 00:02:09.672
+se vuelve un vaso de agua que nadie quiere pagar?
+
+00:02:09.769 --> 00:02:15.144
+Según ZDNet: Claude se integra a QuickBooks para automatizar finanzas.
+
+00:02:15.241 --> 00:02:19.932
+Anthropic lanzó un plugin que permite a Claude, su modelo de IA, interactuar con
+
+00:02:19.932 --> 00:02:27.798
+QuickBooks. La herramienta puede clasificar transacciones, conciliar cuentas bancarias y gestionar facturas, reduciendo tareas
+
+00:02:27.798 --> 00:02:34.036
+manuales. El autor de la nota, usuario veterano de ambas plataformas, señala dudas sobre
+
+00:02:34.036 --> 00:02:40.703
+precisión, privacidad de datos y dependencia tecnológica. Recomienda esperar antes de adoptarla en entornos
+
+00:02:40.703 --> 00:02:42.336
+productivos.
+
+00:02:42.433 --> 00:02:48.168
+Según OpenAI: OpenAI y Moonshot refuerzan alertas contra violencia en ChatGPT.
+
+00:02:48.265 --> 00:02:53.325
+OpenAI y la startup Moonshot anunciaron una colaboración para añadir advertencias dentro del chat
+
+00:02:53.325 --> 00:02:57.729
+y pausas temporales de cuentas cuando se detectan conversaciones que puedan derivar en daño
+
+00:02:57.729 --> 00:03:02.929
+violento. La medida busca intervenir antes de que el modelo genere contenido que incite
+
+00:03:02.929 --> 00:03:08.822
+o facilite actos violentos. Con estas salvaguardas, la intención es reducir el riesgo de
+
+00:03:08.822 --> 00:03:12.960
+que usuarios utilicen la IA para planificar o promover violencia.
+
+00:03:13.057 --> 00:03:19.008
+Según Hugging Face: Pequeños LLM en 24 horas con una ThinkStation.
+
+00:03:19.105 --> 00:03:23.700
+Hugging Face muestra cómo montar y entrenar modelos de lenguaje reducidos en una workstation
+
+00:03:23.700 --> 00:03:28.891
+Lenovo ThinkStation PGX equipada con una GPU NVIDIA GB10, todo en menos de un
+
+00:03:28.891 --> 00:03:33.805
+día. El tutorial cubre la instalación del entorno, la carga de datos y la
+
+00:03:33.805 --> 00:03:38.555
+ejecución de inferencias, demostrando que el hardware de gama media puede ser suficiente para
+
+00:03:38.555 --> 00:03:42.480
+experimentos rápidos sin necesidad de clusters costosos.
+
+00:03:42.577 --> 00:03:48.120
+Según The Verge: Urgencia y confusión en la migración a criptografía post‑cuántica.
+
+00:03:48.217 --> 00:03:52.372
+La seguridad de gran parte de internet depende de problemas matemáticos que se consideran
+
+00:03:52.372 --> 00:03:57.562
+intratables, pero la NSA ya pidió acelerar la transición a criptografía post‑cuántica y los
+
+00:03:57.562 --> 00:04:03.417
+gigantes tecnológicos alertan sobre hallazgos de IA que revelan debilidades en los esquemas actuales.
+
+00:04:03.417 --> 00:04:07.477
+Expertos señalan que aún hay muchas incógnitas sobre la magnitud de la amenaza y
+
+00:04:07.477 --> 00:04:13.822
+la velocidad requerida para responder. La combinación de advertencias oficiales y privadas genera confusión
+
+00:04:13.822 --> 00:04:16.584
+y sensación de urgencia en la comunidad.
+
+00:04:16.682 --> 00:04:19.560
+Google, Microsoft y NVIDIA.
+
+00:04:19.657 --> 00:04:25.104
+Según Xataka: UE nombra a AWS y Azure como guardianes de acceso.
+
+00:04:25.201 --> 00:04:30.011
+La Comisión Europea designó a Amazon Web Services y Microsoft Azure como "guardianes de
+
+00:04:30.011 --> 00:04:34.904
+acceso" bajo la Ley de Mercados Digitales, reconociendo su dominio en la infraestructura de
+
+00:04:34.904 --> 00:04:41.139
+nube europea, donde concentran alrededor del 70% del mercado. La medida busca mejorar la
+
+00:04:41.139 --> 00:04:45.365
+portabilidad y el acceso a datos, obligando a los proveedores a cumplir con nuevas
+
+00:04:45.365 --> 00:04:51.139
+obligaciones en los próximos seis meses. La decisión subraya la dependencia tecnológica de la
+
+00:04:51.139 --> 00:04:55.440
+UE frente a las big tech y la dificultad de migrar a proveedores locales.
+
+00:04:55.537 --> 00:05:00.048
+Según Google Blog: Mejoras de calidad en Gemini Notebook.
+
+00:05:00.145 --> 00:05:05.693
+Google anunció una serie de actualizaciones para Gemini Notebook, enfocadas en hacer la investigación
+
+00:05:05.693 --> 00:05:11.809
+más precisa, veloz y manejable. Las mejoras incluyen un chat más robusto, herramientas que
+
+00:05:11.809 --> 00:05:15.952
+agilizan el procesamiento de datos complejos y opciones de control más finas para los
+
+00:05:15.952 --> 00:05:21.762
+usuarios. Con estos cambios, la plataforma busca reducir fricciones en flujos de trabajo de
+
+00:05:21.762 --> 00:05:25.296
+investigación y ofrecer una experiencia más fluida.
+
+00:05:25.393 --> 00:05:28.176
+Análisis desde la Línea de Comando.
+
+00:05:28.274 --> 00:05:34.321
+Google anuncia mejoras en Gemini Notebook, prometiendo que la investigación será “más nítida, veloz
+
+00:05:34.321 --> 00:05:40.092
+y bajo control”. El “control” es la palabra clave: la plataforma ahora permite editar
+
+00:05:40.092 --> 00:05:43.878
+y ejecutar celdas con menos latencia y con una UI que sugiere respuestas más
+
+00:05:43.878 --> 00:05:48.926
+precisas. Para los que ya usan notebooks, la noticia suena a una versión más
+
+00:05:48.926 --> 00:05:53.116
+pulida de lo que ya se hacía, pero el detalle importa: la capacidad de “
+
+00:05:53.116 --> 00:05:58.390
+controlar” implica más exposición de los prompts y resultados a los servidores de Google.
+
+00:05:58.390 --> 00:06:01.973
+Cada interacción sigue pasando por la nube, lo que abre la puerta a un
+
+00:06:01.973 --> 00:06:08.366
+registro exhaustivo de lo que investigamos, desde papers académicos hasta proyectos confidenciales. En un
+
+00:06:08.366 --> 00:06:12.878
+entorno donde la información es poder, esa trazabilidad puede ser un activo para Google
+
+00:06:12.878 --> 00:06:18.378
+y sus socios, pero un punto vulnerable para quienes manejan datos sensibles. Si la
+
+00:06:18.378 --> 00:06:23.854
+calidad sube, ¿quién garantiza que la privacidad no quede en segundo plano? La pregunta
+
+00:06:23.854 --> 00:06:29.664
+que queda es: ¿estamos dispuestos a sacrificar la confidencialidad por una experiencia más fluida?
+
+00:06:29.762 --> 00:06:31.632
+Ciberdefensa.
+
+00:06:31.729 --> 00:06:37.896
+Según Segu-Info: Guía práctica para inventariar certificados y claves antes de la poscuántica.
+
+00:06:37.993 --> 00:06:42.434
+Segu-Info publica un artículo que muestra paso a paso cómo listar certificados y claves
+
+00:06:42.434 --> 00:06:51.765
+SSH, indicando algoritmo, longitud y vencimiento, usando OpenSSL 3.5, PowerShell y ssh-keygen.
+
+00:06:51.765 --> 00:07:00.086
+Se detallan comandos para archivos PEM, DER, PKCS12, servicios remotos (HTTPS, SMTP, LDAPS) y
+
+00:07:00.086 --> 00:07:04.050
+la extracción de la cadena completa, incluyendo la necesidad de bajar el nivel de
+
+00:07:04.050 --> 00:07:10.074
+seguridad para claves de 1024 bits. También se incluye un script de PowerShell para obtener
+
+00:07:10.074 --> 00:07:13.920
+información de los certificados almacenados en Windows.
+
+00:07:14.017 --> 00:07:16.800
+Análisis desde la Línea de Comando.
+
+00:07:16.897 --> 00:07:22.421
+Una ola de “rumores cuánticos” no justifica que las organizaciones sigan usando certificados de
+
+00:07:22.421 --> 00:07:27.430
+la era de los discos duros. El artículo de Segu‑Info muestra que, para siquiera
+
+00:07:27.430 --> 00:07:32.228
+inspeccionar lo que se está ejecutando, hay que arrancar OpenSSL 3.5 en
+
+00:07:32.228 --> 00:07:38.311
+un directorio aislado, porque las versiones viejas ni siquiera entienden ML‑KEM. El truco es
+
+00:07:38.311 --> 00:07:43.550
+simple: listar sujetos, vencimientos y algoritmos con un par de comandos, y, si el
+
+00:07:43.550 --> 00:07:49.823
+servidor todavía sirve claves de 1024 bits, bajar el nivel de seguridad (SECLEVEL=0)
+
+00:07:49.823 --> 00:07:53.942
+para que aparezcan. Para el dev que se mete a la pista, la lección
+
+00:07:53.942 --> 00:07:58.073
+es que la transición no es “cambiar una línea de código”, sino actualizar la
+
+00:07:58.073 --> 00:08:03.657
+herramienta base y revisar cada certificado, ya sea PEM, DER, PKCS12 o el que
+
+00:08:03.657 --> 00:08:08.978
+saca el propio sclient. Desde la perspectiva de la defensa, la exposición de claves
+
+00:08:08.978 --> 00:08:12.657
+débiles sigue siendo la puerta abierta a ataques de ruptura o a la sustitución
+
+00:08:12.657 --> 00:08:18.347
+de la cadena de confianza. Y, mientras tanto, el Estado sigue delegando la revisión
+
+00:08:18.347 --> 00:08:22.871
+a quien compra el software, sin una auditoría obligatoria que garantice que el inventario
+
+00:08:22.871 --> 00:08:28.359
+de claves ya no sea un “código de barras” para los atacantes. ¿Cuántas organizaciones
+
+00:08:28.359 --> 00:08:31.800
+van a esperar a que el primer qubit rompa sus RSA antes de ponerse
+
+00:08:31.800 --> 00:08:33.336
+a actualizar?
+
+00:08:33.433 --> 00:08:39.528
+Según INCIBE: Siemens publica 13 avisos por 32 vulnerabilidades industriales.
+
+00:08:39.625 --> 00:08:45.578
+INCIBE alerta que Siemens emitió 13 avisos de seguridad que cubren 32 fallas en sus controladores,
+
+00:08:45.578 --> 00:08:51.789
+entre ellas 2 críticas y 22 de alta gravedad. Los defectos permiten ejecutar código arbitrario,
+
+00:08:51.789 --> 00:08:58.373
+manipular archivos, robar datos, escalar privilegios, alterar variables de procesos o provocar denegación de
+
+00:08:58.373 --> 00:09:05.170
+servicio. Siemens aconseja aplicar las actualizaciones disponibles y, para los equipos sin parche, seguir
+
+00:09:05.170 --> 00:09:16.728
+las medidas de mitigación indicadas en los avisos SSA-100665, SSA-289944 y SSA-339744.
+
+00:09:16.825 --> 00:09:23.160
+Según BleepingComputer: Incidente en Latitude.sh compromete servidores de clientes.
+
+00:09:23.257 --> 00:09:28.519
+Latitude.sh, un proveedor de infraestructura en la nube, sufrió un ataque que afectó su
+
+00:09:28.519 --> 00:09:34.326
+plataforma de gestión y máquinas virtuales. El incidente, catalogado como una brecha en el
+
+00:09:34.326 --> 00:09:39.600
+host bare metal, provocó interrupciones del servicio y permitió que atacantes accedieran a servidores
+
+00:09:39.600 --> 00:09:44.719
+de usuarios. La empresa informó del problema sin detallar el alcance ni los responsables
+
+00:09:44.719 --> 00:09:46.152
+del ataque.
+
+00:09:46.249 --> 00:09:51.984
+Según The Hacker News: Caspian Raven apunta a 36 entidades en Asia Central.
+
+00:09:52.081 --> 00:09:59.010
+Investigadores de ciberseguridad revelaron una campaña de espionaje dirigida a 36 organizaciones de energía, defensa,
+
+00:09:59.010 --> 00:10:07.245
+gobierno y aviación en Kazajistán, Uzbekistán, Armenia, Azerbaiyán, Georgia y Turquía. El grupo, identificado
+
+00:10:07.245 --> 00:10:12.805
+como Caspian Raven por Check Point Research, está alineado con intereses del Estado ruso.
+
+00:10:12.805 --> 00:10:16.662
+La operación se enmarca en la creciente actividad de actores estatales en la región
+
+00:10:16.662 --> 00:10:19.128
+del Cáucaso y Asia Central.
+
+00:10:19.225 --> 00:10:25.128
+Según Dark Reading: Fortra confirma que la interrupción de Cobalt Strike fue un ciberataque.
+
+00:10:25.225 --> 00:10:29.213
+Fortra informó que la revocación masiva de licencias de Cobalt Strike y la caída
+
+00:10:29.213 --> 00:10:33.570
+de su servidor de descargas no fueron decisiones internas, sino el resultado de un
+
+00:10:33.570 --> 00:10:40.973
+ciberataque. Según la empresa, el ataque incluyó un componente asistido por inteligencia artificial. No
+
+00:10:40.973 --> 00:10:45.144
+se dieron más detalles sobre el origen ni el alcance del incidente.
+
+00:10:45.241 --> 00:10:51.072
+Según CISA: CISA incorpora seis vulnerabilidades explotadas al catálogo KEV.
+
+00:10:51.169 --> 00:10:57.741
+CISA añadió seis nuevas vulnerabilidades con evidencia de explotación al catálogo Known Exploited Vulnerabilities (
+
+00:10:57.741 --> 00:11:04.333
+KEV). La Directiva Operativa Vinculante 26-04 obliga a las agencias federales a priorizar la
+
+00:11:04.333 --> 00:11:08.762
+remediación rápida de estas CVE en activos expuestos que permiten control total tras la
+
+00:11:08.762 --> 00:11:15.655
+explotación, posponiendo vulnerabilidades de menor riesgo. La normativa también exige verificar compromisos antes de
+
+00:11:15.655 --> 00:11:21.191
+aplicar parches y sugiere a otras organizaciones adoptar este enfoque basado en riesgo. CISA
+
+00:11:21.191 --> 00:11:26.381
+seguirá ampliando el catálogo y acepta nominaciones con CVE, pruebas de explotación y guías
+
+00:11:26.381 --> 00:11:28.056
+de mitigación.
+
+00:11:28.153 --> 00:11:33.792
+Según The Hacker News: TURNTAG altera alarmas de PLCs Rockwell expuestos.
+
+00:11:33.889 --> 00:11:39.806
+Investigadores de ciberseguridad describieron TURNTAG, el décimo malware dirigido a sistemas de control industrial,
+
+00:11:39.806 --> 00:11:46.708
+que compromete PLCs de Rockwell Automation accesibles desde internet. El código malicioso modifica configuraciones
+
+00:11:46.708 --> 00:11:50.589
+de alarmas y de seguridad en equipos usados en plantas de agua, tratamiento de
+
+00:11:50.589 --> 00:11:56.220
+aguas residuales, petróleo y gas, y manufactura. Dragos lo atribuye a un grupo de
+
+00:11:56.220 --> 00:11:59.736
+amenazas aún no identificado públicamente.
+
+00:11:59.833 --> 00:12:01.944
+Poder y tecnología.
+
+00:12:02.041 --> 00:12:07.248
+Según El País: Australia celebra un año de prohibición de redes a menores.
+
+00:12:07.345 --> 00:12:11.321
+Australia marcó el primer aniversario de la norma que impide crear cuentas en redes
+
+00:12:11.321 --> 00:12:16.509
+sociales a menores de 16 años. Una madre y maestra de Nueva Gales del Sur
+
+00:12:16.509 --> 00:12:21.628
+considera la medida positiva para los jóvenes y pide más acciones gubernamentales para “limpiar”
+
+00:12:21.628 --> 00:12:27.628
+Internet. Sin embargo, su hija relata que falsificar la edad resultó muy sencillo, lo
+
+00:12:27.628 --> 00:12:30.792
+que pone en duda la efectividad de la restricción.
+
+00:12:30.889 --> 00:12:36.624
+Según Infobae: Empresas ante la amenaza cuántica: criptografía poscuántica.
+
+00:12:36.721 --> 00:12:41.102
+La NSA advierte que la llegada de ordenadores cuánticos pondrá en riesgo los esquemas
+
+00:12:41.102 --> 00:12:47.290
+criptográficos actuales, que protegen pagos en línea y datos de clientes. Según Dennis García
+
+00:12:47.290 --> 00:12:52.778
+de CINTEL, el desafío es de negocio: identificar qué sistemas usan criptografía y planificar
+
+00:12:52.778 --> 00:12:58.124
+su migración a algoritmos poscuánticos. El riesgo incluye la captura de datos hoy para
+
+00:12:58.124 --> 00:13:04.326
+descifrarlos cuando la potencia cuántica sea suficiente. La transición no requiere comprar una máquina
+
+00:13:04.326 --> 00:13:08.184
+cuántica, sino actualizar los estándares de seguridad.
+
+00:13:08.281 --> 00:13:10.056
+Programación.
+
+00:13:10.153 --> 00:13:16.056
+Según GitHub Blog: GitHub migra la mayoría de sus bases a Azure Central US.
+
+00:13:16.153 --> 00:13:20.379
+GitHub informó que el 5 de diciembre trasladó seis bases de datos críticas a
+
+00:13:20.379 --> 00:13:27.175
+Azure Central US, elevando a 46 de 51 los primarios MySQL en esa región.
+
+00:13:27.175 --> 00:13:32.758
+El tráfico atendido por Central US pasó de 78,6 % a cerca del 90 % y
+
+00:13:32.758 --> 00:13:39.079
+la carga en los clústeres Kubernetes aumentó de 880 a 1.030 nodos. Se añadió balanceo de
+
+00:13:39.079 --> 00:13:42.841
+carga por prioridad y se probó una recuperación de base en menos de cinco
+
+00:13:42.841 --> 00:13:49.639
+minutos. Sin embargo, incidentes en noviembre‑diciembre afectaron hasta el 65 % de los flujos de
+
+00:13:49.639 --> 00:13:55.608
+trabajo de GitHub Actions, generando fallas en acciones, webhooks y despliegues.
+
+00:13:55.705 --> 00:13:57.480
+Python.
+
+00:13:57.577 --> 00:14:05.232
+Según Python Insider: Lanzan Python 3.15.3 y 3.14.11 con correcciones.
+
+00:14:05.329 --> 00:14:13.862
+Python Insider anunció la publicación de las versiones 3.15.3 y 3.14.11. Ambas actualizaciones se
+
+00:14:13.862 --> 00:14:19.065
+centran en la corrección de errores detectados en versiones anteriores. No se añaden nuevas
+
+00:14:19.065 --> 00:14:25.755
+funcionalidades, solo se mejora la estabilidad del intérprete. Los usuarios pueden actualizar sus entornos
+
+00:14:25.755 --> 00:14:29.904
+para beneficiarse de los parches de seguridad y de los arreglos de bugs.
+
+00:14:30.002 --> 00:14:31.776
+Linux.
+
+00:14:31.873 --> 00:14:37.968
+Según MuyLinux: Space Grade Linux, la nueva base abierta para misiones espaciales.
+
+00:14:38.065 --> 00:14:42.613
+La Linux Foundation lanzó la Space Grade Linux Foundation y la primera versión pública
+
+00:14:42.613 --> 00:14:48.503
+de su distribución orientada a sistemas espaciales, basada en Yocto. El objetivo es unificar
+
+00:14:48.503 --> 00:14:53.622
+el software de satélites y estaciones orbitales, reduciendo la fragmentación que obliga a rehacer
+
+00:14:53.622 --> 00:14:59.110
+código para cada misión. La iniciativa, surgida de un taller de la NASA, cuenta
+
+00:14:59.110 --> 00:15:04.098
+con más de treinta organizaciones, entre ellas ESA, Boeing y Open Robotics, y busca
+
+00:15:04.098 --> 00:15:09.576
+facilitar actualizaciones de seguridad y herramientas de prueba comunes para hardware diverso.
+
+00:15:09.674 --> 00:15:17.544
+Según OMG! Ubuntu: Ubuntu 26.04 permite actualizar a 26.10.
+
+00:15:17.641 --> 00:15:24.248
+Canonical habilitó la actualización de Ubuntu 26.04 LTS a la versión 26.10, dos
+
+00:15:24.248 --> 00:15:28.555
+meses después del lanzamiento de esta última. La demora se debió a que el
+
+00:15:28.555 --> 00:15:33.151
+equipo de desarrollo tuvo que adaptar los cambios planificados en el arranque, que afectarán
+
+00:15:33.151 --> 00:15:37.972
+a la futura 28.04 LTS, para evitar que usuarios de la LTS
+
+00:15:37.972 --> 00:15:45.603
+queden con configuraciones de /boot no soportadas. La versión 26.10 solo recibirá soporte durante
+
+00:15:45.603 --> 00:15:47.280
+nueve meses.
+
+00:15:47.378 --> 00:15:49.320
+Más tecnología.
+
+00:15:49.417 --> 00:15:56.400
+Según Hipertextual: Samsung podría volver a lanzar Galaxy S27 con 128 GB.
+
+00:15:56.497 --> 00:16:02.497
+Una filtración de SamMobile muestra que Samsung estudia lanzar el Galaxy S27 con 128 GB
+
+00:16:02.497 --> 00:16:08.878
+de almacenamiento interno a principios del próximo año, revirtiendo la tendencia de ofrecer 256 GB
+
+00:16:08.878 --> 00:16:12.923
+como base. La medida responde a la escasez y al alza de precios de
+
+00:16:12.923 --> 00:16:17.066
+memoria provocada por la demanda de IA, que ha encarecido los componentes entre un
+
+00:16:17.066 --> 00:16:22.852
+7 % y 10 %. Samsung, a pesar de ser uno de los mayores fabricantes de
+
+00:16:22.852 --> 00:16:27.150
+chips, también sufre la crisis y prevé que la falta de suministro continúe hasta
+
+00:16:27.150 --> 00:16:31.983
+2028, lo que podría traducirse en precios iguales o superiores a los del modelo
+
+00:16:31.983 --> 00:16:34.392
+anterior con mayor capacidad.
+
+00:16:34.489 --> 00:16:40.344
+Según Wired en español: OpenAI detalla consumo de agua por consulta a ChatGPT.
+
+00:16:40.441 --> 00:16:44.679
+Wired publicó un informe que muestra cuánta agua se emplea en cada interacción con
+
+00:16:44.679 --> 00:16:50.451
+ChatGPT, desglosando el gasto por consulta. El estudio revela el impacto hídrico de los
+
+00:16:50.451 --> 00:16:55.820
+centros de datos que alimentan el modelo. OpenAI, sin embargo, no ha puesto a
+
+00:16:55.820 --> 00:17:01.034
+disposición el total de agua ni la energía consumida por el servicio. La información
+
+00:17:01.034 --> 00:17:04.656
+busca dar visibilidad al costo ambiental de la IA.
+
+00:17:04.753 --> 00:17:08.352
+Y para practicar, la noticia del día en inglés.
+
+00:17:08.457 --> 00:17:13.752
+From Wired en español: Water Use of ChatGPT Explained.
+
+00:17:13.857 --> 00:17:20.071
+A recent report shows how much water is used for each ChatGPT request. The
+
+00:17:20.071 --> 00:17:25.404
+study looks at the resource cost of a single query. The company that created
+
+00:17:25.404 --> 00:17:31.196
+the tool has not shared its total water or energy use. This information helps
+
+00:17:31.196 --> 00:17:35.808
+us understand the environmental impact of using the service.
+
+00:17:35.905 --> 00:17:41.022
+Eso fue Línea de Comando. Si te sirvió, seguinos en Spotify o en tu
+
+00:17:41.022 --> 00:17:47.094
+app de podcasts, dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana,
+
+00:17:47.094 --> 00:17:48.408
+más.

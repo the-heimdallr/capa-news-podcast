@@ -1,0 +1,532 @@
+WEBVTT
+
+00:00:00.098 --> 00:00:07.011
+Hola, ¿qué tal? Esto es Línea de Comando: tecnología, ciberdefensa y poder. Hoy es
+
+00:00:07.011 --> 00:00:13.560
+sábado 12 de diciembre. Vienen 19 noticias y el análisis de las 2 que más pesan.
+
+00:00:13.657 --> 00:00:17.574
+Los resúmenes y el análisis están hechos con inteligencia artificial a partir de las
+
+00:00:17.574 --> 00:00:22.560
+noticias, con la mirada de Javier Velazquez. Las fuentes están en las notas del
+
+00:00:22.560 --> 00:00:24.072
+episodio.
+
+00:00:24.170 --> 00:00:26.496
+Inteligencia artificial.
+
+00:00:26.593 --> 00:00:32.064
+Según Xataka: Nvidia propone alquilar chips para frenar el contrabando a China.
+
+00:00:32.161 --> 00:00:37.899
+Nvidia, principal suministrador de GPUs para IA, enfrenta desvíos de sus chips a centros
+
+00:00:37.899 --> 00:00:43.492
+de datos chinos pese a sanciones estadounidenses. Jensen Huang propone cambiar el modelo de
+
+00:00:43.492 --> 00:00:48.444
+negocio: en lugar de vender, la empresa alquilaría los equipos y mantendría la propiedad
+
+00:00:48.444 --> 00:00:54.337
+durante toda su vida útil, permitiendo rastrear su uso y evitar revenderlos. El esquema
+
+00:00:54.337 --> 00:00:59.861
+implicaría que proveedores de nube identifiquen a usuarios finales, obtengan licencias y acepten inspecciones
+
+00:00:59.861 --> 00:01:06.024
+físicas, similar a iniciativas previas como DGX Cloud y acuerdos de alquiler con OpenAI.
+
+00:01:06.121 --> 00:01:11.424
+Según WWWhat's new: Ryanair sufre brecha de datos en proveedor de pagos.
+
+00:01:11.521 --> 00:01:17.259
+Una vulnerabilidad en APEXX, el procesador de pagos de Ryanair, expuso nombres, contactos y
+
+00:01:17.259 --> 00:01:23.733
+localizadores de reserva de aproximadamente 500.000 pasajeros. La aerolínea asegura que no se accedió a
+
+00:01:23.733 --> 00:01:29.209
+datos de pago y que sus propios sistemas permanecieron intactos. Ryanair suspendió el uso
+
+00:01:29.209 --> 00:01:33.364
+de APEXX, notificó a la autoridad irlandesa de protección de datos y advierte a
+
+00:01:33.364 --> 00:01:38.136
+los usuarios sobre posibles intentos de phishing usando la información filtrada.
+
+00:01:38.233 --> 00:01:41.016
+Análisis desde la Línea de Comando.
+
+00:01:41.113 --> 00:01:45.970
+Ryanair dio la noticia sin mucho drama: la brecha ocurrió en APEXX, su procesador
+
+00:01:45.970 --> 00:01:50.923
+de pagos, y expuso nombres, contactos y los localizadores de reserva de medio millón
+
+00:01:50.923 --> 00:01:55.837
+de pasajeros. El código de la aerolínea quedó intacto, pero el dato que ahora
+
+00:01:55.837 --> 00:02:00.670
+está en manos de extraños es el que permite armar phishing de calidad quirúrgica.
+
+00:02:00.670 --> 00:02:04.289
+Un atacante que conoce el número de reserva puede enviarte un correo o un
+
+00:02:04.289 --> 00:02:08.789
+SMS que parece legítimo y, con un par de clicks, robarte la identidad o
+
+00:02:08.789 --> 00:02:13.766
+venderte servicios falsos. La reacción de la compañía fue cortar el flujo de pagos
+
+00:02:13.766 --> 00:02:17.682
+a través de APEXX y avisar a la autoridad irlandesa, pero la verdadera carga
+
+00:02:17.682 --> 00:02:21.718
+recae en el viajero, que debe desconfiar de cualquier mensaje que le pida datos
+
+00:02:21.718 --> 00:02:27.742
+sensibles. Aquí el modelo de externalización vuelve a cobrar su precio: delegar la seguridad
+
+00:02:27.742 --> 00:02:31.837
+a un tercero no elimina el riesgo, lo traslada y lo hace invisible hasta
+
+00:02:31.837 --> 00:02:36.361
+que estalla. ¿Cuántas más veces vamos a aceptar que la protección de nuestros datos
+
+00:02:36.361 --> 00:02:40.800
+dependa de la diligencia de un proveedor que ni siquiera aparece en la reserva?
+
+00:02:40.897 --> 00:02:47.160
+Según The Verge: Google amplía SynthID para detectar credenciales C2PA.
+
+00:02:47.257 --> 00:02:53.424
+Google ha actualizado su detector SynthID para reconocer metadatos de C2PA, el estándar de
+
+00:02:53.424 --> 00:02:59.814
+credenciales de contenido. Con esta integración, la herramienta podrá identificar más archivos generados o
+
+00:02:59.814 --> 00:03:06.505
+editados con IA y ofrecer información sobre su origen y procesos de creación. SynthID,
+
+00:03:06.505 --> 00:03:10.921
+que ya funciona como marca de agua digital, sigue siendo compatible solo con unas
+
+00:03:10.921 --> 00:03:15.910
+cuantas empresas, mientras que C2PA cuenta con soporte en aplicaciones como Adobe Photoshop y
+
+00:03:15.910 --> 00:03:19.680
+cámaras de fabricantes como Canon, Nikon y Sony.
+
+00:03:19.777 --> 00:03:24.816
+Según Wired: Nvidia limita venta de IA avanzada a ciertos clientes.
+
+00:03:24.913 --> 00:03:29.282
+Jensen Huang declaró ante el Congreso de EE. UU. que la compañía dejará de vender
+
+00:03:29.282 --> 00:03:34.744
+sistemas de IA avanzados a algunos compradores. La medida implica un control sin precedentes
+
+00:03:34.744 --> 00:03:39.768
+sobre el uso que esos clientes hacen de la tecnología. Nvidia busca evitar riesgos
+
+00:03:39.768 --> 00:03:45.600
+regulatorios y de seguridad, pero también se posiciona como guardián de su propio ecosistema.
+
+00:03:45.697 --> 00:03:48.480
+Análisis desde la Línea de Comando.
+
+00:03:48.577 --> 00:03:52.827
+Nvidia se puso en la mira del Congreso y, como respuesta, decidió cerrar la
+
+00:03:52.827 --> 00:03:57.658
+puerta a ciertos compradores de sus sistemas de IA más avanzados. La jugada no
+
+00:03:57.658 --> 00:04:02.206
+es solo un gesto de “responsabilidad”, es un cambio de modelo: la empresa pasa
+
+00:04:02.206 --> 00:04:05.539
+de vender hardware como un bien de consumo a convertirse en guardián de quién
+
+00:04:05.539 --> 00:04:11.075
+lo usa y para qué. Para los desarrolladores eso significa menos libertad para experimentar
+
+00:04:11.075 --> 00:04:15.801
+con GPUs de última generación; el acceso ahora dependerá de una evaluación que ni
+
+00:04:15.801 --> 00:04:21.468
+la comunidad ni los partners pueden cuestionar fácilmente. Desde la seguridad, el control previo
+
+00:04:21.468 --> 00:04:25.182
+reduce el riesgo de que esas potencias de cálculo terminen en manos de actores
+
+00:04:25.182 --> 00:04:30.753
+que las empleen para crear armas de desinformación o vulnerar infraestructuras críticas. Pero la
+
+00:04:30.753 --> 00:04:36.182
+supervisión también abre la puerta a abusos internos: quién decide qué es “peligroso” y
+
+00:04:36.182 --> 00:04:40.587
+bajo qué criterios, y si esa autoridad se vuelve una herramienta de presión política
+
+00:04:40.587 --> 00:04:45.241
+o comercial. En el tablero de poder, Nvidia se coloca como árbitro de la
+
+00:04:45.241 --> 00:04:50.051
+IA, una posición que le otorga más influencia sobre la cadena de suministro tecnológica
+
+00:04:50.051 --> 00:04:54.908
+y sobre la política de regulación que se discute en Washington. ¿Será este control
+
+00:04:54.908 --> 00:04:58.658
+un verdadero escudo o el primer paso de un monopolio que decide quién puede
+
+00:04:58.658 --> 00:05:00.288
+o no innovar?
+
+00:05:00.385 --> 00:05:05.040
+Según OpenAI: OpenAI lanza GPT‑6.3 Astra.
+
+00:05:05.137 --> 00:05:11.125
+OpenAI anunció su nuevo modelo insignia, GPT‑6.3 Astra, pensado para tareas de alta
+
+00:05:11.125 --> 00:05:15.956
+complejidad. La compañía lo presenta como la versión más avanzada de su línea de
+
+00:05:15.956 --> 00:05:21.754
+modelos, orientada a usuarios que requieren mayor capacidad de procesamiento y precisión. No se
+
+00:05:21.754 --> 00:05:25.392
+dieron detalles técnicos ni fechas de disponibilidad.
+
+00:05:25.489 --> 00:05:31.392
+Según Google DeepMind: DeepMind lanza IA para aliviar congestión en redes eléctricas.
+
+00:05:31.489 --> 00:05:37.668
+Google DeepMind presentó dos herramientas, CANOS-PST y CANOS-Switch, diseñadas para que los operadores de
+
+00:05:37.668 --> 00:05:43.332
+redes eléctricas reduzcan la congestión en la transmisión en cuestión de milisegundos. La solución
+
+00:05:43.332 --> 00:05:47.653
+emplea algoritmos de inteligencia artificial para optimizar la gestión de flujos de energía y
+
+00:05:47.653 --> 00:05:53.487
+evitar cuellos de botella. Según la empresa, la intervención es casi instantánea, lo que
+
+00:05:53.487 --> 00:05:57.864
+permitiría mejorar la eficiencia y la estabilidad del suministro eléctrico.
+
+00:05:57.961 --> 00:06:03.336
+Según Xataka: Amodei critica a ejecutivos de IA por subestimar su complejidad.
+
+00:06:03.433 --> 00:06:09.493
+En una entrevista en 60 Minutes, Dario Amodei, CEO de Anthropic, señaló que ejecutivos provenientes
+
+00:06:09.493 --> 00:06:13.564
+del hardware y del software tradicional no comprenden la naturaleza de los sistemas de
+
+00:06:13.564 --> 00:06:19.205
+inteligencia artificial. Según él, estos líderes tienden a ver los riesgos como simples fallos
+
+00:06:19.205 --> 00:06:23.086
+de ingeniería que se pueden detener o parchear, ignorando que la IA se basa
+
+00:06:23.086 --> 00:06:28.228
+en modelos entrenados con miles de millones de parámetros y no en reglas estáticas.
+
+00:06:28.228 --> 00:06:33.002
+Amodei mencionó implícitamente a Jensen Huang de Nvidia y a Mark Zuckerberg de Meta,
+
+00:06:33.002 --> 00:06:36.764
+dos figuras clave en la infraestructura y la inversión de la IA, para ilustrar
+
+00:06:36.764 --> 00:06:38.208
+su punto.
+
+00:06:38.305 --> 00:06:43.603
+Según WWWhat's new: OpenAI lanza GPT‑6.3 Astra con audio y vídeo en tiempo
+
+00:06:43.603 --> 00:06:44.880
+real.
+
+00:06:44.977 --> 00:06:51.180
+OpenAI presenta GPT‑6.3 Astra, modelo que procesa sonido y movimiento sin transcripciones previas
+
+00:06:51.180 --> 00:06:56.844
+y que puede operar de forma autónoma durante horas. Se integra en ChatGPT, Codex
+
+00:06:56.844 --> 00:07:01.130
+y la API al mismo precio que su predecesor. La compañía afirma que el
+
+00:07:01.130 --> 00:07:05.832
+modelo mejora la detección de fallos de software y alcanza un 90,6 % en la
+
+00:07:05.832 --> 00:07:14.272
+prueba LVBench, superando a GPT‑6.2 Astra. En modo persistente, Astra resuelve un 78,5 %
+
+00:07:14.272 --> 00:07:21.725
+de problemas complejos en 24 horas, frente al 67,3 % con esfuerzo máximo normal. En pruebas
+
+00:07:21.725 --> 00:07:26.856
+de programación, Astra lidera a Claude Opus y Gemini, aunque Fable 5.2
+
+00:07:26.856 --> 00:07:29.424
+sobresale en algunas métricas.
+
+00:07:29.522 --> 00:07:32.400
+Google, Microsoft y NVIDIA.
+
+00:07:32.497 --> 00:07:37.248
+Según Xataka: El costo oculto de la DRAM y su vínculo con la IA.
+
+00:07:37.345 --> 00:07:42.762
+La noticia recuerda que la memoria RAM, desarrollada con fondos públicos, ahora alimenta centros
+
+00:07:42.762 --> 00:07:47.355
+de datos privados y la IA. Señala que Sam Altman criticó el bajo uso
+
+00:07:47.355 --> 00:07:50.081
+de la RAM en PCs y que el precio de la DRAM podría seguir
+
+00:07:50.081 --> 00:07:56.426
+subiendo hasta 2028, según JPMorgan. También menciona el apoyo estatal a Nvidia y el
+
+00:07:56.426 --> 00:07:59.664
+impacto de sus decisiones en el valor accionario.
+
+00:07:59.761 --> 00:08:04.656
+Según The Verge: Android Auto recibe rediseño con pantalla completa.
+
+00:08:04.753 --> 00:08:09.658
+Google comenzó a desplegar la nueva versión de Android Auto, anunciada en mayo, entre
+
+00:08:09.658 --> 00:08:15.417
+usuarios beta. El cambio incorpora el estilo Material 3 Expressive, muestra la navegación de
+
+00:08:15.417 --> 00:08:21.191
+Google Maps ocupando toda la pantalla y permite superponer un reproductor multimedia. La anterior
+
+00:08:21.191 --> 00:08:27.576
+interfaz mostraba las apps en ventanas paralelas, reduciendo el espacio disponible para la cartografía.
+
+00:08:27.674 --> 00:08:29.544
+Ciberdefensa.
+
+00:08:29.641 --> 00:08:34.128
+Según Infobae: Gumtree sufre filtración de datos de usuarios.
+
+00:08:34.225 --> 00:08:38.237
+Gumtree confirmó que un acceso no autorizado a sus sistemas permitió a un tercero
+
+00:08:38.237 --> 00:08:44.901
+copiar nombres, correos, teléfonos y contraseñas de algunos usuarios. Los datos financieros no estaban
+
+00:08:44.901 --> 00:08:50.592
+comprometidos y las contraseñas estaban almacenadas con hash. La empresa avisó a los afectados
+
+00:08:50.592 --> 00:08:55.878
+el 11 de diciembre, recomendó cambiar las claves y evitar enlaces sospechosos, y notificó
+
+00:08:55.878 --> 00:09:01.687
+el incidente al regulador británico ICO. Además, advierten sobre intentos de phishing que se
+
+00:09:01.687 --> 00:09:03.888
+aprovechan de la noticia.
+
+00:09:03.985 --> 00:09:09.576
+Según INCIBE: SolarWinds Web Help Desk con tres vulnerabilidades críticas.
+
+00:09:09.673 --> 00:09:17.837
+Se detectaron tres vulnerabilidades críticas en SolarWinds Web Help Desk, versiones hasta 2026.2.1. Una
+
+00:09:17.837 --> 00:09:22.885
+permite a un usuario autenticado escalar a privilegios de administrador; otra permite ejecución remota
+
+00:09:22.885 --> 00:09:28.326
+de código, y la tercera requiere una cuenta con permisos de administración. El fabricante
+
+00:09:28.326 --> 00:09:32.540
+recibió los reportes vía el programa de recompensas de Intigriti y recomienda actualizar a
+
+00:09:32.540 --> 00:09:37.849
+la versión 2026.4, verificando que la aplicación muestre dicha versión después de
+
+00:09:37.849 --> 00:09:39.480
+la instalación.
+
+00:09:39.577 --> 00:09:45.456
+Según The Record: CISA no probó herramientas de ciberseguridad en 100 agencias federales.
+
+00:09:45.553 --> 00:09:49.946
+Un informe del organismo de supervisión del Departamento de Seguridad Nacional indica que la
+
+00:09:49.946 --> 00:09:55.410
+Agencia de Seguridad de Infraestructura y Ciberseguridad (CISA) no realizó pruebas de los instrumentos
+
+00:09:55.410 --> 00:10:01.348
+de ciberseguridad que se implementaron en casi cien agencias federales. El programa en cuestión,
+
+00:10:01.348 --> 00:10:08.753
+Continuous Diagnostics and Mitigation (CDM), tiene como objetivo ofrecer monitoreo continuo, diagnóstico y mitigación
+
+00:10:08.753 --> 00:10:13.575
+para reforzar la postura de seguridad de los sistemas y redes de esas entidades.
+
+00:10:13.575 --> 00:10:16.896
+La falta de pruebas sugiere una brecha en la garantía de que las herramientas
+
+00:10:16.896 --> 00:10:20.088
+funcionen adecuadamente antes de su despliegue.
+
+00:10:20.185 --> 00:10:26.112
+Según The Hacker News: Vite sufre vulnerabilidad crítica explotada para instalar Havoc.
+
+00:10:26.209 --> 00:10:36.304
+Una vulnerabilidad de escape incorrecto en Vite (CVE-2026-140097, CVSS 9.1) está siendo usada
+
+00:10:36.304 --> 00:10:41.433
+por atacantes para inyectar shellcode escrito en Rust. El código oculto se oculta en
+
+00:10:41.433 --> 00:10:45.445
+datos de química de baterías y despliega el framework de comando y control Havoc
+
+00:10:45.445 --> 00:10:50.385
+en los equipos comprometidos. La falla afecta al build tool y servidor de desarrollo
+
+00:10:50.385 --> 00:10:54.096
+de Vite, permitiendo ejecución remota de código.
+
+00:10:54.193 --> 00:10:59.616
+Según Dark Reading: Policía internacional desmantela grupo Chaos Ransomware.
+
+00:10:59.713 --> 00:11:06.104
+Autoridades internacionales lograron la segunda desarticulación del ransomware Chaos en dos años. Aunque el
+
+00:11:06.104 --> 00:11:10.675
+rescate incautado fue menor que en la operación anterior, se detuvo a varios integrantes
+
+00:11:10.675 --> 00:11:15.532
+del grupo. La acción muestra una continuidad en la presión contra redes de extorsión
+
+00:11:15.532 --> 00:11:19.728
+digital, aunque los recursos recuperados siguen limitados.
+
+00:11:19.825 --> 00:11:25.896
+Según Krebs on Security: Cryptomus se reinventa como Enigmoss con arquitectura tipo botnet.
+
+00:11:25.993 --> 00:11:29.898
+Tras las sanciones del Reino Unido que congelaron sus activos y prohibieron su uso
+
+00:11:29.898 --> 00:11:35.957
+por empresas británicas, la exchange de criptomonedas Cryptomus, conocida antes como Xeltox y Heleket,
+
+00:11:35.957 --> 00:11:41.491
+adopta una infraestructura que permite cambiar rápidamente de dominio y marca. La medida busca
+
+00:11:41.491 --> 00:11:46.550
+evadir futuros bloqueos y sigue ofreciendo servicios sin KYC, pese a multas récord en
+
+00:11:46.550 --> 00:11:51.943
+Canadá por lavado de dinero y financiación de actividades ilícitas. La empresa alega que
+
+00:11:51.943 --> 00:11:57.144
+licencia la plataforma a terceros y apela la sanción en la corte federal canadiense.
+
+00:11:57.241 --> 00:11:59.352
+Poder y tecnología.
+
+00:11:59.449 --> 00:12:06.240
+Según EFF: Certbot 5.11.0 adopta curvas P‑384 por defecto.
+
+00:12:06.337 --> 00:12:12.099
+La nueva versión 5.11.0 de Certbot actualiza automáticamente la mayoría de los certificados a la
+
+00:12:12.099 --> 00:12:18.704
+curva elíptica P‑384 al renovarse. Está disponible vía snap, Docker y PyPI, y se
+
+00:12:18.704 --> 00:12:24.525
+está trabajando para que las distribuciones principales lo incluyan. Los administradores deben mantener el
+
+00:12:24.525 --> 00:12:30.704
+software actualizado, preferiblemente con snap, para asegurar la transición y evitar problemas de compatibilidad
+
+00:12:30.704 --> 00:12:32.688
+o límites de emisión.
+
+00:12:32.785 --> 00:12:34.560
+Programación.
+
+00:12:34.657 --> 00:12:40.440
+Según Xataka: RTX 5090: IA local a máxima velocidad.
+
+00:12:40.537 --> 00:12:47.561
+Xataka probó una RTX 5090 Founders Edition con 32 GB de GDDR7 y casi 1,8
+
+00:12:47.561 --> 00:12:51.954
+TB/s de ancho de banda, usando un PC modesto basado en un
+
+00:12:51.954 --> 00:12:59.963
+i5‑13400F y 32 GB de RAM. Limitó el consumo a 400 W, evitando el calor y
+
+00:12:59.963 --> 00:13:06.737
+ruido excesivo, y evaluó tres motores de inferencia: llama.cpp, NInfer y Strata. Los
+
+00:13:06.737 --> 00:13:12.225
+resultados muestran que la tarjeta mantiene un rendimiento sobresaliente para modelos locales, incluso cuando
+
+00:13:12.225 --> 00:13:14.808
+la memoria parece insuficiente.
+
+00:13:14.906 --> 00:13:16.848
+Más tecnología.
+
+00:13:16.945 --> 00:13:22.224
+Según Hipertextual: Motorola prepara auriculares con cámara antes que Apple.
+
+00:13:22.321 --> 00:13:27.940
+Motorola habría filtrado una imagen de unos auriculares tipo clip con cámaras integradas, similares
+
+00:13:27.940 --> 00:13:35.104
+a los Moto Buds Loop de 2025. La cámara, acompañada de LEDs indicadores, probablemente
+
+00:13:35.104 --> 00:13:39.747
+servirá para reconocimiento del entorno y consultas a asistentes de IA, no para fotos
+
+00:13:39.747 --> 00:13:45.033
+o video, al estilo de lo que Apple planea para sus AirPods en 2027.
+
+00:13:45.033 --> 00:13:49.533
+No hay anuncio oficial, pero la filtración sugiere un posible lanzamiento en el próximo
+
+00:13:49.533 --> 00:13:53.544
+CES, con un precio superior al de los modelos actuales.
+
+00:13:53.641 --> 00:13:57.240
+Y para practicar, la noticia del día en inglés.
+
+00:13:57.345 --> 00:14:01.344
+From OpenAI: New AI Model Released.
+
+00:14:01.449 --> 00:14:06.788
+A company has announced a new flagship AI model. It is designed for the
+
+00:14:06.788 --> 00:14:14.135
+most difficult work. The model aims to improve performance in many tasks. Users can
+
+00:14:14.135 --> 00:14:20.649
+expect faster and more accurate results. The release marks a step forward in artificial
+
+00:14:20.649 --> 00:14:23.208
+intelligence technology.
+
+00:14:23.305 --> 00:14:28.422
+Eso fue Línea de Comando. Si te sirvió, seguinos en Spotify o en tu
+
+00:14:28.422 --> 00:14:34.494
+app de podcasts, dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana,
+
+00:14:34.494 --> 00:14:35.808
+más.

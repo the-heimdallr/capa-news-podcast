@@ -1,0 +1,598 @@
+WEBVTT
+
+00:00:00.098 --> 00:00:07.059
+Hola, ¿qué tal? Esto es Línea de Comando: tecnología, ciberdefensa y poder. Hoy es
+
+00:00:07.059 --> 00:00:13.440
+martes 8 de diciembre. Vienen 20 noticias y el análisis de las 3 que más pesan.
+
+00:00:13.537 --> 00:00:17.454
+Los resúmenes y el análisis están hechos con inteligencia artificial a partir de las
+
+00:00:17.454 --> 00:00:22.440
+noticias, con la mirada de Javier Velazquez. Las fuentes están en las notas del
+
+00:00:22.440 --> 00:00:23.952
+episodio.
+
+00:00:24.050 --> 00:00:26.376
+Inteligencia artificial.
+
+00:00:26.473 --> 00:00:32.088
+Según Xataka: Gates advierte aumento constante de ciberataques impulsados por IA.
+
+00:00:32.186 --> 00:00:36.948
+Bill Gates, cofundador de Microsoft, afirmó que en los próximos años será raro que
+
+00:00:36.948 --> 00:00:42.207
+una semana pase sin un ciberataque importante en las noticias. Señaló que los modelos
+
+00:00:42.207 --> 00:00:46.766
+de IA han cruzado un umbral de peligro, facilitando ataques automáticos y mejorando la
+
+00:00:46.766 --> 00:00:53.302
+ingeniería social, incluso con herramientas de código abierto. Según él, esta capacidad está nivelando
+
+00:00:53.302 --> 00:00:57.909
+el juego entre países, permitiendo a estados con poca experiencia en ciberataques superar a
+
+00:00:57.909 --> 00:01:00.984
+las naciones tradicionalmente más fuertes.
+
+00:01:01.081 --> 00:01:06.936
+Según WWWhat's new: Gigantes de IA acuerdan auditorías externas antes de fin de año.
+
+00:01:07.033 --> 00:01:12.878
+Seis compañías de inteligencia artificial, entre ellas OpenAI, Google y Meta, firmaron un pacto
+
+00:01:12.878 --> 00:01:17.438
+con la Casa Blanca para contratar auditorías de seguridad externas antes del 31 de
+
+00:01:17.438 --> 00:01:23.697
+diciembre, aunque sin definir fechas de finalización. El acuerdo, gestionado por el Frontier Model
+
+00:01:23.697 --> 00:01:27.947
+Forum y supervisado por el grupo de trabajo de IA del Gobierno, incluye controles
+
+00:01:27.947 --> 00:01:32.602
+en áreas críticas como ciberseguridad y bioseguridad, pero carece de sanciones y de una
+
+00:01:32.602 --> 00:01:39.828
+definición clara de esas áreas. Expertos advierten que, sin normas federales obligatorias, las auditorías
+
+00:01:39.828 --> 00:01:43.536
+siguen sin fuerza legal y quedan muchos huecos por cubrir.
+
+00:01:43.633 --> 00:01:46.416
+Análisis desde la Línea de Comando.
+
+00:01:46.513 --> 00:01:49.727
+Las seis firmas que firmaron el pacto de seguridad de IA con la Casa
+
+00:01:49.727 --> 00:01:54.049
+Blanca acaban de añadir una fecha a un acuerdo que, hasta ahora, solo tenía
+
+00:01:54.049 --> 00:02:00.666
+buenas intenciones. El 31 de diciembre es el límite para contratar auditorías externas, pero
+
+00:02:00.666 --> 00:02:04.535
+la hoja de ruta no dice cuándo esas auditorías deben concluir ni qué criterios
+
+00:02:04.535 --> 00:02:09.975
+deben cumplir. Para los ingenieros que construyen los modelos, la noticia no cambia nada
+
+00:02:09.975 --> 00:02:14.463
+en el día a día: seguirán entrenando redes gigantes y lanzándolas bajo la premisa
+
+00:02:14.463 --> 00:02:19.725
+de “seguridad” sin una norma clara que les obligue a cerrar los huecos. Desde
+
+00:02:19.725 --> 00:02:23.832
+la perspectiva de la ciberseguridad, el hecho de que la NSA, la CISA y
+
+00:02:23.832 --> 00:02:29.273
+el director nacional de ciberseguridad hayan señalado fallos criptográficos en OpenAI y Anthropic muestra
+
+00:02:29.273 --> 00:02:34.368
+que los riesgos reales están ahí, aunque el comunicado oficial minimiza el peligro. El
+
+00:02:34.368 --> 00:02:39.606
+verdadero poder está en la capacidad de definir “áreas críticas” y establecer estándares federales
+
+00:02:39.606 --> 00:02:44.927
+que hagan efectivas esas auditorías; mientras tanto, el acuerdo sigue siendo voluntario y sin
+
+00:02:44.927 --> 00:02:49.892
+sanciones. ¿Qué pasa cuando el único incentivo es la reputación y no la obligación
+
+00:02:49.892 --> 00:02:51.192
+legal?
+
+00:02:51.289 --> 00:02:57.240
+Según OpenAI: Intuit y OpenAI lanzan NightFalcon para proteger flujos de trabajo.
+
+00:02:57.337 --> 00:03:02.623
+Intuit y OpenAI anunciaron la creación de NightFalcon, una herramienta que combina el conocimiento
+
+00:03:02.623 --> 00:03:07.775
+del negocio de Intuit con las capacidades de ciberseguridad de OpenAI. El sistema está
+
+00:03:07.775 --> 00:03:13.870
+diseñado para automatizar la investigación de incidentes y orientar la remediación en entornos complejos.
+
+00:03:13.870 --> 00:03:19.776
+Busca reducir la carga operativa y acelerar la respuesta ante amenazas en procesos críticos.
+
+00:03:19.873 --> 00:03:26.208
+Según Hugging Face: Molmo 3: modelo abierto de visión‑lenguaje con percepción 3D.
+
+00:03:26.305 --> 00:03:31.246
+Hugging Face lanzó Molmo 3, una versión mejorada de su modelo multimodal que incorpora
+
+00:03:31.246 --> 00:03:37.327
+comprensión tridimensional y capacidad de grounding en entornos visuales. El modelo está disponible bajo
+
+00:03:37.327 --> 00:03:42.719
+licencia abierta y se entrena con datos que incluyen información de profundidad y geometría.
+
+00:03:42.719 --> 00:03:48.862
+Se espera que facilite aplicaciones que requieran razonamiento espacial, como robótica, realidad aumentada y
+
+00:03:48.862 --> 00:03:51.384
+análisis de escenas complejas.
+
+00:03:51.481 --> 00:03:56.256
+Según Xataka: Nadella advierte sobre el costo de usar IA excesiva.
+
+00:03:56.353 --> 00:04:01.770
+Satya Nadella, CEO de Microsoft, publicó en X un ensayo titulado "Las dos fronteras
+
+00:04:01.770 --> 00:04:06.446
+de la inteligencia". Diferencia la carrera por crear modelos más potentes de la de
+
+00:04:06.446 --> 00:04:12.291
+aplicar IA de forma rentable, insistiendo en medir el costo‑resultado de cada tarea. Cita
+
+00:04:12.291 --> 00:04:16.625
+a Stigler para argumentar que usar un modelo grande en procesos rutinarios es ineficiente
+
+00:04:16.625 --> 00:04:21.327
+y propone usar motores de decisión más ligeros. Usa el caso de Unilever y
+
+00:04:21.327 --> 00:04:24.864
+Copilot Fusion como ejemplo de aplicación práctica.
+
+00:04:24.961 --> 00:04:30.408
+Según WWWhat's new: Amazon retira la mayoría de juguetes IA para niños.
+
+00:04:30.505 --> 00:04:34.184
+Amazon quitó de su tienda en EE. UU. la mayor parte de los juguetes con
+
+00:04:34.184 --> 00:04:38.160
+chatbot de IA dirigidos a menores, tras la presión de U.S. PIRG y una
+
+00:04:38.160 --> 00:04:44.074
+coalición de más de 150 grupos. Algunos de los productos señalados como peligrosos siguieron a
+
+00:04:44.074 --> 00:04:47.848
+la venta días después y otras plataformas como eBay y Google Shopping no tomaron
+
+00:04:47.848 --> 00:04:53.419
+medidas similares. La empresa afirma que los juguetes deben estar preaprobados y cumplir requisitos
+
+00:04:53.419 --> 00:04:59.574
+de seguridad y privacidad, aunque no explicó los criterios de aprobación. En EE. UU. California
+
+00:04:59.574 --> 00:05:05.184
+y Nueva York ya anunciaron moratorias y prohibiciones para juguetes IA dirigidos a menores.
+
+00:05:05.281 --> 00:05:10.440
+Según ZDNet: Gen Z planea renunciar por frustraciones con IA.
+
+00:05:10.537 --> 00:05:15.144
+Un 58 % de los trabajadores de primera línea de la generación Z indica que
+
+00:05:15.144 --> 00:05:21.297
+consideraría dejar su empleo debido a implementaciones de IA deficientes, según una encuesta. Los
+
+00:05:21.297 --> 00:05:25.285
+datos sugieren que la falta de soluciones útiles y la sobrecarga de herramientas poco
+
+00:05:25.285 --> 00:05:31.559
+adaptadas están generando descontento. La propuesta para evitar una "Gen Zexit" es enfocarse en
+
+00:05:31.559 --> 00:05:37.464
+problemas reales que realmente faciliten su trabajo, en lugar de imponer tecnología por moda.
+
+00:05:37.561 --> 00:05:42.840
+Según WWWhat's new: DeepSeek limita publicación de modelos IA potentes.
+
+00:05:42.937 --> 00:05:48.830
+DeepSeek, el laboratorio chino conocido por liberar modelos IA de alto rendimiento, anunció una
+
+00:05:48.830 --> 00:05:52.723
+nueva política de seguridad que impide la publicación de pesos de cualquier modelo que
+
+00:05:52.723 --> 00:05:56.890
+alcance niveles de referencia en cuatro áreas de riesgo, a menos que se demuestre
+
+00:05:56.890 --> 00:06:03.744
+un margen de seguridad suficiente. La clasificación se hace por área (ciberataques, amenazas químicas
+
+00:06:03.744 --> 00:06:09.161
+y biológicas, manipulación dañina y pérdida de control humano) y separa modelos descargables de
+
+00:06:09.161 --> 00:06:14.280
+los ofrecidos como servicio, exigiendo evaluaciones sin filtros de protección.
+
+00:06:14.378 --> 00:06:17.256
+Google, Microsoft y NVIDIA.
+
+00:06:17.353 --> 00:06:22.728
+Según The Verge: Wing y DoorDash amplían entregas con drones a siete ciudades.
+
+00:06:22.825 --> 00:06:28.087
+Wing, la filial de drones de Alphabet, y DoorDash anunciaron que en 2027 ampliarán
+
+00:06:28.087 --> 00:06:36.051
+su servicio a 50 comunidades en diez ciudades, añadiendo Houston, Cincinnati, Detroit, Kansas City, Orlando,
+
+00:06:36.051 --> 00:06:41.263
+Phoenix y Filadelfia a su red. El objetivo es entregar comidas y productos esenciales
+
+00:06:41.263 --> 00:06:46.204
+en menos de cuatro minutos, usando restaurantes locales y cadenas nacionales para abastecer los
+
+00:06:46.204 --> 00:06:47.640
+pedidos.
+
+00:06:47.738 --> 00:06:49.608
+Ciberdefensa.
+
+00:06:49.705 --> 00:06:54.528
+Según Infobae: Estafas con stickers sonoros roban cuentas de WhatsApp.
+
+00:06:54.625 --> 00:06:59.006
+Los estafadores usan paquetes de stickers con audio promocionados en TikTok y Facebook para
+
+00:06:59.006 --> 00:07:03.837
+engañar a usuarios y obtener el código de verificación de seis dígitos de WhatsApp.
+
+00:07:03.837 --> 00:07:07.361
+Con ese código pueden tomar control de la cuenta y solicitar dinero a los
+
+00:07:07.361 --> 00:07:14.135
+contactos. También distribuyen APK modificados que ocultan malware y aprovechan vulnerabilidades zero‑click en la
+
+00:07:14.135 --> 00:07:20.148
+app para infectar dispositivos sin interacción del usuario. Autoridades de Colombia y México advierten
+
+00:07:20.148 --> 00:07:22.776
+sobre el crecimiento de esta amenaza.
+
+00:07:22.873 --> 00:07:25.656
+Análisis desde la Línea de Comando.
+
+00:07:25.753 --> 00:07:30.098
+Los “stickers con sonido” que circulan por TikTok y Facebook ya no son solo
+
+00:07:30.098 --> 00:07:33.491
+un chiste viral; son la puerta de entrada a un robo de cuentas que
+
+00:07:33.491 --> 00:07:37.679
+no necesita que la víctima haga clic. El truco está en que el estafador
+
+00:07:37.679 --> 00:07:41.310
+se hace pasar por soporte y pide el código de verificación de seis dígitos
+
+00:07:41.310 --> 00:07:46.465
+que WhatsApp envía por SMS. Ese número es la llave maestra: con él pueden
+
+00:07:46.465 --> 00:07:51.929
+clonar la sesión, mandar mensajes a los contactos y cobrar dinero en segundos. La
+
+00:07:51.929 --> 00:07:55.953
+variante más peligrosa no requiere ni un clic ni la instalación de un APK;
+
+00:07:55.953 --> 00:08:00.310
+un archivo multimedia modificado explota vulnerabilidades de la app o del SO y ejecuta
+
+00:08:00.310 --> 00:08:06.477
+código malicioso al llegar al dispositivo. La amenaza se vuelve “zero‑click”, casi imposible de
+
+00:08:06.477 --> 00:08:11.906
+detectar para el usuario medio. Para los desarrolladores de la plataforma, el mensaje es
+
+00:08:11.906 --> 00:08:17.429
+claro: lanzar funciones “divertidas” sin cerrar la superficie de ataque es una invitación a
+
+00:08:17.429 --> 00:08:22.394
+los criminales. Para los usuarios, la lección es no confiar en nadie que pida
+
+00:08:22.394 --> 00:08:27.751
+el código de verificación, aunque venga con una excusa de “soporte”. Y para los
+
+00:08:27.751 --> 00:08:33.334
+gobiernos, la incógnita persiste: ¿quién controla que los proveedores de mensajería revisen y parcheen
+
+00:08:33.334 --> 00:08:36.703
+esas vulnerabilidades antes de que la moda de los stickers las convierta en un
+
+00:08:36.703 --> 00:08:39.672
+negocio lucrativo para los delincuentes?
+
+00:08:39.769 --> 00:08:45.984
+Según The Hacker News: Resumen de amenazas: Exchange, iPhone y ataques con IA.
+
+00:08:46.081 --> 00:08:51.617
+Esta semana se reportaron varios incidentes de seguridad: un 0‑day en Microsoft Exchange, kits
+
+00:08:51.617 --> 00:08:57.355
+de explotación para iPhone, ataques impulsados por inteligencia artificial y servidores falsos de Microsoft
+
+00:08:57.355 --> 00:09:03.924
+Certified Partner. Los vectores son actividades cotidianas como leer correos, instalar herramientas con buenas
+
+00:09:03.924 --> 00:09:09.495
+reseñas o visitar sitios habituales. Lo preocupante es la mínima interacción requerida por la
+
+00:09:09.495 --> 00:09:12.144
+víctima para que el ataque funcione.
+
+00:09:12.241 --> 00:09:18.816
+Según Dark Reading: CISA incluye vulnerabilidad crítica de Azure API en su catálogo KEV.
+
+00:09:18.913 --> 00:09:24.577
+CISA ha añadido al catálogo KEV una vulnerabilidad crítica en las API de Azure.
+
+00:09:24.577 --> 00:09:29.208
+Microsoft ya había lanzado una corrección a nivel de plataforma en noviembre, pero los
+
+00:09:29.208 --> 00:09:34.637
+detalles técnicos de la falla siguen sin estar disponibles públicamente. La inclusión en el
+
+00:09:34.637 --> 00:09:39.161
+KEV indica que la vulnerabilidad sigue siendo relevante para la comunidad de seguridad y
+
+00:09:39.161 --> 00:09:42.168
+que se recomienda su mitigación inmediata.
+
+00:09:42.265 --> 00:09:46.896
+Según Infobae: Computación cuántica amenaza cifrado actual.
+
+00:09:46.993 --> 00:09:52.160
+Google, Apple, Microsoft y OpenAI piden acelerar la actualización de los sistemas de seguridad
+
+00:09:52.160 --> 00:09:56.100
+de Internet ante el riesgo de que la computación cuántica rompa los algoritmos de
+
+00:09:56.100 --> 00:10:02.491
+cifrado como RSA. Un especialista explicó que una supercomputadora tardaría diez septillones de años
+
+00:10:02.491 --> 00:10:07.407
+en romper una clave, mientras una computadora cuántica lo haría en minutos, aunque aún
+
+00:10:07.407 --> 00:10:13.026
+está en fase experimental y requiere condiciones extremas. La incertidumbre sobre el plazo de
+
+00:10:13.026 --> 00:10:16.741
+madurez tecnológica impulsa a la industria a revisar sus defensas antes de que la
+
+00:10:16.741 --> 00:10:19.008
+amenaza se materialice.
+
+00:10:19.105 --> 00:10:21.888
+Análisis desde la Línea de Comando.
+
+00:10:21.985 --> 00:10:28.557
+Google, Apple, Microsoft y OpenAI suenan alarmistas porque la computación cuántica, aunque todavía atrapada
+
+00:10:28.557 --> 00:10:34.411
+en laboratorios a cero grados, promete romper RSA en minutos. El cálculo que citó
+
+00:10:34.411 --> 00:10:39.138
+Gabriel Zurdo – diez septillones de años en una supercomputadora versus diez minutos en una
+
+00:10:39.138 --> 00:10:44.780
+cuántica – no es ciencia ficción, es la diferencia de paradigma entre bits y cúbits.
+
+00:10:44.780 --> 00:10:49.030
+Para los desarrolladores, la lección es que los algoritmos que hoy damos por seguros
+
+00:10:49.030 --> 00:10:53.792
+son frágiles por diseño: la seguridad está en la dificultad matemática, no en la
+
+00:10:53.792 --> 00:10:58.590
+magia del hardware. El riesgo inmediato no es que alguien tenga ya una máquina
+
+00:10:58.590 --> 00:11:03.780
+cuántica, sino que la industria se adelanta, porque el coste de actualizar infraestructuras críticas –
+
+00:11:03.780 --> 00:11:08.780
+bancos, pagos, mensajería – es enorme y la presión de los gigantes es política y
+
+00:11:08.780 --> 00:11:15.042
+de mercado. El Estado, que normalmente delega la certificación a esos mismos proveedores, queda
+
+00:11:15.042 --> 00:11:18.995
+sin control real: ¿quién va a auditar la “capa cuántica” antes de que la
+
+00:11:18.995 --> 00:11:23.566
+usen para proteger a los ciudadanos? La pregunta que queda es si la carrera
+
+00:11:23.566 --> 00:11:27.816
+por la post‑cuántica será una verdadera mejora de la soberanía digital o solo otro
+
+00:11:27.816 --> 00:11:30.600
+negocio de los titanes del Silicon Valley.
+
+00:11:30.697 --> 00:11:36.096
+Según BleepingComputer: Hackers saturan GitHub con apps falsas de Windows.
+
+00:11:36.193 --> 00:11:41.265
+Grupos de amenaza están creando cientos de repositorios falsos en GitHub que imitan aplicaciones
+
+00:11:41.265 --> 00:11:47.191
+populares de Windows. Cada repositorio incluye malware tipo infostealer que se activa mediante ataques
+
+00:11:47.191 --> 00:11:53.596
+ClickFix, robando información del usuario. La campaña busca aprovechar la confianza de los desarrolladores
+
+00:11:53.596 --> 00:11:59.227
+y usuarios que descargan código desde la plataforma. GitHub ha detectado la oleada, pero
+
+00:11:59.227 --> 00:12:03.240
+la proliferación de estos repositorios complica su mitigación.
+
+00:12:03.337 --> 00:12:08.952
+Según The Record: Portal tributario griego se desconecta tras sospecha de ciberataque.
+
+00:12:09.049 --> 00:12:14.061
+El portal fiscal online de Grecia, myAADE, quedó fuera de línea durante casi tres
+
+00:12:14.061 --> 00:12:20.118
+horas el sábado mientras se investigaba un posible ciberataque. Las autoridades confirmaron que, hasta
+
+00:12:20.118 --> 00:12:25.999
+el momento, no se detectó filtración de datos personales de los contribuyentes. El servicio
+
+00:12:25.999 --> 00:12:30.666
+se restableció tras la revisión preliminar y continúa bajo vigilancia mientras se profundiza la
+
+00:12:30.666 --> 00:12:32.352
+investigación.
+
+00:12:32.449 --> 00:12:37.656
+Según The Hacker News: Detectores AI vulnerables a ataques adaptativos.
+
+00:12:37.753 --> 00:12:41.813
+Los atacantes que usan IA pueden evadir sistemas de detección al modificar una sola
+
+00:12:41.813 --> 00:12:47.477
+variable, explotando la dependencia de los SOC de IA en indicadores aislados. Cuando la
+
+00:12:47.477 --> 00:12:52.334
+detección se basa solo en señales puntuales, los intrusos pueden cambiar de táctica durante
+
+00:12:52.334 --> 00:12:57.679
+la intrusión, moverse de forma lenta y distribuir su actividad entre múltiples alertas, dificultando
+
+00:12:57.679 --> 00:13:03.906
+su revisión. Para cerrar la brecha, la detección debe correlacionar comportamientos y relaciones entre
+
+00:13:03.906 --> 00:13:07.608
+eventos, no solo indicadores individuales.
+
+00:13:07.705 --> 00:13:09.816
+Poder y tecnología.
+
+00:13:09.913 --> 00:13:15.240
+Según Rest of World: Golfo evalúa IA para costumbres y dialectos locales.
+
+00:13:15.337 --> 00:13:19.670
+Los países del Golfo están probando modelos de inteligencia artificial para que comprendan y
+
+00:13:19.670 --> 00:13:25.037
+respondan adecuadamente a costumbres y variantes lingüísticas de la región. El objetivo es que
+
+00:13:25.037 --> 00:13:29.228
+los chatbots reconozcan conceptos como el majlis y orienten a los usuarios sobre protocolos
+
+00:13:29.228 --> 00:13:35.692
+de comportamiento, evitando respuestas genéricas. Este esfuerzo busca adaptar la IA a contextos culturales
+
+00:13:35.692 --> 00:13:39.672
+específicos y mejorar la interacción con usuarios locales.
+
+00:13:39.769 --> 00:13:45.408
+Según Infobae: Copilot Code genera apps en Windows 11 con lenguaje natural.
+
+00:13:45.505 --> 00:13:50.172
+Microsoft lanzó Copilot Code, una función de la app Copilot para Windows 11 que
+
+00:13:50.172 --> 00:13:55.681
+escribe código a partir de descripciones en lenguaje cotidiano. Disponible en versión de prueba
+
+00:13:55.681 --> 00:14:01.110
+para usuarios del programa Windows Insider en EE. UU. y Canadá, requiere suscripción a Microsoft
+
+00:14:01.110 --> 00:14:07.372
+365 Premium o Pro y una cuenta personal. La herramienta permite crear desde registros de
+
+00:14:07.372 --> 00:14:12.086
+lecturas hasta sitios web, elige entre modelos de Anthropic o OpenAI, y opera bajo
+
+00:14:12.086 --> 00:14:16.968
+permisos de aprobación y entornos aislados para limitar accesos a archivos y red.
+
+00:14:17.066 --> 00:14:19.008
+Más tecnología.
+
+00:14:19.105 --> 00:14:24.816
+Según MuyComputer: Malware preinstalado en Android sobrevive a restauración de fábrica.
+
+00:14:24.913 --> 00:14:31.889
+Kaspersky detectó que entre noviembre 2025 y octubre 2026 las infecciones preinstaladas en Android crecieron más
+
+00:14:31.889 --> 00:14:38.520
+de 2,5 veces, concentrándose en las familias Keenadu y Triada, que representan el 88 % de
+
+00:14:38.520 --> 00:14:43.458
+los casos. Estas amenazas se ocultan en el firmware o en apps del sistema,
+
+00:14:43.458 --> 00:14:48.304
+por lo que un restablecimiento a configuración de fábrica no las elimina. La única
+
+00:14:48.304 --> 00:14:53.904
+solución fiable es reinstalar un firmware limpio, siempre que el fabricante lo ofrezca.
+
+00:14:54.001 --> 00:14:59.616
+Según Wired en español: Jensen Huang bajo la lupa por exportaciones a China.
+
+00:14:59.713 --> 00:15:04.939
+El CEO de Nvidia, Jensen Huang, enfrenta preguntas sobre sus relaciones comerciales y el
+
+00:15:04.939 --> 00:15:09.630
+cumplimiento de la normativa estadounidense tras reconocer fallas graves en los controles internos de
+
+00:15:09.630 --> 00:15:15.735
+la compañía. Accionistas han presentado demandas y se barajan posibles investigaciones en cinco áreas
+
+00:15:15.735 --> 00:15:21.913
+distintas. La situación podría derivar en sanciones penales o civiles, dependiendo de los resultados
+
+00:15:21.913 --> 00:15:25.488
+de las indagaciones sobre exportaciones de chips a China.
+
+00:15:25.585 --> 00:15:29.184
+Y para practicar, la noticia del día en inglés.
+
+00:15:29.289 --> 00:15:35.112
+From Xataka: Bill Gates warns of rising AI-powered cyber attacks.
+
+00:15:35.217 --> 00:15:38.787
+Bill Gates says that in the coming years there will be many weeks with
+
+00:15:38.787 --> 00:15:45.112
+major cyber attacks in the news. He believes artificial intelligence makes it easier for
+
+00:15:45.112 --> 00:15:51.889
+attackers to cause damage. Gates says open AI models can be downloaded, changed, and
+
+00:15:51.889 --> 00:15:57.167
+used for attacks. He warns that some countries can now attack more than the
+
+00:15:57.167 --> 00:16:04.806
+strongest nations. He also says attacks on hospitals, banks and electricity will become common,
+
+00:16:04.806 --> 00:16:07.824
+but he still remains optimistic.
+
+00:16:07.921 --> 00:16:13.038
+Eso fue Línea de Comando. Si te sirvió, seguinos en Spotify o en tu
+
+00:16:13.038 --> 00:16:19.110
+app de podcasts, dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana,
+
+00:16:19.110 --> 00:16:20.424
+más.

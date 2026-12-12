@@ -1,0 +1,628 @@
+WEBVTT
+
+00:00:00.098 --> 00:00:07.047
+Hola, ¿qué tal? Esto es Línea de Comando: tecnología, ciberdefensa y poder. Hoy es
+
+00:00:07.047 --> 00:00:13.464
+lunes 7 de diciembre. Vienen 22 noticias y el análisis de las 3 que más pesan.
+
+00:00:13.561 --> 00:00:17.478
+Los resúmenes y el análisis están hechos con inteligencia artificial a partir de las
+
+00:00:17.478 --> 00:00:22.464
+noticias, con la mirada de Javier Velazquez. Las fuentes están en las notas del
+
+00:00:22.464 --> 00:00:23.976
+episodio.
+
+00:00:24.074 --> 00:00:26.400
+Inteligencia artificial.
+
+00:00:26.497 --> 00:00:32.760
+Según Xataka: OpenAI publica supuesta refutación de la conjetura de Poincaré suave 4D.
+
+00:00:32.857 --> 00:00:36.440
+OpenAI anunció que su modelo de IA ha generado una prueba que muestra que
+
+00:00:36.440 --> 00:00:41.452
+la conjetura de Poincaré suave en cuatro dimensiones es falsa, presentando seis documentos en
+
+00:00:41.452 --> 00:00:48.783
+GitHub que describen esferas exóticas detectadas mediante homología de Khovanov. La comunidad académica, representada
+
+00:00:48.783 --> 00:00:53.593
+por Ciprian Manolescu, reconoce la novedad pero subraya que la verificación y comprensión de
+
+00:00:53.593 --> 00:01:01.224
+la prueba siguen pendientes. La publicación, sin autores humanos y con 177 páginas, forma parte
+
+00:01:01.224 --> 00:01:04.795
+de un repositorio de preprints y no pasó por los procesos automáticos de Lean
+
+00:01:04.795 --> 00:01:06.408
+y Comparator.
+
+00:01:06.505 --> 00:01:09.288
+Análisis desde la Línea de Comando.
+
+00:01:09.385 --> 00:01:13.814
+OpenAI vuelve a alardear, esta vez con una “prueba” de que la conjetura de
+
+00:01:13.814 --> 00:01:19.204
+Poincaré suave en 4D sería falsa. El anuncio llegó en forma de seis documentos
+
+00:01:19.204 --> 00:01:22.859
+en GitHub, sin revisión por pares y sin que los scripts de Lean y
+
+00:01:22.859 --> 00:01:28.752
+Comparator se ejecutaran. Para los que programan, la lección es clara: publicar código sin
+
+00:01:28.752 --> 00:01:33.859
+pasar los chequeos automáticos es como lanzar una app sin contraseña: cualquiera puede examinarlo
+
+00:01:33.859 --> 00:01:38.335
+y encontrar fallas antes de que la comunidad lo acepte. Desde la seguridad de
+
+00:01:38.335 --> 00:01:43.752
+la investigación, la ausencia de verificación automática abre la puerta a errores no detectados,
+
+00:01:43.752 --> 00:01:47.526
+y a la posibilidad de que la propia IA produzca “pruebas” que no resisten
+
+00:01:47.526 --> 00:01:52.514
+el escrutinio humano. En el juego de poder, el mensaje es otro: una empresa
+
+00:01:52.514 --> 00:01:57.895
+de IA se posiciona como pionera en matemáticas profundas, desplazando a académicos y reconfigurando
+
+00:01:57.895 --> 00:02:04.752
+quién decide qué cuenta como avance científico. Si la comunidad no revisa esas 177 páginas, ¿
+
+00:02:04.752 --> 00:02:09.024
+no estamos entregando la llave del futuro a quien la escribe sin control?
+
+00:02:09.121 --> 00:02:14.136
+Según The Verge: Gigantes de IA pactan interoperabilidad entre agentes.
+
+00:02:14.233 --> 00:02:21.328
+OpenAI, Nvidia, Microsoft y Notion anunciaron que adoptarán y ampliarán estándares de "Interoperable Context"
+
+00:02:21.328 --> 00:02:27.612
+para que sus agentes de inteligencia artificial puedan compartir habilidades, plugins e instrucciones. La
+
+00:02:27.612 --> 00:02:31.897
+iniciativa busca crear un marco común que permita la interacción entre diferentes sistemas de
+
+00:02:31.897 --> 00:02:37.957
+IA, desarrollando nuevos estándares cuando los existentes no basten. Cada empresa se compromete a
+
+00:02:37.957 --> 00:02:42.384
+apoyar y extender estas normas a medida que la tecnología evolucione.
+
+00:02:42.481 --> 00:02:45.264
+Análisis desde la Línea de Comando.
+
+00:02:45.361 --> 00:02:49.337
+Los cuatro gigantes de la IA se acoplan para que sus agentes “hablen” entre
+
+00:02:49.337 --> 00:02:54.835
+sí mediante un estándar llamado Interoperable Context. La idea es sencilla: un bot que
+
+00:02:54.835 --> 00:02:58.847
+ya sabe usar un plugin de calendario pueda pasarle esa capacidad a otro que
+
+00:02:58.847 --> 00:03:04.085
+funciona en otra nube sin volver a escribir código. Para los desarrolladores eso suena
+
+00:03:04.085 --> 00:03:08.097
+a menos fricción, pero también a menos control sobre qué piezas de lógica terminan
+
+00:03:08.097 --> 00:03:13.347
+expuestas en cada entorno. Cada vez que un agente importa una habilidad ajena, la
+
+00:03:13.347 --> 00:03:17.942
+superficie de ataque crece; un plugin vulnerable en una plataforma puede ser arrastrado a
+
+00:03:17.942 --> 00:03:22.228
+la otra como si fuera una extensión de Chrome. En la arena del poder,
+
+00:03:22.228 --> 00:03:27.740
+la jugada no es tanto tecnológica como política. Al unificar la capa de contexto,
+
+00:03:27.740 --> 00:03:32.644
+Microsoft, Nvidia y OpenAI consolidan un ecosistema propio que deja fuera a la competencia
+
+00:03:32.644 --> 00:03:36.073
+y a los reguladores, que ahora tendrán que seguir el rastro de datos que
+
+00:03:36.073 --> 00:03:42.394
+cruzan fronteras de proveedores. La pregunta que queda es: ¿quién vigila que ese “interoperable”
+
+00:03:42.394 --> 00:03:45.816
+no se convierta en un canal de influencia sin control?
+
+00:03:45.913 --> 00:03:50.400
+Según OpenAI: OpenAI detalla sus métricas de alineación.
+
+00:03:50.497 --> 00:03:56.045
+OpenAI explica que evalúa la alineación de sus modelos mediante tres métodos: pruebas estáticas,
+
+00:03:56.045 --> 00:04:02.316
+monitoreo continuo durante el entrenamiento y la puesta en producción, y auditorías adversariales. Cada
+
+00:04:02.316 --> 00:04:07.614
+enfoque aporta información distinta sobre el comportamiento del modelo, pero también tiene limitaciones que
+
+00:04:07.614 --> 00:04:13.197
+la propia empresa reconoce. El objetivo es detectar desviaciones y mejorar la seguridad antes
+
+00:04:13.197 --> 00:04:15.984
+de que los sistemas lleguen a los usuarios.
+
+00:04:16.081 --> 00:04:20.808
+Según Hugging Face: Hugging Face abre los adapters a todos.
+
+00:04:20.905 --> 00:04:25.488
+Hugging Face anunció que su framework de adapters, antes limitado a ciertos modelos y
+
+00:04:25.488 --> 00:04:31.379
+usuarios, pasa a estar disponible de forma abierta para cualquier modelo y desarrollador. La
+
+00:04:31.379 --> 00:04:37.129
+iniciativa busca simplificar la adaptación de modelos preentrenados a tareas específicas sin requerir reentrenamiento
+
+00:04:37.129 --> 00:04:44.260
+completo. Con esta movida, la comunidad podrá compartir y reutilizar componentes más fácilmente, reduciendo
+
+00:04:44.260 --> 00:04:47.784
+costos computacionales y acelerando experimentos.
+
+00:04:47.881 --> 00:04:53.424
+Según The Verge: DreamWorks lanza teaser de Shrek 5 y aviva la paranoia AI.
+
+00:04:53.521 --> 00:04:58.259
+DreamWorks publicó un teaser de diez segundos para Shrek 5, mostrando nuevos diseños de
+
+00:04:58.259 --> 00:05:02.816
+los personajes y breves fragmentos de las voces de Mike Myers y Eddie Murphy.
+
+00:05:02.816 --> 00:05:07.138
+La industria del entretenimiento sigue ocultando el uso de IA en sus producciones, lo
+
+00:05:07.138 --> 00:05:12.769
+que alimenta la desconfianza del público que rechaza cualquier contenido generado por máquinas. Esa
+
+00:05:12.769 --> 00:05:16.924
+opacidad genera rumores y sospechas sobre la presencia real de IA en el material
+
+00:05:16.924 --> 00:05:18.432
+presentado.
+
+00:05:18.529 --> 00:05:23.664
+Según ZDNet: Gen Z y la fuga laboral por frustraciones con IA.
+
+00:05:23.761 --> 00:05:28.166
+Una encuesta revela que el 58 % de los trabajadores de primera línea de la
+
+00:05:28.166 --> 00:05:34.044
+generación Z consideran renunciar por problemas con la inteligencia artificial en sus puestos. La
+
+00:05:34.044 --> 00:05:39.414
+mala implementación de herramientas de IA genera descontento y riesgo de rotación masiva. La
+
+00:05:39.414 --> 00:05:44.080
+solución propuesta es enfocarse en resolver problemas reales que impacten su día a día,
+
+00:05:44.080 --> 00:05:47.304
+en lugar de imponer tecnologías sin contexto.
+
+00:05:47.402 --> 00:05:50.280
+Google, Microsoft y NVIDIA.
+
+00:05:50.377 --> 00:05:54.312
+Según The Verge: Fitbit Edge apaga pantalla al dormir.
+
+00:05:54.410 --> 00:05:59.053
+Google lanzó la primera actualización importante del Fitbit Edge, un monitor de actividad de
+
+00:05:59.053 --> 00:06:05.657
+180 dólares. La novedad, llamada Auto Bedtime Mode, detecta cuando el usuario está dormido y
+
+00:06:05.657 --> 00:06:12.038
+apaga la pantalla, desactiva llamadas, notificaciones y la función de levantar con el movimiento.
+
+00:06:12.038 --> 00:06:16.026
+Los alarmas siguen funcionando y el modo se desactiva al descartar la alarma o
+
+00:06:16.026 --> 00:06:21.600
+al despertarse. El cambio llega sin requerir ajustes de horarios de sueño.
+
+00:06:21.697 --> 00:06:26.880
+Según The Verge: Xbox permite iniciar sesión con cuentas Google y Apple.
+
+00:06:26.977 --> 00:06:31.013
+Xbox añadió la opción de crear y acceder a un perfil usando credenciales de
+
+00:06:31.013 --> 00:06:36.701
+Google o Apple, eliminando la obligación de registrar una cuenta Microsoft. La medida está
+
+00:06:36.701 --> 00:06:43.665
+disponible para adultos y funciona en consolas, PC, web y dispositivos móviles, incluido Minecraft.
+
+00:06:43.665 --> 00:06:47.653
+El despliegue es gradual y busca simplificar el proceso de registro para los usuarios
+
+00:06:47.653 --> 00:06:50.352
+existentes en esos ecosistemas.
+
+00:06:50.449 --> 00:06:55.920
+Según NVIDIA Blog: NVIDIA impulsa IA para aliviar escasez de personal médico.
+
+00:06:56.017 --> 00:07:00.291
+En la sesión de NVIDIA GTC, Rory Kelleher destacó que la IA puede mitigar
+
+00:07:00.291 --> 00:07:06.455
+la previsión de 11 millones de vacantes en salud para 2030. Presentó herramientas aceleradas por
+
+00:07:06.455 --> 00:07:11.729
+NVIDIA, como MONAI, que según Radiology Partners mejoró la detección en radiografías en más
+
+00:07:11.729 --> 00:07:18.074
+del 40% en diez patologías. También mostró casos de Aidoc, que prioriza hallazgos críticos
+
+00:07:18.074 --> 00:07:23.431
+en escáneres, y Therna Biosciences, que diseñó un medicamento de ARN personalizado en tres
+
+00:07:23.431 --> 00:07:29.896
+semanas. Además, se mencionó la plataforma Nesa, que conecta a pacientes con enfermeras remotas
+
+00:07:29.896 --> 00:07:32.832
+para liberar tiempo al personal de planta.
+
+00:07:32.930 --> 00:07:34.800
+Ciberdefensa.
+
+00:07:34.897 --> 00:07:41.376
+Según Segu-Info: Argentina y la migración a criptografía poscuántica antes de 2027.
+
+00:07:41.473 --> 00:07:47.211
+Google anunció que Chrome dejará de aceptar certificados con claves ECDSA P-256 a partir
+
+00:07:47.211 --> 00:07:54.637
+del 15 de marzo de 2027, impulsando la adopción de criptografía poscuántica (PQC). Un inventario de
+
+00:07:54.637 --> 00:08:06.102
+Segu-Info muestra que de 32.530 sitios gubernamentales activos, solo 7.739 (23,79%) ya soportan mecanismos PQC,
+
+00:08:06.102 --> 00:08:12.542
+mientras que 76,21% no presentan evidencia de ello. Un grupo de revisión de incidentes
+
+00:08:12.542 --> 00:08:17.840
+en criptografía informó avances teóricos de IA en criptoanálisis de retículas, pero sin comprometer
+
+00:08:17.840 --> 00:08:24.288
+los estándares poscuánticos de NIST, recomendando continuar la migración y la agilidad criptográfica.
+
+00:08:24.385 --> 00:08:30.144
+Según BleepingComputer: LG Energy Solution detiene producción global por ciberataque.
+
+00:08:30.241 --> 00:08:34.455
+LG Energy Solution suspendió la producción en todas sus plantas del mundo tras detectar
+
+00:08:34.455 --> 00:08:39.286
+un ciberataque durante el fin de semana. La medida se tomó como precaución mientras
+
+00:08:39.286 --> 00:08:44.572
+se investiga el alcance del incidente. No se han divulgado detalles sobre la naturaleza
+
+00:08:44.572 --> 00:08:48.696
+del ataque ni sobre posibles impactos en la cadena de suministro.
+
+00:08:48.793 --> 00:08:55.632
+Según The Record: Meta elimina 1,5 M de cuentas menores de 16 tras presión australiana.
+
+00:08:55.729 --> 00:08:59.491
+Un año después de que Australia prohibiera el acceso a redes sociales a menores
+
+00:08:59.491 --> 00:09:03.551
+de 16 años, Meta informó que ha bloqueado más de un millón y medio de
+
+00:09:03.551 --> 00:09:08.024
+cuentas que no cumplían la norma. La medida responde a la presión del gobierno
+
+00:09:08.024 --> 00:09:13.762
+australiano, que busca hacer cumplir su legislación sobre la edad mínima. La compañía afirma
+
+00:09:13.762 --> 00:09:17.736
+que el proceso de detección y cierre de cuentas sigue en curso.
+
+00:09:17.833 --> 00:09:24.336
+Según The Hacker News: Hackers usan IA para robar 9.000 claves MFA de servidores CAS.
+
+00:09:24.433 --> 00:09:28.386
+Un actor desconocido empleó un flujo de trabajo asistido por un modelo de lenguaje
+
+00:09:28.386 --> 00:09:32.505
+grande para atacar servidores Apereo CAS de tres organizaciones entre el 4 y 9
+
+00:09:32.505 --> 00:09:40.395
+de octubre de 2026. Según CrowdStrike, el ataque, calificado como "human guided agentic attack", fue más
+
+00:09:40.395 --> 00:09:45.812
+rápido y complejo en cada fase. Los atacantes lograron comprometer los sistemas y sustraer
+
+00:09:45.812 --> 00:09:51.645
+alrededor de 9.000 secretos de autenticación multifactor. No se detallan los nombres de las víctimas
+
+00:09:51.645 --> 00:09:54.336
+ni el método exacto de exfiltración.
+
+00:09:54.433 --> 00:10:00.264
+Según CISA: CISA incorpora nueva vulnerabilidad explotada al catálogo KEV.
+
+00:10:00.361 --> 00:10:05.659
+CISA añadió una vulnerabilidad con evidencia de explotación activa a su catálogo de Vulnerabilidades
+
+00:10:05.659 --> 00:10:13.299
+Conocidas Explotadas (KEV). El mandato operativo BOD 26-04 obliga a las agencias federales civiles
+
+00:10:13.299 --> 00:10:18.275
+a priorizar la corrección rápida de esas vulnerabilidades en activos expuestos públicamente que permiten
+
+00:10:18.275 --> 00:10:23.847
+control total tras la explotación, y a verificar compromisos previos al parche. Aunque la
+
+00:10:23.847 --> 00:10:27.847
+norma se aplica solo al sector federal, se invita a todas las organizaciones a
+
+00:10:27.847 --> 00:10:31.296
+adoptar una gestión de riesgos basada en el catálogo.
+
+00:10:31.393 --> 00:10:37.176
+Según Segu-Info: Zero-Day XSS en Exchange Server sin parche disponible.
+
+00:10:37.273 --> 00:10:47.690
+Microsoft informó que una vulnerabilidad XSS desconocida (CVE-2026-145693) está siendo explotada en Outlook Web
+
+00:10:47.690 --> 00:10:53.747
+Access de Exchange Server on‑premise. Un correo especialmente formado puede ejecutar JavaScript en el
+
+00:10:53.747 --> 00:10:59.806
+navegador de la víctima, permitiendo leer o enviar mensajes sin necesidad de credenciales. No
+
+00:10:59.806 --> 00:11:05.283
+hay parche; la única defensa es una mitigación temporal reactivada, disponible vía el servicio
+
+00:11:05.283 --> 00:11:12.000
+Exchange Emergency Mitigation o manualmente con scripts. Exchange Online no está afectado.
+
+00:11:12.097 --> 00:11:14.880
+Análisis desde la Línea de Comando.
+
+00:11:14.977 --> 00:11:19.799
+Microsoft acaba de admitir que una vulnerabilidad zero‑day en Outlook Web Access está siendo
+
+00:11:19.799 --> 00:11:25.165
+explotada en la wild. Un email especialmente armado dispara JavaScript en la sesión del
+
+00:11:25.165 --> 00:11:30.153
+navegador y, sin necesidad de credenciales, permite leer o enviar correos como si fuera
+
+00:11:30.153 --> 00:11:38.427
+el usuario. El CVE‑2026‑145693 tiene un CVSS de 9,3 y afecta a cualquier Exchange
+
+00:11:38.427 --> 00:11:44.380
+Server Subscription Edition, mientras que Exchange Online está fuera del alcance. Lo curioso es
+
+00:11:44.380 --> 00:11:48.737
+que la “solución” no es un parche sino una medida temporal que Microsoft reactivó
+
+00:11:48.737 --> 00:11:56.760
+en mayo, la misma que mitigó el CVE‑2026‑42897. Esa mitigación se aplica automáticamente solo
+
+00:11:56.760 --> 00:12:01.058
+en servidores con la actualización de junio o posterior; versiones más viejas quedan a
+
+00:12:01.058 --> 00:12:05.153
+la deriva, y la propia actualización de julio instruyó a los admins a desactivar
+
+00:12:05.153 --> 00:12:11.201
+la protección. En entornos air‑gapped la única salida es ejecutar manualmente el script EOMT
+
+00:12:11.201 --> 00:12:16.796
+o usar el Exchange Health Checker. Para los administradores, el mensaje es claro: si
+
+00:12:16.796 --> 00:12:21.903
+no revisás el estado de mitigaciones con Get-ExchangeServer …, el XSS sigue activo y cualquier
+
+00:12:21.903 --> 00:12:25.728
+mensaje que abra un usuario se vuelve una puerta trasera.
+
+00:12:25.825 --> 00:12:30.960
+Según Infobae: Estafa de pantalla compartida en videollamadas de WhatsApp.
+
+00:12:31.057 --> 00:12:35.450
+Una estafa se basa en una videollamada de un supuesto empleado de banco, soporte
+
+00:12:35.450 --> 00:12:41.150
+o familiar que pide activar la función de compartir pantalla. El atacante combina confianza,
+
+00:12:41.150 --> 00:12:45.210
+urgencia y acceso visual para leer códigos de verificación y robar la cuenta de
+
+00:12:45.210 --> 00:12:51.067
+WhatsApp, datos bancarios y correos. A veces obliga a instalar herramientas de control remoto
+
+00:12:51.067 --> 00:12:57.150
+como AnyDesk o TeamViewer. Con la información obtenida, los delincuentes vacían cuentas y usan
+
+00:12:57.150 --> 00:13:00.504
+el WhatsApp para solicitar dinero a contactos.
+
+00:13:00.601 --> 00:13:02.712
+Poder y tecnología.
+
+00:13:02.809 --> 00:13:08.904
+Según El País: España acelera la criptografía postcuántica tras alerta de EE UU.
+
+00:13:09.001 --> 00:13:14.287
+El Centro Criptológico Nacional publicó el 19 de noviembre de 2026 su hoja de ruta para
+
+00:13:14.287 --> 00:13:20.439
+migrar a criptografía postcuántica en España. Dos semanas después, la NSA y ocho grandes
+
+00:13:20.439 --> 00:13:25.594
+empresas de Silicon Valley emitieron una alerta, indicando que la inteligencia artificial podría estar
+
+00:13:25.594 --> 00:13:31.927
+vulnerando algoritmos de cifrado actuales. Sin detallar la causa, instan a acelerar la transición
+
+00:13:31.927 --> 00:13:35.496
+para proteger las comunicaciones privadas en internet.
+
+00:13:35.593 --> 00:13:40.920
+Según Infobae: Accionistas demandan a Nvidia por reinstalar a Jensen Huang.
+
+00:13:41.017 --> 00:13:44.553
+Un accionista ha llevado a la junta directiva de Nvidia a los tribunales de
+
+00:13:44.553 --> 00:13:50.289
+Delaware, alegando que restituir a Jensen Huang como CEO violó su deber fiduciario. La
+
+00:13:50.289 --> 00:13:54.277
+demanda se basa en la comparecencia de Huang ante el Congreso, donde admitió que
+
+00:13:54.277 --> 00:13:58.467
+sus chips de IA fueron contrabandeados a China y reveló un romance extramatrimonial con
+
+00:13:58.467 --> 00:14:04.348
+Alice Huang, presunta agente de inteligencia china. El demandante sostiene que la junta cedió
+
+00:14:04.348 --> 00:14:09.420
+a presiones del presidente Trump y no esperó a que concluyera una investigación externa.
+
+00:14:09.420 --> 00:14:13.991
+Nvidia ya enfrenta otras demandas colectivas por fraude de valores y sigue investigando la
+
+00:14:13.991 --> 00:14:16.704
+relación de Huang con Alice Huang.
+
+00:14:16.801 --> 00:14:18.576
+Programación.
+
+00:14:18.673 --> 00:14:24.528
+Según GitHub Blog: GitHub Copilot Fusion reduce costos y mejora precisión.
+
+00:14:24.625 --> 00:14:29.304
+GitHub lanzó Copilot Fusion, una capa de orquestación que decide en cada turno qué
+
+00:14:29.304 --> 00:14:35.920
+modelo usar y con cuánto esfuerzo, combinando cientos de planes posibles. En pruebas independientes,
+
+00:14:35.920 --> 00:14:39.873
+Fusion Max lidera el índice de agentes de codificación y supera a modelos de
+
+00:14:39.873 --> 00:14:46.063
+frontera en tasa de resolución, con un costo hasta 88% menor. El servicio está
+
+00:14:46.063 --> 00:14:51.278
+disponible en tres niveles (Standard, High, Max) que ajustan la complejidad y el gasto
+
+00:14:51.278 --> 00:14:57.039
+según la tarea. El sistema también usa caché de conversaciones para reducir precios, aunque
+
+00:14:57.039 --> 00:15:01.128
+la fragmentación entre roles afecta la tasa de aciertos de caché.
+
+00:15:01.226 --> 00:15:03.168
+Más tecnología.
+
+00:15:03.265 --> 00:15:08.952
+Según Hipertextual: Windows 11 elimina soporte a FireWire y USB antiguo.
+
+00:15:09.049 --> 00:15:15.573
+Microsoft anunció que dejará de desarrollar controladores para la pila IEEE 1394, conocida como
+
+00:15:15.573 --> 00:15:21.323
+FireWire, y para los controladores USB 1.1 y 2 (EHCI, OHCI, UHCI)
+
+00:15:21.323 --> 00:15:27.630
+en Windows 11. Los drivers actuales seguirán funcionando hasta que la característica sea removida,
+
+00:15:27.630 --> 00:15:33.071
+pero no habrá nuevas actualizaciones. El cambio afecta a usuarios que dependan de dispositivos
+
+00:15:33.071 --> 00:15:38.520
+antiguos como cámaras o discos externos, que deberán buscar alternativas de hardware.
+
+00:15:38.617 --> 00:15:44.088
+Según Wired en español: Juguetes con IA enfrentan prohibiciones y retiradas.
+
+00:15:44.185 --> 00:15:49.245
+Los juguetes que incorporan inteligencia artificial fueron retirados de Amazon y están bajo amenaza
+
+00:15:49.245 --> 00:15:54.754
+de prohibición en Nueva York y California. Los fabricantes, que ahora buscan enfocarse en
+
+00:15:54.754 --> 00:16:00.349
+el mercado de adultos mayores, ven reducida su presencia en la temporada navideña. La
+
+00:16:00.349 --> 00:16:05.314
+medida responde a preocupaciones sobre privacidad, seguridad y uso indebido de datos por parte
+
+00:16:05.314 --> 00:16:06.912
+de los menores.
+
+00:16:07.009 --> 00:16:13.440
+Según MuyComputer: Intel detecta errata en Hyper-Threading de 13ª y 14ª generación.
+
+00:16:13.537 --> 00:16:19.442
+Intel ha documentado una nueva errata (código RPL081) que afecta al Hyper-Threading de sus
+
+00:16:19.442 --> 00:16:25.892
+procesadores Core de 13ª y 14ª generación, así como de algunas series Xeon. Con la
+
+00:16:25.892 --> 00:16:30.618
+tecnología activada, la ejecución de instrucciones de un hilo puede retrasarse por la actividad
+
+00:16:30.618 --> 00:16:36.261
+del otro hilo, lo que podría provocar comportamientos inesperados del software. No se indica
+
+00:16:36.261 --> 00:16:41.392
+una vulnerabilidad ni se ofrece una solución en silicio; la posible mitigación dependería de
+
+00:16:41.392 --> 00:16:46.737
+actualizaciones de BIOS. Para la mayoría de usuarios, el consejo es mantener el firmware
+
+00:16:46.737 --> 00:16:50.880
+al día y no desactivar Hyper-Threading sin una razón concreta.
+
+00:16:50.977 --> 00:16:54.576
+Y para practicar, la noticia del día en inglés.
+
+00:16:54.681 --> 00:16:58.680
+From The Verge: AI Fear Grows in Hollywood.
+
+00:16:58.785 --> 00:17:04.007
+Hollywood uses AI more, but many people do not want movies made with computer
+
+00:17:04.007 --> 00:17:11.346
+art. Studios often hide when they use AI, which makes people more scared. This
+
+00:17:11.346 --> 00:17:17.041
+secret creates a feeling that AI is everywhere, even when it is not. A
+
+00:17:17.041 --> 00:17:21.124
+recent movie teaser showed new designs and gave a short look at the actors'
+
+00:17:21.124 --> 00:17:26.016
+voices, but it also caused more worry about AI use.
+
+00:17:26.113 --> 00:17:31.230
+Eso fue Línea de Comando. Si te sirvió, seguinos en Spotify o en tu
+
+00:17:31.230 --> 00:17:37.302
+app de podcasts, dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana,
+
+00:17:37.302 --> 00:17:38.616
+más.

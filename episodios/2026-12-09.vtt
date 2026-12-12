@@ -1,0 +1,667 @@
+WEBVTT
+
+00:00:00.098 --> 00:00:07.047
+Hola, ¿qué tal? Esto es Línea de Comando: tecnología, ciberdefensa y poder. Hoy es
+
+00:00:07.047 --> 00:00:13.608
+miércoles 9 de diciembre. Vienen 22 noticias y el análisis de las 3 que más pesan.
+
+00:00:13.705 --> 00:00:17.622
+Los resúmenes y el análisis están hechos con inteligencia artificial a partir de las
+
+00:00:17.622 --> 00:00:22.608
+noticias, con la mirada de Javier Velazquez. Las fuentes están en las notas del
+
+00:00:22.608 --> 00:00:24.120
+episodio.
+
+00:00:24.218 --> 00:00:26.544
+Inteligencia artificial.
+
+00:00:26.641 --> 00:00:32.376
+Según The Verge: OpenAI activa alertas y bloqueos por riesgo de violencia en ChatGPT.
+
+00:00:32.473 --> 00:00:37.235
+OpenAI incorporó nuevas medidas de seguridad en ChatGPT para detectar y actuar frente a
+
+00:00:37.235 --> 00:00:43.066
+conversaciones que muestren un interés persistente en la violencia. El sistema puede emitir advertencias
+
+00:00:43.066 --> 00:00:48.495
+dentro del chat, terminar la interacción o suspender el acceso del usuario. En pruebas
+
+00:00:48.495 --> 00:00:55.506
+internas, los usuarios con estas protecciones enviaron 43 % menos mensajes catalogados como potencialmente dañinos
+
+00:00:55.506 --> 00:01:00.887
+para terceros. La medida se anuncia justo después de que se actualicen demandas relacionadas
+
+00:01:00.887 --> 00:01:03.744
+con el tiroteo de Tumbler Ridge en Canadá.
+
+00:01:03.841 --> 00:01:09.528
+Según Wired: Nvidia alerta sobre posible impacto financiero por escándalo de Huang.
+
+00:01:09.625 --> 00:01:15.816
+En su reporte de resultados retrasado, Nvidia reveló nuevos detalles sobre investigaciones gubernamentales vinculadas
+
+00:01:15.816 --> 00:01:20.801
+al CEO Jensen Huang. La compañía también informó que la Casa Blanca intervino para
+
+00:01:20.801 --> 00:01:26.158
+reinstalar a Huang en el cargo. Estos hechos podrían generar consecuencias financieras para la
+
+00:01:26.158 --> 00:01:32.313
+empresa, según advierten los directivos. La situación añade incertidumbre a los inversores que siguen
+
+00:01:32.313 --> 00:01:34.128
+de cerca el caso.
+
+00:01:34.225 --> 00:01:37.008
+Análisis desde la Línea de Comando.
+
+00:01:37.105 --> 00:01:40.974
+Nvidia tiró la cortina sobre un escándalo que ya se respiraba en los pasillos
+
+00:01:40.974 --> 00:01:45.010
+de Silicon Valley: la compañía advirtió a sus inversores que el problema no es
+
+00:01:45.010 --> 00:01:49.948
+solo de imagen, sino de bolsillo. El hecho de que la información surgiera en
+
+00:01:49.948 --> 00:01:54.484
+una presentación de resultados retrasada ya sugiere que la empresa intentó contener la ola
+
+00:01:54.484 --> 00:02:00.222
+antes de que se hiciera pública. Técnicamente, no se menciona ningún bug ni vulnerabilidad
+
+00:02:00.222 --> 00:02:04.067
+en sus chips; el riesgo está en la confianza que los mercados depositan en
+
+00:02:04.067 --> 00:02:08.924
+la figura del CEO. La investigación gubernamental que se menciona abre la puerta a
+
+00:02:08.924 --> 00:02:13.615
+sanciones o a la obligación de revelar datos internos que, de otro modo, quedarían
+
+00:02:13.615 --> 00:02:18.805
+bajo llave. El papel de la Casa Blanca, al intervenir para reinstalar a Jensen
+
+00:02:18.805 --> 00:02:23.579
+Huang, muestra cómo el poder ejecutivo puede ejercer presión para proteger un motor económico
+
+00:02:23.579 --> 00:02:29.579
+estratégico, aunque eso implique encubrir o suavizar la magnitud del escándalo. En el fondo,
+
+00:02:29.579 --> 00:02:33.472
+el mensaje para los inversores es claro: el valor de Nvidia está atado a
+
+00:02:33.472 --> 00:02:38.567
+la estabilidad de su liderazgo, y esa estabilidad ahora depende tanto de decisiones corporativas
+
+00:02:38.567 --> 00:02:43.877
+como de maniobras políticas. ¿Cuántas veces más veremos a la geopolítica decidir el precio
+
+00:02:43.877 --> 00:02:45.432
+de una acción?
+
+00:02:45.529 --> 00:02:51.408
+Según Google DeepMind: DeepMind lanza Nano Banana 3 con control creativo preciso.
+
+00:02:51.505 --> 00:02:56.148
+Google DeepMind presentó Nano Banana 3, una nueva herramienta que permite a los usuarios
+
+00:02:56.148 --> 00:03:01.336
+ajustar de forma detallada la generación de imágenes. La novedad se centra en ofrecer
+
+00:03:01.336 --> 00:03:07.991
+un control más exacto sobre los elementos visuales, facilitando la creación de contenidos personalizados.
+
+00:03:07.991 --> 00:03:13.253
+El anuncio destaca la precisión como su principal ventaja, sin entrar en especificaciones técnicas
+
+00:03:13.253 --> 00:03:14.928
+adicionales.
+
+00:03:15.025 --> 00:03:19.824
+Según Xataka: CIA comparte intel IA con gigantes tech contra China.
+
+00:03:19.921 --> 00:03:24.028
+Según el Washington Post, la CIA ha creado una unidad interna para ofrecer a
+
+00:03:24.028 --> 00:03:30.219
+laboratorios de IA como OpenAI, Anthropic, Google, Meta y xAI informes confidenciales sobre los
+
+00:03:30.219 --> 00:03:35.514
+avances chinos en inteligencia artificial. La práctica rompe la norma de que la inteligencia
+
+00:03:35.514 --> 00:03:40.431
+obtenida sirva al gobierno, no a empresas privadas, y contraviene una orden ejecutiva de
+
+00:03:40.431 --> 00:03:46.847
+2022 que prohíbe el espionaje industrial. China denunció la medida, calificándola de amenaza a
+
+00:03:46.847 --> 00:03:50.304
+la competencia leal y al orden económico mundial.
+
+00:03:50.401 --> 00:03:55.248
+Según WWWhat's new: Cómo transferir la titularidad de un auto usado.
+
+00:03:55.345 --> 00:04:00.298
+En la compraventa entre particulares, el comprador debe solicitar el nuevo permiso de circulación
+
+00:04:00.298 --> 00:04:06.286
+dentro de los 30 días y pagar la tasa de la DGT (55,70 €) más el
+
+00:04:06.286 --> 00:04:11.938
+impuesto de transmisiones patrimoniales de su comunidad. El vendedor, por su parte, tiene la
+
+00:04:11.938 --> 00:04:16.200
+obligación de notificar la venta a Tráfico en diez días; si no lo hace,
+
+00:04:16.200 --> 00:04:22.140
+las multas seguirán llegando al vendedor. El trámite puede hacerse online con certificado digital,
+
+00:04:22.140 --> 00:04:27.402
+DNI electrónico o Cl@ve, y requiere que el vehículo esté al día de impuestos,
+
+00:04:27.402 --> 00:04:30.312
+sin sanciones ni reservas de dominio.
+
+00:04:30.410 --> 00:04:33.288
+Google, Microsoft y NVIDIA.
+
+00:04:33.385 --> 00:04:38.952
+Según Xataka: Microsoft propone prohibir IA que rompa cifrado y se automejore.
+
+00:04:39.049 --> 00:04:43.966
+Microsoft presentó al Congreso una propuesta de cinco puntos para regular la IA, pidiendo
+
+00:04:43.966 --> 00:04:49.892
+una ley bipartidista antes de 2027. La iniciativa busca prohibir legalmente el uso de
+
+00:04:49.892 --> 00:04:54.702
+IA que pueda romper criptografía, tras descubrimientos de vulnerabilidades en pruebas de modelos de
+
+00:04:54.702 --> 00:04:59.606
+OpenAI y Anthropic. También quiere impedir que sistemas de IA se mejoren de forma
+
+00:04:59.606 --> 00:05:06.297
+recursiva sin control humano, considerándolo un riesgo societal. La empresa sugiere que ciertas investigaciones
+
+00:05:06.297 --> 00:05:09.960
+de alto riesgo queden bajo supervisión gubernamental.
+
+00:05:10.057 --> 00:05:14.808
+Según The Verge: Brad Smith advierte pérdida de control sobre la IA.
+
+00:05:14.905 --> 00:05:19.715
+El presidente de Microsoft, Brad Smith, declaró en Washington que la humanidad ha perdido
+
+00:05:19.715 --> 00:05:25.641
+el control colectivo sobre la inteligencia artificial. Propuso una respuesta legislativa rápida ante el
+
+00:05:25.641 --> 00:05:29.748
+aumento de ciberataques, que según él se ha duplicado en los últimos seis meses
+
+00:05:29.748 --> 00:05:35.462
+y ahora son ejecutados por individuos habilidosos, no solo por estados. Aseguró que la
+
+00:05:35.462 --> 00:05:40.010
+encriptación que protege bancos y servicios esenciales está bajo amenaza y que los equipos
+
+00:05:40.010 --> 00:05:44.688
+de TI en universidades, utilities y otros sectores están agotados.
+
+00:05:44.786 --> 00:05:46.656
+Ciberdefensa.
+
+00:05:46.753 --> 00:05:52.992
+Según Segu-Info: IIS2Bleed permite ejecución remota sin autenticación en Windows.
+
+00:05:53.089 --> 00:05:59.625
+Una vulnerabilidad en http.sys, el controlador HTTP de Windows usado por IIS, permite
+
+00:05:59.625 --> 00:06:04.518
+leer memoria fuera de los límites al solicitar varios rangos en HTTP/2
+
+00:06:04.518 --> 00:06:11.289
+o HTTP/3. La filtración puede exponer claves como machineKey y contraseñas, y
+
+00:06:11.289 --> 00:06:16.861
+con una sola petición se pueden ejecutar comandos sin iniciar sesión. Microsoft la corrigió
+
+00:06:16.861 --> 00:06:23.253
+en la actualización del 8 de diciembre de 2026, pero no se registran ataques activos. La
+
+00:06:23.253 --> 00:06:30.146
+falla afecta a Windows Server 2019, 2022, 2025 y a versiones específicas de Windows
+
+00:06:30.146 --> 00:06:36.024
+10 y 11 que usan http.sys para HTTP/2/3.
+
+00:06:36.121 --> 00:06:38.904
+Análisis desde la Línea de Comando.
+
+00:06:39.001 --> 00:06:43.680
+Una vulnerabilidad en http.sys permite que cualquier cliente que llegue a un servidor
+
+00:06:43.680 --> 00:06:49.120
+IIS con HTTP/2 o HTTP/3 lea memoria que no le
+
+00:06:49.120 --> 00:06:54.511
+corresponde. El bug se dispara cuando se solicitan varios rangos de un mismo archivo;
+
+00:06:54.511 --> 00:06:58.796
+si uno de ellos falla, el controlador conserva la cuenta anterior y adjunta datos
+
+00:06:58.796 --> 00:07:03.499
+del heap que quedan más allá del final del recurso. En la práctica, eso
+
+00:07:03.499 --> 00:07:08.808
+expone el web.config de una aplicación ASP.NET, con su machineKey y, en algunos
+
+00:07:08.808 --> 00:07:15.546
+casos, contraseñas de bases de datos. Los investigadores de HWG Sababa y Equixly lograron,
+
+00:07:15.546 --> 00:07:20.392
+en laboratorio, obtener la clave y ejecutar comandos sin iniciar sesión, en menos de
+
+00:07:20.392 --> 00:07:29.534
+un segundo y con 39 peticiones. Microsoft la catalogó como CVE‑2026‑145705, la parcheó el 8
+
+00:07:29.534 --> 00:07:35.344
+de diciembre y le dio un CVSS 7,5 como filtración de información; los autores,
+
+00:07:35.344 --> 00:07:41.249
+sin embargo, la califican de 9,8 al considerar la cadena completa. El parche es
+
+00:07:41.249 --> 00:07:47.677
+obligatorio para Windows Server 2019/2022/2025 y para las versiones de
+
+00:07:47.677 --> 00:07:52.784
+Windows 10 y 11 que todavía lo usan. Si la actualización no se aplica,
+
+00:07:52.784 --> 00:07:57.511
+el riesgo no es “un hacker sofisticado”, sino cualquier agente que conozca la dirección
+
+00:07:57.511 --> 00:08:01.927
+del servidor. La cuestión que queda para los gobiernos y las empresas es quién
+
+00:08:01.927 --> 00:08:05.749
+se lleva la responsabilidad de validar que los sistemas críticos reciban el parche a
+
+00:08:05.749 --> 00:08:11.280
+tiempo, antes de que la exposición pase de “leak de datos” a “control remoto”.
+
+00:08:11.377 --> 00:08:15.888
+Según Infobae: Anthropic bloquea IA para criptoanálisis.
+
+00:08:15.985 --> 00:08:19.914
+Anthropic actualizó la política de uso de sus modelos Claude para prohibir que se
+
+00:08:19.914 --> 00:08:25.233
+empleen en crear o mejorar técnicas que vulneren criptografía de uso general. Las nuevas
+
+00:08:25.233 --> 00:08:30.626
+salvaguardas, activas en Claude Opus 5.5, Fable 5.2 y Mythos
+
+00:08:30.626 --> 00:08:38.495
+5.2, detectan y bloquean solicitudes clasificadas como “criptoanálisis”, afectando menos del 0,006%
+
+00:08:38.495 --> 00:08:44.209
+de las sesiones. La medida no impide corregir configuraciones de cifrado ni desarrollar algoritmos
+
+00:08:44.209 --> 00:08:51.696
+cuánticos ajenos a la criptografía, aunque reconoce posibles falsos positivos en investigaciones matemáticas relacionadas.
+
+00:08:51.793 --> 00:08:57.792
+Según BleepingComputer: HashiCorp suspende HCP Terraform tras brecha de seguridad.
+
+00:08:57.889 --> 00:09:03.627
+HashiCorp, filial de IBM, confirmó que atacantes accedieron sin autorización a su entorno de
+
+00:09:03.627 --> 00:09:09.042
+Terraform Cloud. La compañía ha detenido los servicios de HCP Terraform mientras continúa la
+
+00:09:09.042 --> 00:09:14.006
+investigación del incidente anunciado a principios de la semana. No se detallan aún los
+
+00:09:14.006 --> 00:09:17.256
+datos comprometidos ni el alcance del acceso.
+
+00:09:17.353 --> 00:09:22.848
+Según Dark Reading: Explotan vulnerabilidad crítica en IIS de Microsoft.
+
+00:09:22.945 --> 00:09:30.207
+Se confirmó la explotación activa de CVE‑2026‑142748, una falla de ejecución remota de código
+
+00:09:30.207 --> 00:09:36.955
+en Internet Information Services (IIS) de Microsoft. La vulnerabilidad permite a un atacante tomar
+
+00:09:36.955 --> 00:09:42.443
+control del servidor sin interacción del usuario. Dada la amplia adopción de IIS, el
+
+00:09:42.443 --> 00:09:48.373
+riesgo se extiende a numerosos entornos y aplicaciones que dependen del servicio. Microsoft aún
+
+00:09:48.373 --> 00:09:51.216
+no ha publicado un parche definitivo.
+
+00:09:51.313 --> 00:09:57.744
+Según Krebs on Security: Microsoft lanza parche masivo y alerta sobre zero‑day en Exchange.
+
+00:09:57.841 --> 00:10:04.365
+Microsoft publicó actualizaciones que corrigen más de 1.300 vulnerabilidades en Windows y software asociado,
+
+00:10:04.365 --> 00:10:11.184
+incluyendo 105 críticas que permiten control remoto. Además advirtió que un XSS en Outlook Web
+
+00:10:11.184 --> 00:10:20.160
+Access (CVE‑2026‑145693) está siendo explotado para leer o enviar correos desde buzones de Exchange.
+
+00:10:20.160 --> 00:10:26.886
+La mitigación temporal reactivada afecta funcionalidades como impresión de calendarios y genera errores HTTP.
+
+00:10:26.886 --> 00:10:34.440
+Exchange 2016 y 2019 no recibirán corrección definitiva y se consideran vulnerables permanentemente.
+
+00:10:34.537 --> 00:10:40.680
+Según Segu-Info: NemesIIS: vulnerabilidad crítica en ASP.NET.
+
+00:10:40.777 --> 00:10:45.872
+Searchlight Cyber descubrió una falla de inyección de código en ASP.NET dentro de .NET
+
+00:10:45.872 --> 00:10:56.227
+Framework, catalogada como CVE-2026-142748 y bautizada como NemesIIS. Un atacante remoto no autenticado puede
+
+00:10:56.227 --> 00:11:01.465
+ejecutar código con una sola petición HTTP contra servidores IIS con compilación en tiempo
+
+00:11:01.465 --> 00:11:07.310
+de ejecución habilitada. Microsoft lanzó el parche el 8 de diciembre, pero se reportaron
+
+00:11:07.310 --> 00:11:13.430
+intentos de explotación en entornos reales poco después. La vulnerabilidad afecta versiones de .NET
+
+00:11:13.430 --> 00:11:17.894
+Framework desde 3.5 hasta 4.8.1 en Windows 10,
+
+00:11:17.894 --> 00:11:25.224
+11 y Server 2016‑2025, mientras que .NET Core y .NET 5+ están exentos.
+
+00:11:25.321 --> 00:11:28.104
+Análisis desde la Línea de Comando.
+
+00:11:28.201 --> 00:11:34.070
+Una solicitud HTTP mal formada y el servidor IIS con ASP.NET activado pueden ejecutar
+
+00:11:34.070 --> 00:11:44.151
+código arbitrario. La vulnerabilidad, catalogada como CVE‑2026‑142748 y bautizada NemesIIS por Searchlight Cyber, afecta
+
+00:11:44.151 --> 00:11:48.187
+a .NET Framework 3.5 y de la 4.6.2
+
+00:11:48.187 --> 00:11:55.437
+a la 4.8.1, incluyendo Windows 10, 11 y Server 2016‑2025.
+
+00:11:55.437 --> 00:11:59.401
+La clave está en la compilación en tiempo de ejecución; si el framework la
+
+00:11:59.401 --> 00:12:06.056
+permite, el atacante no necesita credenciales. Microsoft lanzó el parche el 8 de diciembre,
+
+00:12:06.056 --> 00:12:09.901
+pero el informe de Searchlight, que avisó a la empresa el 2 de diciembre,
+
+00:12:09.901 --> 00:12:14.187
+indica que ya había pruebas de concepto y que GreyNoise detectó intentos de explotación
+
+00:12:14.187 --> 00:12:20.973
+en la wild. Kevin Beaumont calcula 3,7 millones de servidores IIS expuestos según Shodan, y
+
+00:12:20.973 --> 00:12:25.413
+aunque el boletín de Microsoft dice que no hay explotación confirmada, watchTowr y el
+
+00:12:25.413 --> 00:12:30.973
+propio autor de la vulnerabilidad vieron tráfico sospechoso el 9 de diciembre. El problema
+
+00:12:30.973 --> 00:12:35.056
+no es el código en sí, sino la práctica de habilitar compilación dinámica sin
+
+00:12:35.056 --> 00:12:40.104
+una capa de defensa. Cada servidor sin parche es una puerta abierta para ransomware
+
+00:12:40.104 --> 00:12:44.401
+o espionaje, y la carga recae sobre los equipos de TI que, a menudo,
+
+00:12:44.401 --> 00:12:51.056
+no disponen de recursos para aplicar actualizaciones rápidas. Mientras tanto, los proveedores de infraestructura
+
+00:12:51.056 --> 00:12:55.104
+cloud y los gobiernos que dependen de estos sistemas siguen firmando contratos sin exigir
+
+00:12:55.104 --> 00:12:57.744
+auditorías de seguridad previas.
+
+00:12:57.841 --> 00:13:03.744
+Según The Hacker News: Vulnerabilidad de 26 años en glibc permite escalada local.
+
+00:13:03.841 --> 00:13:08.972
+Una falla en la biblioteca GNU C Library, presente desde noviembre de 2000, permite a un
+
+00:13:08.972 --> 00:13:16.708
+atacante local obtener privilegios elevados mediante programas setuid. Los mantenedores anunciaron la vulnerabilidad, catalogada
+
+00:13:16.708 --> 00:13:25.113
+como CVE‑2026‑136270 con puntaje CVSS 7.8. Ubuntu y Debian ya publicaron paquetes
+
+00:13:25.113 --> 00:13:31.272
+corregidos. Afecta versiones de glibc entre 2.2 y la última disponible.
+
+00:13:31.369 --> 00:13:33.480
+Poder y tecnología.
+
+00:13:33.577 --> 00:13:38.736
+Según El País: Muse de Meta permite eliminar seguidores no recíprocos.
+
+00:13:38.833 --> 00:13:44.712
+Meta lanzó Muse, su asistente de IA, en Europa el 7 de diciembre. Además
+
+00:13:44.712 --> 00:13:49.450
+de tareas cotidianas, el agente se viralizó por permitir comparar quiénes sigues y quiénes
+
+00:13:49.450 --> 00:13:54.271
+te siguen en Instagram, y, con autorización, dejar de seguir automáticamente a los que
+
+00:13:54.271 --> 00:14:01.272
+no aparecen en ambas listas. Instagram registra más de 25 millones de usuarios en Argentina.
+
+00:14:01.369 --> 00:14:07.440
+Según elDiario.es: Muse, el agente IA de Meta que lidera descargas en España.
+
+00:14:07.537 --> 00:14:12.859
+Meta lanzó Muse, su agente de inteligencia artificial, en 27 países de la UE y
+
+00:14:12.859 --> 00:14:17.228
+ya supera los diez millones de descargas, liderando las listas de Android y iOS
+
+00:14:17.228 --> 00:14:24.190
+en España. El asistente puede gestionar correos, compras, reservas y datos financieros, pero requiere
+
+00:14:24.190 --> 00:14:31.201
+permisos amplios sobre correo, calendario, contactos y datos sensibles. Meta indica que, salvo chats
+
+00:14:31.201 --> 00:14:36.868
+privados, la información recopilada puede usarse para entrenar sus modelos, aunque el usuario puede
+
+00:14:36.868 --> 00:14:39.528
+desactivar esa opción manualmente.
+
+00:14:39.625 --> 00:14:41.400
+Python.
+
+00:14:41.497 --> 00:14:46.704
+Según Real Python: Nano Banana 3 dibuja una serpiente leyendo.
+
+00:14:46.801 --> 00:14:51.718
+Real Python probó el modelo Nano Banana 3 pidiéndole que dibuje una serpiente leyendo un
+
+00:14:51.718 --> 00:14:57.073
+libro usando el módulo turtle. El experimento forma parte de una comparativa informal de
+
+00:14:57.073 --> 00:15:02.346
+modelos que muestra cómo manejan tareas cotidianas de Python. Se usaron los mismos prompts
+
+00:15:02.346 --> 00:15:07.489
+sin indicaciones de sistema y se evaluó el código generado y sus respuestas. La
+
+00:15:07.489 --> 00:15:11.787
+prueba también incluye una puntuación de características de Python y el año de lanzamiento
+
+00:15:11.787 --> 00:15:13.776
+de la versión del modelo.
+
+00:15:13.874 --> 00:15:15.648
+Linux.
+
+00:15:15.745 --> 00:15:20.616
+Según Linux Adictos: AMuseic trae Apple Music completo a Linux.
+
+00:15:20.713 --> 00:15:25.142
+El desarrollador de AMuseic lanzó una aplicación Qt que permite usar Apple Music en
+
+00:15:25.142 --> 00:15:32.020
+Linux con todas sus funciones: streaming, radios y descargas locales protegidas. La herramienta guarda
+
+00:15:32.020 --> 00:15:38.496
+los archivos offline en ~/.config/amuseic/offlinedownloads y reproduce contenido de
+
+00:15:38.496 --> 00:15:43.996
+Apple y de servicios como TuneIn. A diferencia de clientes basados en Electron, AMuseic
+
+00:15:43.996 --> 00:15:48.624
+ofrece una experiencia nativa y sin interrupciones por cierres de navegador.
+
+00:15:48.722 --> 00:15:50.664
+Más tecnología.
+
+00:15:50.761 --> 00:15:56.280
+Según Hipertextual: ChatGPT y Gemini encabezan descargas en España.
+
+00:15:56.377 --> 00:15:59.568
+En la lista de apps gratuitas más descargadas en la App Store de España
+
+00:15:59.568 --> 00:16:06.363
+en 2026, ChatGPT lideró el ranking, seguido por Gemini de Google. Ambas superaron a
+
+00:16:06.363 --> 00:16:12.280
+clásicos como WhatsApp, TikTok e Instagram en ese mercado. En México y Argentina, la
+
+00:16:12.280 --> 00:16:17.530
+tendencia se invierte: WhatsApp y TikTok siguen dominando, mientras que Gemini ni siquiera entra
+
+00:16:17.530 --> 00:16:21.384
+en el top diez en México y apenas aparece en Argentina.
+
+00:16:21.481 --> 00:16:28.104
+Según Xataka: Xgimi MoGo 4 Laser: proyector portátil con Google TV y Harman Kardon.
+
+00:16:28.201 --> 00:16:33.856
+Xgimi lanzó el MoGo 4 Laser, un proyector portátil con soporte de ajuste vertical, pantalla
+
+00:16:33.856 --> 00:16:43.080
+de hasta 120 pulgadas y brillo de 550 lúmenes ISO (≈688 lúmenes ANSI). Incluye Google
+
+00:16:43.080 --> 00:16:47.877
+TV con licencia oficial de Netflix y altavoces firmados por Harman Kardon, eliminando la
+
+00:16:47.877 --> 00:16:54.615
+necesidad de audio externo. La batería promete 2,5 horas de autonomía, suficiente para una película
+
+00:16:54.615 --> 00:17:02.556
+corta, y se vende en Amazon a 499 euros, rebajado de 749 euros. No está pensado
+
+00:17:02.556 --> 00:17:05.016
+para entornos muy iluminados.
+
+00:17:05.113 --> 00:17:10.440
+Según Infobae: Demandas por ruido en centros de datos de IA en EE.UU.
+
+00:17:10.537 --> 00:17:16.728
+Vecinos de Southaven, Mississippi, acusan a xAI, SpaceX y otras compañías de generar ruido
+
+00:17:16.728 --> 00:17:21.868
+constante y vibraciones con turbinas de gas que alimentan el centro de datos Colossus.
+
+00:17:21.868 --> 00:17:26.142
+La comunidad reclama mitigación sonora y compensación por pérdida de calidad de vida y
+
+00:17:26.142 --> 00:17:32.570
+valor de la propiedad. Amazon, Microsoft y Meta enfrentan reclamos similares por ruido, polvo
+
+00:17:32.570 --> 00:17:38.047
+y vibraciones en otros centros. Las empresas han invertido en muros, barreras de tierra
+
+00:17:38.047 --> 00:17:42.130
+y plantación de árboles, pero los residentes describen el sonido como un motor a
+
+00:17:42.130 --> 00:17:44.496
+reacción que les impide dormir.
+
+00:17:44.594 --> 00:17:46.872
+Repositorios de GitHub.
+
+00:17:46.969 --> 00:17:53.328
+Según Tendencias de Python: Unsloth lanza UI local para LLM y modelos de difusión.
+
+00:17:53.425 --> 00:17:58.175
+Unsloth presenta una interfaz local que permite ejecutar y entrenar grandes modelos de lenguaje
+
+00:17:58.175 --> 00:18:04.006
+y de difusión, compatible con formatos como GGUF y varios modelos recientes. La herramienta
+
+00:18:04.006 --> 00:18:08.708
+se distribuye como aplicación de escritorio, UI web y versión de código, y funciona
+
+00:18:08.708 --> 00:18:16.411
+en Windows, Linux, WSL y macOS, soportando GPUs de NVIDIA, AMD, Intel y CPUs
+
+00:18:16.411 --> 00:18:22.899
+con backend Vulkan. Ofrece instalación vía paquetes, Docker o scripts, y permite conectar agentes
+
+00:18:22.899 --> 00:18:27.530
+como Claude Code o Codex con un solo comando, aunque advierte sobre la exposición
+
+00:18:27.530 --> 00:18:30.504
+de herramientas al habilitar acceso remoto.
+
+00:18:30.601 --> 00:18:34.200
+Y para practicar, la noticia del día en inglés.
+
+00:18:34.305 --> 00:18:39.288
+From The Verge: Microsoft Warns AI Is Out of Control.
+
+00:18:39.393 --> 00:18:45.996
+A Microsoft leader said humanity no longer controls the artificial intelligence we have built.
+
+00:18:45.996 --> 00:18:52.524
+He urged quick action from lawmakers. He explained that technology teams in many fields
+
+00:18:52.524 --> 00:18:58.413
+feel very tired. He said that attacks once thought only possible by large groups
+
+00:18:58.413 --> 00:19:04.871
+are now done by skilled individuals. He warned that the security protecting important services
+
+00:19:04.871 --> 00:19:06.696
+is at risk.
+
+00:19:06.793 --> 00:19:11.910
+Eso fue Línea de Comando. Si te sirvió, seguinos en Spotify o en tu
+
+00:19:11.910 --> 00:19:17.982
+app de podcasts, dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana,
+
+00:19:17.982 --> 00:19:19.296
+más.

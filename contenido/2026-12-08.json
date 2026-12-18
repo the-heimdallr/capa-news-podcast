@@ -1,0 +1,194 @@
+{
+ "piezas": [
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "Gates advierte aumento constante de ciberataques impulsados por IA",
+   "titulo_original": "Bill Gates: \"Me sorprendería que haya una semana en los próximos años sin un ciberataque importante en las noticias\"",
+   "enlace": "https://www.xataka.com/seguridad/bill-gates-me-sorprenderia-que-haya-semana-proximos-anos-ciberataque-importante-noticias",
+   "resumen": "Bill Gates, cofundador de Microsoft, afirmó que en los próximos años será raro que una semana pase sin un ciberataque importante en las noticias. Señaló que los modelos de IA han cruzado un umbral de peligro, facilitando ataques automáticos y mejorando la ingeniería social, incluso con herramientas de código abierto. Según él, esta capacidad está nivelando el juego entre países, permitiendo a estados con poca experiencia en ciberataques superar a las naciones tradicionalmente más fuertes.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "Gigantes de IA acuerdan auditorías externas antes de fin de año",
+   "titulo_original": "OpenAI, Anthropic, Google y otras tres empresas de IA se comprometen a contratar auditores externos antes de fin de año, pero nadie fija cuándo deben terminar",
+   "enlace": "https://wwwhatsnew.com/2026/12/08/empresas-ia-auditores-externos-31-diciembre-casa-blanca/",
+   "resumen": "Seis compañías de inteligencia artificial, entre ellas OpenAI, Google y Meta, firmaron un pacto con la Casa Blanca para contratar auditorías de seguridad externas antes del 31 de diciembre, aunque sin definir fechas de finalización. El acuerdo, gestionado por el Frontier Model Forum y supervisado por el grupo de trabajo de IA del Gobierno, incluye controles en áreas críticas como ciberseguridad y bioseguridad, pero carece de sanciones y de una definición clara de esas áreas. Expertos advierten que, sin normas federales obligatorias, las auditorías siguen sin fuerza legal y quedan muchos huecos por cubrir.",
+   "analisis": "Las seis firmas que firmaron el pacto de seguridad de IA con la Casa Blanca acaban de añadir una fecha a un acuerdo que, hasta ahora, solo tenía buenas intenciones. El 31 de diciembre es el límite para contratar auditorías externas, pero la hoja de ruta no dice cuándo esas auditorías deben concluir ni qué criterios deben cumplir. Para los ingenieros que construyen los modelos, la noticia no cambia nada en el día a día: seguirán entrenando redes gigantes y lanzándolas bajo la premisa de “seguridad” sin una norma clara que les obligue a cerrar los huecos. Desde la perspectiva de la ciberseguridad, el hecho de que la NSA, la CISA y el director nacional de ciberseguridad hayan señalado fallos criptográficos en OpenAI y Anthropic muestra que los riesgos reales están ahí, aunque el comunicado oficial minimiza el peligro. El verdadero poder está en la capacidad de definir “áreas críticas” y establecer estándares federales que hagan efectivas esas auditorías; mientras tanto, el acuerdo sigue siendo voluntario y sin sanciones. ¿Qué pasa cuando el único incentivo es la reputación y no la obligación legal?"
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "OpenAI",
+   "titulo": "Intuit y OpenAI lanzan NightFalcon para proteger flujos de trabajo",
+   "titulo_original": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+   "enlace": "https://openai.com/business/customer-stories/intuit",
+   "resumen": "Intuit y OpenAI anunciaron la creación de NightFalcon, una herramienta que combina el conocimiento del negocio de Intuit con las capacidades de ciberseguridad de OpenAI. El sistema está diseñado para automatizar la investigación de incidentes y orientar la remediación en entornos complejos. Busca reducir la carga operativa y acelerar la respuesta ante amenazas en procesos críticos.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Hugging Face",
+   "titulo": "Molmo 3: modelo abierto de visión‑lenguaje con percepción 3D",
+   "titulo_original": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+   "enlace": "https://huggingface.co/blog/allenai/molmo3",
+   "resumen": "Hugging Face lanzó Molmo 3, una versión mejorada de su modelo multimodal que incorpora comprensión tridimensional y capacidad de grounding en entornos visuales. El modelo está disponible bajo licencia abierta y se entrena con datos que incluyen información de profundidad y geometría. Se espera que facilite aplicaciones que requieran razonamiento espacial, como robótica, realidad aumentada y análisis de escenas complejas.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "Nadella advierte sobre el costo de usar IA excesiva",
+   "titulo_original": "Satya Nadella, CEO de Microsoft: \"Las empresas que ganen no serán las que usen más IA\"",
+   "enlace": "https://www.xataka.com/robotica-e-ia/satya-nadella-ceo-microsoft-empresas-que-ganen-no-seran-que-usen-ia",
+   "resumen": "Satya Nadella, CEO de Microsoft, publicó en X un ensayo titulado \"Las dos fronteras de la inteligencia\". Diferencia la carrera por crear modelos más potentes de la de aplicar IA de forma rentable, insistiendo en medir el costo‑resultado de cada tarea. Cita a Stigler para argumentar que usar un modelo grande en procesos rutinarios es ineficiente y propone usar motores de decisión más ligeros. Usa el caso de Unilever y Copilot Fusion como ejemplo de aplicación práctica.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "Amazon retira la mayoría de juguetes IA para niños",
+   "titulo_original": "Amazon retira la mayoría de los juguetes con IA para niños, pero algunos siguen a la venta y otras tiendas no se han movido",
+   "enlace": "https://wwwhatsnew.com/2026/12/08/amazon-retira-juguetes-ia-ninos-siguen-venta/",
+   "resumen": "Amazon quitó de su tienda en EE. UU. la mayor parte de los juguetes con chatbot de IA dirigidos a menores, tras la presión de U.S. PIRG y una coalición de más de 150 grupos. Algunos de los productos señalados como peligrosos siguieron a la venta días después y otras plataformas como eBay y Google Shopping no tomaron medidas similares. La empresa afirma que los juguetes deben estar preaprobados y cumplir requisitos de seguridad y privacidad, aunque no explicó los criterios de aprobación. En EE. UU. California y Nueva York ya anunciaron moratorias y prohibiciones para juguetes IA dirigidos a menores.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "Gen Z planea renunciar por frustraciones con IA",
+   "titulo_original": "58% of Gen Z frontline workers plan to quit over AI frustrations, survey says",
+   "enlace": "https://www.zdnet.com/innovation/ai-implementation-ukg-workplace-intelligence-survey-gen-z/",
+   "resumen": "Un 58 % de los trabajadores de primera línea de la generación Z indica que consideraría dejar su empleo debido a implementaciones de IA deficientes, según una encuesta. Los datos sugieren que la falta de soluciones útiles y la sobrecarga de herramientas poco adaptadas están generando descontento. La propuesta para evitar una \"Gen Zexit\" es enfocarse en problemas reales que realmente faciliten su trabajo, en lugar de imponer tecnología por moda.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "DeepSeek limita publicación de modelos IA potentes",
+   "titulo_original": "DeepSeek, el gran defensor de la IA abierta, se reserva no publicar sus modelos más potentes",
+   "enlace": "https://wwwhatsnew.com/2026/12/08/deepseek-politica-seguridad-no-publicar-modelos-potentes/",
+   "resumen": "DeepSeek, el laboratorio chino conocido por liberar modelos IA de alto rendimiento, anunció una nueva política de seguridad que impide la publicación de pesos de cualquier modelo que alcance niveles de referencia en cuatro áreas de riesgo, a menos que se demuestre un margen de seguridad suficiente. La clasificación se hace por área (ciberataques, amenazas químicas y biológicas, manipulación dañina y pérdida de control humano) y separa modelos descargables de los ofrecidos como servicio, exigiendo evaluaciones sin filtros de protección.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "The Verge",
+   "titulo": "Wing y DoorDash amplían entregas con drones a siete ciudades",
+   "titulo_original": "Wing and DoorDash are expanding drone delivery to seven new cities in 2027",
+   "enlace": "https://www.theverge.com/tech/1051170/wing-doordash-drone-delivery-expansion-2027-cities",
+   "resumen": "Wing, la filial de drones de Alphabet, y DoorDash anunciaron que en 2027 ampliarán su servicio a 50 comunidades en diez ciudades, añadiendo Houston, Cincinnati, Detroit, Kansas City, Orlando, Phoenix y Filadelfia a su red. El objetivo es entregar comidas y productos esenciales en menos de cuatro minutos, usando restaurantes locales y cadenas nacionales para abastecer los pedidos.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Infobae",
+   "titulo": "Estafas con stickers sonoros roban cuentas de WhatsApp",
+   "titulo_original": "Alertan por estafas en WhatsApp que usan “stickers con sonido”",
+   "enlace": "https://www.infobae.com/tecno/2026/12/08/alertan-por-estafas-en-whatsapp-que-usan-stickers-con-sonido-para-robar-cuentas-y-datos/",
+   "resumen": "Los estafadores usan paquetes de stickers con audio promocionados en TikTok y Facebook para engañar a usuarios y obtener el código de verificación de seis dígitos de WhatsApp. Con ese código pueden tomar control de la cuenta y solicitar dinero a los contactos. También distribuyen APK modificados que ocultan malware y aprovechan vulnerabilidades zero‑click en la app para infectar dispositivos sin interacción del usuario. Autoridades de Colombia y México advierten sobre el crecimiento de esta amenaza.",
+   "analisis": "Los “stickers con sonido” que circulan por TikTok y Facebook ya no son solo un chiste viral; son la puerta de entrada a un robo de cuentas que no necesita que la víctima haga clic. El truco está en que el estafador se hace pasar por soporte y pide el código de verificación de seis dígitos que WhatsApp envía por SMS. Ese número es la llave maestra: con él pueden clonar la sesión, mandar mensajes a los contactos y cobrar dinero en segundos. La variante más peligrosa no requiere ni un clic ni la instalación de un APK; un archivo multimedia modificado explota vulnerabilidades de la app o del SO y ejecuta código malicioso al llegar al dispositivo. La amenaza se vuelve “zero‑click”, casi imposible de detectar para el usuario medio. Para los desarrolladores de la plataforma, el mensaje es claro: lanzar funciones “divertidas” sin cerrar la superficie de ataque es una invitación a los criminales. Para los usuarios, la lección es no confiar en nadie que pida el código de verificación, aunque venga con una excusa de “soporte”. Y para los gobiernos, la incógnita persiste: ¿quién controla que los proveedores de mensajería revisen y parcheen esas vulnerabilidades antes de que la moda de los stickers las convierta en un negocio lucrativo para los delincuentes?"
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "The Hacker News",
+   "titulo": "Resumen de amenazas: Exchange, iPhone y ataques con IA",
+   "titulo_original": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "enlace": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "resumen": "Esta semana se reportaron varios incidentes de seguridad: un 0‑day en Microsoft Exchange, kits de explotación para iPhone, ataques impulsados por inteligencia artificial y servidores falsos de Microsoft Certified Partner. Los vectores son actividades cotidianas como leer correos, instalar herramientas con buenas reseñas o visitar sitios habituales. Lo preocupante es la mínima interacción requerida por la víctima para que el ataque funcione.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Dark Reading",
+   "titulo": "CISA incluye vulnerabilidad crítica de Azure API en su catálogo KEV",
+   "titulo_original": "CISA Adds Critical Azure API Flaw to KEV Catalog",
+   "enlace": "https://www.darkreading.com/vulnerabilities-threats/cisa-adds-critical-azure-api-flaw-kev-catalog",
+   "resumen": "CISA ha añadido al catálogo KEV una vulnerabilidad crítica en las API de Azure. Microsoft ya había lanzado una corrección a nivel de plataforma en noviembre, pero los detalles técnicos de la falla siguen sin estar disponibles públicamente. La inclusión en el KEV indica que la vulnerabilidad sigue siendo relevante para la comunidad de seguridad y que se recomienda su mitigación inmediata.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Infobae",
+   "titulo": "Computación cuántica amenaza cifrado actual",
+   "titulo_original": "La amenaza de la computación cuántica: por qué Google, Apple, Microsoft y OpenAI quieren blindar Internet",
+   "enlace": "https://www.infobae.com/tecno/2026/12/07/la-amenaza-de-la-computacion-cuantica-por-que-google-apple-microsoft-y-openai-quieren-blindar-internet/",
+   "resumen": "Google, Apple, Microsoft y OpenAI piden acelerar la actualización de los sistemas de seguridad de Internet ante el riesgo de que la computación cuántica rompa los algoritmos de cifrado como RSA. Un especialista explicó que una supercomputadora tardaría diez septillones de años en romper una clave, mientras una computadora cuántica lo haría en minutos, aunque aún está en fase experimental y requiere condiciones extremas. La incertidumbre sobre el plazo de madurez tecnológica impulsa a la industria a revisar sus defensas antes de que la amenaza se materialice.",
+   "analisis": "Google, Apple, Microsoft y OpenAI suenan alarmistas porque la computación cuántica, aunque todavía atrapada en laboratorios a cero grados, promete romper RSA en minutos. El cálculo que citó Gabriel Zurdo – diez septillones de años en una supercomputadora versus diez minutos en una cuántica – no es ciencia ficción, es la diferencia de paradigma entre bits y cúbits. Para los desarrolladores, la lección es que los algoritmos que hoy damos por seguros son frágiles por diseño: la seguridad está en la dificultad matemática, no en la magia del hardware. El riesgo inmediato no es que alguien tenga ya una máquina cuántica, sino que la industria se adelanta, porque el coste de actualizar infraestructuras críticas – bancos, pagos, mensajería – es enorme y la presión de los gigantes es política y de mercado. El Estado, que normalmente delega la certificación a esos mismos proveedores, queda sin control real: ¿quién va a auditar la “capa cuántica” antes de que la usen para proteger a los ciudadanos? La pregunta que queda es si la carrera por la post‑cuántica será una verdadera mejora de la soberanía digital o solo otro negocio de los titanes del Silicon Valley."
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "BleepingComputer",
+   "titulo": "Hackers saturan GitHub con apps falsas de Windows",
+   "titulo_original": "Hackers flood GitHub with fake Windows apps to spread infostealers",
+   "enlace": "https://www.bleepingcomputer.com/news/security/hackers-flood-github-with-fake-windows-apps-in-clickfix-attacks/",
+   "resumen": "Grupos de amenaza están creando cientos de repositorios falsos en GitHub que imitan aplicaciones populares de Windows. Cada repositorio incluye malware tipo infostealer que se activa mediante ataques ClickFix, robando información del usuario. La campaña busca aprovechar la confianza de los desarrolladores y usuarios que descargan código desde la plataforma. GitHub ha detectado la oleada, pero la proliferación de estos repositorios complica su mitigación.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "The Record",
+   "titulo": "Portal tributario griego se desconecta tras sospecha de ciberataque",
+   "titulo_original": "Greece takes tax portal offline amid investigation into cyberattack",
+   "enlace": "https://therecord.media/greece-tax-portal-myaade-disruption",
+   "resumen": "El portal fiscal online de Grecia, myAADE, quedó fuera de línea durante casi tres horas el sábado mientras se investigaba un posible ciberataque. Las autoridades confirmaron que, hasta el momento, no se detectó filtración de datos personales de los contribuyentes. El servicio se restableció tras la revisión preliminar y continúa bajo vigilancia mientras se profundiza la investigación.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "The Hacker News",
+   "titulo": "Detectores AI vulnerables a ataques adaptativos",
+   "titulo_original": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "enlace": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "resumen": "Los atacantes que usan IA pueden evadir sistemas de detección al modificar una sola variable, explotando la dependencia de los SOC de IA en indicadores aislados. Cuando la detección se basa solo en señales puntuales, los intrusos pueden cambiar de táctica durante la intrusión, moverse de forma lenta y distribuir su actividad entre múltiples alertas, dificultando su revisión. Para cerrar la brecha, la detección debe correlacionar comportamientos y relaciones entre eventos, no solo indicadores individuales.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "Rest of World",
+   "titulo": "Golfo evalúa IA para costumbres y dialectos locales",
+   "titulo_original": "The Gulf is putting AI models to the test on local customs and language",
+   "enlace": "https://restofworld.org/2026/gulf-labs-arabic-ai-chatbots/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "resumen": "Los países del Golfo están probando modelos de inteligencia artificial para que comprendan y respondan adecuadamente a costumbres y variantes lingüísticas de la región. El objetivo es que los chatbots reconozcan conceptos como el majlis y orienten a los usuarios sobre protocolos de comportamiento, evitando respuestas genéricas. Este esfuerzo busca adaptar la IA a contextos culturales específicos y mejorar la interacción con usuarios locales.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "Infobae",
+   "titulo": "Copilot Code genera apps en Windows 11 con lenguaje natural",
+   "titulo_original": "Microsoft permite crear aplicaciones en Windows 11 con solo describírselas a Copilot",
+   "enlace": "https://www.infobae.com/tecno/2026/12/07/microsoft-permite-crear-aplicaciones-en-windows-11-con-solo-describirselas-a-copilot/",
+   "resumen": "Microsoft lanzó Copilot Code, una función de la app Copilot para Windows 11 que escribe código a partir de descripciones en lenguaje cotidiano. Disponible en versión de prueba para usuarios del programa Windows Insider en EE. UU. y Canadá, requiere suscripción a Microsoft 365 Premium o Pro y una cuenta personal. La herramienta permite crear desde registros de lecturas hasta sitios web, elige entre modelos de Anthropic o OpenAI, y opera bajo permisos de aprobación y entornos aislados para limitar accesos a archivos y red.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "MuyComputer",
+   "titulo": "Malware preinstalado en Android sobrevive a restauración de fábrica",
+   "titulo_original": "El malware preinstalado en Android se dispara, y ni restaurar de fábrica lo elimina",
+   "enlace": "https://www.muycomputer.com/2026/12/07/el-malware-preinstalado-en-android-se-dispara-y-ni-restaurar-de-fabrica-lo-elimina/",
+   "resumen": "Kaspersky detectó que entre noviembre 2025 y octubre 2026 las infecciones preinstaladas en Android crecieron más de 2,5 veces, concentrándose en las familias Keenadu y Triada, que representan el 88 % de los casos. Estas amenazas se ocultan en el firmware o en apps del sistema, por lo que un restablecimiento a configuración de fábrica no las elimina. La única solución fiable es reinstalar un firmware limpio, siempre que el fabricante lo ofrezca.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Wired en español",
+   "titulo": "Jensen Huang bajo la lupa por exportaciones a China",
+   "titulo_original": "¿Podría Jensen Huang ir a prisión? Las posibles consecuencias del escándalo de Nvidia",
+   "enlace": "https://es.wired.com/articulos/podria-jensen-huang-ir-a-prision-las-posibles-consecuencias-del-escandalo-de-nvidia",
+   "resumen": "El CEO de Nvidia, Jensen Huang, enfrenta preguntas sobre sus relaciones comerciales y el cumplimiento de la normativa estadounidense tras reconocer fallas graves en los controles internos de la compañía. Accionistas han presentado demandas y se barajan posibles investigaciones en cinco áreas distintas. La situación podría derivar en sanciones penales o civiles, dependiendo de los resultados de las indagaciones sobre exportaciones de chips a China.",
+   "analisis": ""
+  }
+ ],
+ "ingles": {
+  "fuente": "Xataka",
+  "titulo": "Bill Gates warns of rising AI-powered cyber attacks",
+  "resumen": "Bill Gates says that in the coming years there will be many weeks with major cyber attacks in the news. He believes artificial intelligence makes it easier for attackers to cause damage. Gates says open AI models can be downloaded, changed, and used for attacks. He warns that some countries can now attack more than the strongest nations. He also says attacks on hospitals, banks and electricity will become common, but he still remains optimistic.",
+  "enlace": "https://www.xataka.com/seguridad/bill-gates-me-sorprenderia-que-haya-semana-proximos-anos-ciberataque-importante-noticias",
+  "titulo_original": "Bill Gates: \"Me sorprendería que haya una semana en los próximos años sin un ciberataque importante en las noticias\""
+ },
+ "modelos": [
+  "Groq openai/gpt-oss-120b"
+ ]
+}

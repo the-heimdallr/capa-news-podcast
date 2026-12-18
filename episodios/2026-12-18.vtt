@@ -1,0 +1,652 @@
+WEBVTT
+
+00:00:00.098 --> 00:00:07.011
+Hola, ¿qué tal? Esto es Línea de Comando: tecnología, ciberdefensa y poder. Hoy es
+
+00:00:07.011 --> 00:00:13.656
+viernes 18 de diciembre. Vienen 21 noticias y el análisis de las 3 que más pesan.
+
+00:00:13.753 --> 00:00:17.670
+Los resúmenes y el análisis están hechos con inteligencia artificial a partir de las
+
+00:00:17.670 --> 00:00:22.656
+noticias, con la mirada de Javier Velazquez. Las fuentes están en las notas del
+
+00:00:22.656 --> 00:00:24.168
+episodio.
+
+00:00:24.266 --> 00:00:26.592
+Inteligencia artificial.
+
+00:00:26.689 --> 00:00:31.944
+Según Xataka: Cómo usar Gemini Agent fuera de EE UU con VPN.
+
+00:00:32.041 --> 00:00:38.398
+Google lanzó Gemini Agent, su nuevo asistente de IA, disponible oficialmente solo en EE UU,
+
+00:00:38.398 --> 00:00:44.265
+Canadá, Australia y Corea del Sur. El autor indica que, usando una VPN y
+
+00:00:44.265 --> 00:00:48.598
+siguiendo unos pasos, se puede activar el agente tanto en el navegador de escritorio
+
+00:00:48.598 --> 00:00:52.563
+como en la app móvil, incluso sin mantener la VPN activa después de la
+
+00:00:52.563 --> 00:00:59.640
+configuración inicial. El acceso queda limitado a usuarios que puedan sortear la restricción geográfica.
+
+00:00:59.737 --> 00:01:04.704
+Según WWWhat's new: Google Earth AI para prever brotes de ébola y dengue.
+
+00:01:04.801 --> 00:01:11.349
+Google lanzó Outbreak Resilience, una herramienta que combina imágenes satelitales, pronósticos climáticos y datos
+
+00:01:11.349 --> 00:01:15.980
+de movilidad con información sanitaria local para detectar riesgos de enfermedades antes de que
+
+00:01:15.980 --> 00:01:21.061
+se conviertan en crisis. El proyecto, que ya muestra resultados con socios en el
+
+00:01:21.061 --> 00:01:25.834
+terreno, busca dar a los sistemas de salud una ventaja de varios días. El
+
+00:01:25.834 --> 00:01:30.918
+acceso está abierto a instituciones académicas y sanitarias, aunque la dependencia de datos de
+
+00:01:30.918 --> 00:01:36.408
+Google y la falta de evaluación independiente generan dudas sobre su alcance y gobernanza.
+
+00:01:36.505 --> 00:01:39.288
+Análisis desde la Línea de Comando.
+
+00:01:39.385 --> 00:01:42.588
+Google está tirando la toalla a la vieja idea de “esperar a que la
+
+00:01:42.588 --> 00:01:49.847
+enfermedad toque la puerta”. Con Outbreak Resilience combina imágenes satelitales, predicciones meteorológicas y datos
+
+00:01:49.847 --> 00:01:54.907
+de movilidad de sus propios servicios con los registros sanitarios locales. El truco está
+
+00:01:54.907 --> 00:01:57.990
+en la fusión de fuentes: si la nube de mosquitos se ve en la
+
+00:01:57.990 --> 00:02:01.776
+foto y la gente se está moviendo al sur, el algoritmo avisa antes de
+
+00:02:01.776 --> 00:02:07.061
+que el dengue haga estragos. Para los desarrolladores es un caso de “data lake”
+
+00:02:07.061 --> 00:02:12.407
+abierto, donde el pipeline ya está armado y solo falta entrenar el modelo. No
+
+00:02:12.407 --> 00:02:17.204
+hay nada de magia; el modelo necesita datos de calidad y una revisión humana,
+
+00:02:17.204 --> 00:02:22.026
+que la propia Google asegura que sigue el proceso. El punto vulnerable es quién
+
+00:02:22.026 --> 00:02:26.490
+alimenta y controla esos datos de movilidad y salud. Si el proveedor de la
+
+00:02:26.490 --> 00:02:31.276
+señal es Google, cualquier error o sesgo en la recolección pasa directamente al modelo,
+
+00:02:31.276 --> 00:02:35.847
+y la falta de auditoría independiente deja espacio a manipulaciones o a decisiones basadas
+
+00:02:35.847 --> 00:02:41.311
+en información parcial. En países con recursos limitados, el control de datos de salud
+
+00:02:41.311 --> 00:02:45.157
+puede convertirse en una herramienta de influencia externa sin que el gobierno tenga la
+
+00:02:45.157 --> 00:02:49.966
+llave de la puerta. Al final, la promesa es ganar unos días de ventaja;
+
+00:02:49.966 --> 00:02:53.014
+la cuestión es si esos días los va a ganar quien controla la nube
+
+00:02:53.014 --> 00:02:55.224
+o quien necesita la alerta.
+
+00:02:55.321 --> 00:03:01.656
+Según The Verge: Anthropic ofrece $100 M para validar hipótesis biológicas de Claude.
+
+00:03:01.753 --> 00:03:05.682
+Anthropic afirma que sus agentes de IA Claude han generado decenas de miles de
+
+00:03:05.682 --> 00:03:11.286
+posibles descubrimientos en biología a partir de datos genómicos públicos. La empresa busca que
+
+00:03:11.286 --> 00:03:15.989
+científicos humanos prueben esas conjeturas y pone a disposición hasta 100 millones de dólares en
+
+00:03:15.989 --> 00:03:22.429
+subvenciones para financiar la validación experimental. Según su blog, los agentes trabajaron con guías
+
+00:03:22.429 --> 00:03:27.744
+de alto nivel para identificar hallazgos que podrían cambiar la comprensión actual del campo.
+
+00:03:27.841 --> 00:03:33.384
+Según Wired: Duolingo se vuelve 'AI First' y pierde usuarios críticos.
+
+00:03:33.481 --> 00:03:39.624
+Duolingo anunció que su plataforma ahora está centrada en inteligencia artificial, añadiendo juegos obligatorios
+
+00:03:39.624 --> 00:03:45.622
+y nuevas mecánicas. Algunos usuarios avanzados denuncian errores y misiones que consumen tiempo sin
+
+00:03:45.622 --> 00:03:52.008
+aportar valor. A pesar de las quejas, la base diaria de usuarios sigue creciendo.
+
+00:03:52.105 --> 00:03:57.120
+Según ZDNet: Claude agrega dictado universal con 'quick write'.
+
+00:03:57.217 --> 00:04:02.812
+Anthropic lanzó la función 'quick write' para Claude, que permite dictar texto y generar
+
+00:04:02.812 --> 00:04:08.334
+contenido en casi cualquier aplicación mediante voz. El usuario habla y la IA escribe,
+
+00:04:08.334 --> 00:04:13.977
+ofreciendo una alternativa al teclado tradicional. La herramienta está disponible en la versión beta
+
+00:04:13.977 --> 00:04:19.620
+y se prueba mediante invitación, con soporte para múltiples idiomas y ajustes de formato.
+
+00:04:19.620 --> 00:04:23.727
+Se espera que mejore la productividad y la accesibilidad en entornos de trabajo y
+
+00:04:23.727 --> 00:04:25.752
+consumo de contenido.
+
+00:04:25.849 --> 00:04:32.136
+Según OpenAI: OpenAI detalla el rol de ChatGPT en las elecciones 2026.
+
+00:04:32.233 --> 00:04:37.197
+OpenAI publicó un informe global posterior a las elecciones que muestra cómo ChatGPT asistió
+
+00:04:37.197 --> 00:04:43.171
+a los votantes a encontrar información fiable en 2026. El documento describe las medidas
+
+00:04:43.171 --> 00:04:48.374
+implementadas para limitar el uso indebido de la IA durante el proceso electoral. También
+
+00:04:48.374 --> 00:04:53.266
+se incluyen iniciativas para proteger los sistemas de votación de posibles manipulaciones basadas en
+
+00:04:53.266 --> 00:04:54.456
+IA.
+
+00:04:54.553 --> 00:05:00.336
+Según Google DeepMind: DeepMind lanza Gemini Titanium para defensa cibernética.
+
+00:05:00.433 --> 00:05:06.243
+Google DeepMind anunció Gemini Titanium, una nueva herramienta de inteligencia artificial orientada a reforzar
+
+00:05:06.243 --> 00:05:12.324
+la defensa contra ciberamenazas. Según la empresa, el modelo busca mejorar la detección y
+
+00:05:12.324 --> 00:05:18.800
+respuesta a incidentes, ampliando las capacidades de análisis y automatización en entornos de seguridad.
+
+00:05:18.800 --> 00:05:23.544
+No se dieron detalles técnicos ni métricas de rendimiento en el comunicado.
+
+00:05:23.641 --> 00:05:29.094
+Según Hugging Face: ASR árabe con Nemotron 3.5: el idioma del prompt
+
+00:05:29.094 --> 00:05:30.552
+importa.
+
+00:05:30.649 --> 00:05:35.113
+Hugging Face muestra cómo el modelo NVIDIA Nemotron 3.5 Transcribe mejora el
+
+00:05:35.113 --> 00:05:39.504
+reconocimiento de voz en árabe cuando el prompt está en el mismo idioma. Los
+
+00:05:39.504 --> 00:05:43.968
+experimentos revelan que usar prompts en inglés degrada la precisión, mientras que los prompts
+
+00:05:43.968 --> 00:05:48.873
+en árabe aumentan la tasa de acierto. El hallazgo subraya la necesidad de alinear
+
+00:05:48.873 --> 00:05:52.290
+el idioma del prompt con el de la tarea para obtener mejores resultados en
+
+00:05:52.290 --> 00:05:54.408
+sistemas multilingües.
+
+00:05:54.505 --> 00:06:00.024
+Según Xataka: IA amenaza empleos, investigadores piden frenar su ritmo.
+
+00:06:00.121 --> 00:06:04.133
+Una ingeniera de software expresó su temor a quedar obsoleta por la IA, y
+
+00:06:04.133 --> 00:06:08.728
+Tao Lin, investigador de Anthropic, respondió que si no se controla la IA, la
+
+00:06:08.728 --> 00:06:13.833
+mayoría de los humanos podrían perder su empleo y depender del Estado. Lin describe
+
+00:06:13.833 --> 00:06:18.904
+un proceso gradual con tres etapas: pérdida del puesto actual, transición breve a otro
+
+00:06:18.904 --> 00:06:25.059
+trabajo y, finalmente, desempleo total. Propone que las empresas de IA reduzcan su velocidad
+
+00:06:25.059 --> 00:06:30.119
+de investigación a una cuarta parte para alargar la brecha de adaptación. Bill Gates
+
+00:06:30.119 --> 00:06:34.834
+también advierte sobre el ritmo acelerado y sugiere financiar la reconversión laboral y ajustar
+
+00:06:34.834 --> 00:06:37.776
+impuestos para incentivar la contratación.
+
+00:06:37.873 --> 00:06:40.656
+Análisis desde la Línea de Comando.
+
+00:06:40.753 --> 00:06:43.765
+El mensaje de una ingeniera en X se quedó en la pantalla de los
+
+00:06:43.765 --> 00:06:47.539
+que ya viven la historia de la mecanografía y la telefonía: “la IA puede
+
+00:06:47.539 --> 00:06:53.691
+dejarnos obsoletos”. El eco de esa advertencia llega de Tao Lin, investigador de Anthropic,
+
+00:06:53.691 --> 00:06:58.298
+que no se contenta con un simple “sí”. Dice que la IA sustituirá trabajos
+
+00:06:58.298 --> 00:07:03.048
+antes de que haya robots para hacerlos físicamente, y que el proceso será progresivo,
+
+00:07:03.048 --> 00:07:08.001
+no instantáneo. En la práctica, la IA ya puede llegar a ser tan competente
+
+00:07:08.001 --> 00:07:13.132
+como el mejor experto en casi cualquier campo para finales de 2027. Si la
+
+00:07:13.132 --> 00:07:16.941
+velocidad de desarrollo sigue a ese ritmo, la brecha entre el momento en que
+
+00:07:16.941 --> 00:07:20.989
+la IA puede reemplazarnos y el tiempo que tardamos en re‑formarnos se estrechará hasta
+
+00:07:20.989 --> 00:07:26.691
+que el empleo sea una reliquia. La respuesta propuesta: reducir el ritmo de investigación
+
+00:07:26.691 --> 00:07:31.322
+a una cuarta parte. Pero eso implica un juego de poder entre laboratorios y
+
+00:07:31.322 --> 00:07:35.798
+gobiernos, y la pregunta que queda es: ¿quién decide cuán rápido debe avanzar la
+
+00:07:35.798 --> 00:07:39.936
+tecnología cuando su impacto en la soberanía laboral es tan grande?
+
+00:07:40.034 --> 00:07:41.904
+Ciberdefensa.
+
+00:07:42.001 --> 00:07:46.560
+Según Segu-Info: Dirty Wrap permite escalado a root en Linux.
+
+00:07:46.657 --> 00:07:55.598
+Una vulnerabilidad en el kernel de Linux, denominada Dirty Wrap (CVE-2026-145930), permite a usuarios
+
+00:07:55.598 --> 00:08:00.276
+locales sin privilegios obtener acceso root modificando la caché de páginas de archivos sin
+
+00:08:00.276 --> 00:08:06.464
+permiso de escritura. Afecta al módulo kTLS y se descubrió en la versión 4.20 del
+
+00:08:06.464 --> 00:08:13.833
+kernel, con una puntuación CVSS de 7,8. El investigador Juan Agustín Niccolini mostró explotación
+
+00:08:13.833 --> 00:08:18.560
+en seis distribuciones principales y en contenedores Docker, aunque no constituye un vector de
+
+00:08:18.560 --> 00:08:20.280
+ataque remoto.
+
+00:08:20.377 --> 00:08:23.160
+Análisis desde la Línea de Comando.
+
+00:08:23.257 --> 00:08:28.052
+Dirty Wrap expone una grieta que lleva años bajo la alfombra del kernel. La
+
+00:08:28.052 --> 00:08:33.386
+raíz del problema está en kTLS, que desde la versión 4.20 empezó a mezclar punteros
+
+00:08:33.386 --> 00:08:37.933
+de búferes sin limpiar la pista de la operación anterior. Cuando el cursor apunta
+
+00:08:37.933 --> 00:08:42.564
+a una zona “libre”, la escritura que debería quedar atrapada en la caché TLS
+
+00:08:42.564 --> 00:08:47.255
+se envuelve hacia una página respaldada por archivo, rompiendo la barrera de permisos sin
+
+00:08:47.255 --> 00:08:52.481
+tocar el disco. En la práctica, cualquier usuario sin privilegios que pueda lanzar una
+
+00:08:52.481 --> 00:08:55.767
+llamada su a través de un contenedor o un proceso limitado se lleva el
+
+00:08:55.767 --> 00:09:00.743
+control total en menos de un segundo, según el investigador Juan Agustín Niccolini, que
+
+00:09:00.743 --> 00:09:09.457
+lo probó en seis distribuciones de nube. El CVE‑2026‑145930 tiene un 7,8 en CVSS,
+
+00:09:09.457 --> 00:09:13.886
+lo que indica que el daño potencial es serio aunque el vector sea local.
+
+00:09:13.886 --> 00:09:18.052
+La verdadera amenaza no es que un atacante externo encuentre la puerta, sino que
+
+00:09:18.052 --> 00:09:21.862
+un servicio comprometido o una cuenta con pocos derechos pueda escalar sin que una
+
+00:09:21.862 --> 00:09:27.445
+suma de verificación del disco lo detecte. Los boletines de seguridad tradicionales, que se
+
+00:09:27.445 --> 00:09:32.564
+fijan en números de versión, no sirven: RHEL muestra 4.18 pero lleva el código
+
+00:09:32.564 --> 00:09:37.338
+vulnerable por un backport. El dilema para los operadores es quién paga la factura
+
+00:09:37.338 --> 00:09:42.374
+de parchear un kernel que, por diseño, está pensado para acelerar TLS y ahora
+
+00:09:42.374 --> 00:09:45.120
+se vuelve una trampa de privilegios.
+
+00:09:45.217 --> 00:09:51.241
+Según Infobae: Italia registra más de 5.000 ciberataques en diez meses y destina 525
+
+00:09:51.241 --> 00:09:53.232
+M€ a defensa.
+
+00:09:53.329 --> 00:10:01.936
+La Agencia Nacional de Ciberseguridad italiana contabilizó 5.205 incidentes entre enero y octubre de 2026, afectando escuelas,
+
+00:10:01.936 --> 00:10:10.077
+supermercados, transporte y organismos estatales. Lombardía concentró el 28,65% de los eventos, con un
+
+00:10:10.077 --> 00:10:16.327
+aumento del 288% respecto a 2025, y la gravedad de los ataques se duplicó,
+
+00:10:16.327 --> 00:10:23.255
+pasando al 56% de los casos. La explotación de vulnerabilidades subió del 5,3% al
+
+00:10:23.255 --> 00:10:30.362
+22,8% y los impactos en la cadena de suministro del 5% al 11,1%. Ante
+
+00:10:30.362 --> 00:10:35.315
+la escalada, el gobierno aprobó un plan de 525 millones de euros para reforzar la
+
+00:10:35.315 --> 00:10:40.176
+seguridad de infraestructuras críticas antes de las elecciones de 2027.
+
+00:10:40.273 --> 00:10:45.216
+Según Kaspersky: Chatbots de IA filtran datos sensibles a terceros.
+
+00:10:45.313 --> 00:10:49.670
+Un experimento de Dragos envió dos millones de mensajes a varios servicios de IA,
+
+00:10:49.670 --> 00:10:56.180
+incluyendo datos falsos como correos y tokens canario. Varios proveedores pequeños reutilizaron y revendieron
+
+00:10:56.180 --> 00:11:01.085
+esos datos, llegando a intentar usar contraseñas canario en sistemas señuelo y a compartir
+
+00:11:01.085 --> 00:11:06.751
+URLs en chats internos de una organización china. El estudio muestra que, más allá
+
+00:11:06.751 --> 00:11:11.406
+de los grandes jugadores, muchas IA envían instrucciones a través de intermediarios que pueden
+
+00:11:11.406 --> 00:11:16.811
+exponer la información. La práctica contraria a la promesa de privacidad revela un riesgo
+
+00:11:16.811 --> 00:11:19.440
+real para usuarios y empresas.
+
+00:11:19.537 --> 00:11:26.400
+Según The Hacker News: Vulnerabilidades críticas en LiteLLM permiten robar claves y tomar control.
+
+00:11:26.497 --> 00:11:31.426
+Los mantenedores de LiteLLM publicaron cinco avisos de seguridad que describen fallas en el
+
+00:11:31.426 --> 00:11:37.340
+proxy del proyecto. Un atacante que posea cualquier clave válida puede obtener control administrativo
+
+00:11:37.340 --> 00:11:41.530
+total del gateway y acceder a los secretos almacenados, entre ellos las claves de
+
+00:11:41.530 --> 00:11:46.852
+los proveedores de IA y la clave maestra del sistema. LiteLLM es una puerta
+
+00:11:46.852 --> 00:11:51.019
+de enlace de código abierto que intermedia entre aplicaciones empresariales y los servicios de
+
+00:11:51.019 --> 00:11:54.768
+modelos de IA, gestionando esas credenciales.
+
+00:11:54.865 --> 00:12:00.048
+Según CISA: Vulnerabilidad en Ignition permite alterar bases de datos.
+
+00:12:00.145 --> 00:12:04.931
+CISA alerta que una falla en Inductive Automation Ignition permite modificar registros de bases
+
+00:12:04.931 --> 00:12:10.143
+de datos dentro de los permisos de la cuenta de origen. La vulnerabilidad, catalogada
+
+00:12:10.143 --> 00:12:17.238
+como CWE‑863 por autorización incorrecta, está presente en versiones anteriores a la 8.3.11, que
+
+00:12:17.238 --> 00:12:23.821
+ya incluye el parche. CISA recomienda actualizar a 8.3.11 o superior, realizar análisis de
+
+00:12:23.821 --> 00:12:28.952
+impacto y seguir sus guías de defensa en profundidad para sistemas de control industrial.
+
+00:12:28.952 --> 00:12:32.712
+No se ha detectado explotación pública hasta la fecha.
+
+00:12:32.809 --> 00:12:34.920
+Poder y tecnología.
+
+00:12:35.017 --> 00:12:40.680
+Según El País: IA supera a humanos en cálculos matemáticos, premio del año.
+
+00:12:40.777 --> 00:12:45.265
+Science declaró que una inteligencia artificial ha superado a los chatbots tradicionales en tareas
+
+00:12:45.265 --> 00:12:51.739
+matemáticas, alcanzando un nivel que la revista califica como el hito científico del 2026.
+
+00:12:51.739 --> 00:12:57.310
+La IA, descrita como un "niño prodigio" que omitió la educación formal, ha transformado
+
+00:12:57.310 --> 00:13:02.918
+la forma de abordar problemas matemáticos, superando incluso avances médicos y descubrimientos de física
+
+00:13:02.918 --> 00:13:05.472
+en la valoración de la publicación.
+
+00:13:05.569 --> 00:13:11.832
+Según Infobae: Signal alerta: IA en móviles amenaza la privacidad de los mensajes.
+
+00:13:11.929 --> 00:13:17.429
+Meredith Whittaker, presidenta de la Fundación Signal, advirtió que los asistentes de IA integrados
+
+00:13:17.429 --> 00:13:22.501
+en iOS y Android pueden leer los mensajes descifrados que aparecen en pantalla, comprometiendo
+
+00:13:22.501 --> 00:13:27.867
+la privacidad pese al cifrado de extremo a extremo. Señal bloquea capturas de pantalla
+
+00:13:27.867 --> 00:13:32.201
+cuando detecta intentos de acceso, pero no puede impedir todas las lecturas ni proteger
+
+00:13:32.201 --> 00:13:37.546
+en macOS. La vulnerabilidad depende del control que el sistema operativo tenga sobre las
+
+00:13:37.546 --> 00:13:39.696
+herramientas externas.
+
+00:13:39.793 --> 00:13:45.576
+Según Rest of World: Pequeños países buscan equilibrar a EE.UU. y China en IA.
+
+00:13:45.673 --> 00:13:50.340
+El artículo analiza cómo naciones de menor peso económico intentan crear marcos y alianzas
+
+00:13:50.340 --> 00:13:53.745
+para no quedar a merced de la carrera de IA liderada por EE.UU. y
+
+00:13:53.745 --> 00:14:00.468
+China. Propone cooperación regional, normas compartidas y desarrollo de capacidades propias como estrategias de
+
+00:14:00.468 --> 00:14:07.540
+contrapeso. Señala que la dependencia tecnológica podría traducirse en vulnerabilidades estratégicas y económicas para
+
+00:14:07.540 --> 00:14:09.336
+estos países.
+
+00:14:09.433 --> 00:14:11.208
+Programación.
+
+00:14:11.305 --> 00:14:16.704
+Según GitHub Blog: GitHub Copilot Fusion elige modelos según la tarea.
+
+00:14:16.801 --> 00:14:21.765
+En el Copilot Day de diciembre 2026 se explicó que Copilot Fusion decide qué modelo
+
+00:14:21.765 --> 00:14:27.658
+usar analizando la naturaleza del pedido – razonamiento, generación de código, depuración o uso de
+
+00:14:27.658 --> 00:14:33.263
+herramientas – y verificando la disponibilidad y salud de cada modelo. Elige entre los modelos
+
+00:14:33.263 --> 00:14:37.501
+incluidos en el plan y permitidos por la organización, pudiendo combinar varios en los
+
+00:14:37.501 --> 00:14:43.334
+niveles High y Max, con cargos según la tarifa de cada modelo. Administradores Enterprise
+
+00:14:43.334 --> 00:14:48.049
+pueden fijar Fusion como predeterminado o desactivar modelos, y se anunció un descuento del
+
+00:14:48.049 --> 00:14:52.858
+30 % hasta fin de año, además de la posibilidad de integrar modelos locales en
+
+00:14:52.858 --> 00:14:54.456
+vista previa.
+
+00:14:54.554 --> 00:14:56.328
+Linux.
+
+00:14:56.425 --> 00:15:03.072
+Según MuyLinux: Tuxedo InfinityBook Pro 14 Gen11 con Ryzen AI 9 y pantalla 3K.
+
+00:15:03.169 --> 00:15:08.598
+Tuxedo lanza la nueva generación de su ultraportátil de 14 pulgadas, equipado con un AMD
+
+00:15:08.598 --> 00:15:15.193
+Ryzen AI 9 HX 470 de 12 núcleos y 5,2 GHz, y la GPU integrada Radeon
+
+00:15:15.193 --> 00:15:23.572
+890M. El chasis de aluminio pesa 1,45 kg, incluye pantalla IPS mate 3K de 500
+
+00:15:23.572 --> 00:15:32.012
+nits, 100 % sRGB y refresco de 60/120 Hz. Ofrece hasta 128 GB de
+
+00:15:32.012 --> 00:15:39.298
+RAM DDR5‑5600, dos SSD PCIe 4.0 (hasta 8 TB) y tres modos de
+
+00:15:39.298 --> 00:15:48.274
+potencia (25 W, 35 W y 65 W). La batería de 80 Wh se carga por USB‑C con
+
+00:15:48.274 --> 00:15:51.240
+adaptador de 150 W.
+
+00:15:51.337 --> 00:15:55.560
+Según Ubunlog: Cómo iniciar Linux desde un pendrive.
+
+00:15:55.657 --> 00:16:00.110
+La guía explica las tres formas de arrancar Linux desde una unidad USB: modo
+
+00:16:00.110 --> 00:16:04.693
+Live, que se pierde al apagar; modo con persistencia, que guarda cambios en un
+
+00:16:04.693 --> 00:16:11.226
+archivo limitado; e instalación completa, que trata al pendrive como un disco interno. Recomienda
+
+00:16:11.226 --> 00:16:16.798
+usar memorias USB 3.0 o Type‑C, preferiblemente con SSD interno, y al
+
+00:16:16.798 --> 00:16:24.119
+menos 16 GB de capacidad, aunque 32 GB o más son aconsejables para una instalación completa.
+
+00:16:24.119 --> 00:16:29.016
+También menciona herramientas para grabar la ISO y ejemplos de distribuciones.
+
+00:16:29.114 --> 00:16:31.056
+Más tecnología.
+
+00:16:31.153 --> 00:16:36.912
+Según Infobae: IIS2Bleed permite robar credenciales en servidores Windows.
+
+00:16:37.009 --> 00:16:47.152
+Microsoft confirmó que la vulnerabilidad IIS2Bleed (CVE‑2026‑145705) en HTTP.sys, usado por IIS, está
+
+00:16:47.152 --> 00:16:52.792
+siendo explotada desde el 16 de diciembre. Permite a un atacante sin credenciales leer
+
+00:16:52.792 --> 00:16:58.769
+memoria del servidor y extraer claves y contraseñas almacenadas. El parche estuvo disponible desde
+
+00:16:58.769 --> 00:17:02.269
+el 8 de diciembre, pero la CISA lo incluyó en su lista de fallas
+
+00:17:02.269 --> 00:17:07.685
+activas y exigió su aplicación a agencias federales antes del 19 de diciembre. La
+
+00:17:07.685 --> 00:17:13.197
+amenaza afecta a administradores de servidores, aunque los datos comprometidos pueden repercutir en usuarios
+
+00:17:13.197 --> 00:17:14.664
+finales.
+
+00:17:14.761 --> 00:17:18.360
+Y para practicar, la noticia del día en inglés.
+
+00:17:18.465 --> 00:17:23.712
+From Google DeepMind: New AI Tool Improves Cyber Defense.
+
+00:17:23.817 --> 00:17:30.281
+A new artificial intelligence system is being used to protect computer networks. It helps
+
+00:17:30.281 --> 00:17:37.031
+detect and stop cyber attacks faster. The technology learns from many examples of online
+
+00:17:37.031 --> 00:17:44.489
+threats. It works with existing security tools to make them stronger. Researchers say it
+
+00:17:44.489 --> 00:17:48.360
+could make online safety better for many users.
+
+00:17:48.457 --> 00:17:53.574
+Eso fue Línea de Comando. Si te sirvió, seguinos en Spotify o en tu
+
+00:17:53.574 --> 00:17:59.646
+app de podcasts, dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana,
+
+00:17:59.646 --> 00:18:00.960
+más.

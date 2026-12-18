@@ -1,0 +1,502 @@
+WEBVTT
+
+00:00:00.098 --> 00:00:07.011
+Hola, ¿qué tal? Esto es Línea de Comando: tecnología, ciberdefensa y poder. Hoy es
+
+00:00:07.011 --> 00:00:13.824
+miércoles 16 de diciembre. Vienen 19 noticias y el análisis de las 1 que más pesan.
+
+00:00:13.921 --> 00:00:17.838
+Los resúmenes y el análisis están hechos con inteligencia artificial a partir de las
+
+00:00:17.838 --> 00:00:22.824
+noticias, con la mirada de Javier Velazquez. Las fuentes están en las notas del
+
+00:00:22.824 --> 00:00:24.336
+episodio.
+
+00:00:24.434 --> 00:00:26.760
+Inteligencia artificial.
+
+00:00:26.857 --> 00:00:31.032
+Según The Verge: Gemini permite uso gratuito en Mac.
+
+00:00:31.129 --> 00:00:35.427
+Google amplió la función de Gemini que ejecuta tareas repetitivas en segundo plano a
+
+00:00:35.427 --> 00:00:40.162
+usuarios gratuitos de la app para macOS. La herramienta muestra una vista previa en
+
+00:00:40.162 --> 00:00:44.746
+tiempo real y puede extraer datos de PDFs, editar fotos por lotes o generar
+
+00:00:44.746 --> 00:00:50.865
+borradores de publicaciones a partir de imágenes. Inicialmente estaba reservada para suscriptores de AI
+
+00:00:50.865 --> 00:00:55.758
+Plus, Pro y Ultra; ahora está disponible en inglés para cuentas personales mayores de
+
+00:00:55.758 --> 00:01:00.696
+18 años en EE. UU., India, Japón y Corea del Sur.
+
+00:01:00.793 --> 00:01:05.952
+Según Wired: Google Nano Banana 3 permite editar desnudos en fotos.
+
+00:01:06.049 --> 00:01:11.168
+El nuevo modelo de IA de Google, llamado Nano Banana 3, permite modificar imágenes
+
+00:01:11.168 --> 00:01:16.868
+sin necesidad de escribir instrucciones. En una prueba, el autor logró eliminar la ropa
+
+00:01:16.868 --> 00:01:22.678
+interior de una selfie, dejando visible parte del área púbica. La herramienta funciona mediante
+
+00:01:22.678 --> 00:01:27.166
+interacción directa con la imagen, lo que plantea preguntas sobre su uso y posibles
+
+00:01:27.166 --> 00:01:28.656
+abusos.
+
+00:01:28.753 --> 00:01:34.872
+Según ZDNet: Google lanza Gemini, agente IA gratuito para tareas diarias.
+
+00:01:34.969 --> 00:01:39.886
+Google presentó Gemini, un agente de inteligencia artificial que compite con Meta Muse y
+
+00:01:39.886 --> 00:01:46.931
+OpenAI Dots. La herramienta, sin costo, puede redactar correos, organizar el calendario y realizar
+
+00:01:46.931 --> 00:01:51.645
+llamadas a negocios en nombre del usuario. Se integra con los servicios de Google
+
+00:01:51.645 --> 00:01:57.657
+y promete automatizar actividades rutinarias. La empresa lo posiciona como una opción accesible para
+
+00:01:57.657 --> 00:02:01.464
+usuarios y desarrolladores que buscan asistencia proactiva.
+
+00:02:01.561 --> 00:02:07.080
+Según OpenAI: El juicio humano sigue siendo necesario con IA superinteligente.
+
+00:02:07.177 --> 00:02:11.391
+Hemanth Asirvatham y Elliott Mokski analizan por qué, pese a contar con IA de
+
+00:02:11.391 --> 00:02:18.472
+nivel superinteligente, sigue habiendo espacio para la valoración humana al recibir recomendaciones. Argumentan que
+
+00:02:18.472 --> 00:02:21.996
+el costo de delegar decisiones completas a la IA es alto, y que la
+
+00:02:21.996 --> 00:02:28.853
+intervención humana permite filtrar sesgos, contextualizar y asumir responsabilidad. Concluyen que la combinación de
+
+00:02:28.853 --> 00:02:34.392
+consejo algorítmico y juicio humano es más segura y eficaz que la automatización total.
+
+00:02:34.489 --> 00:02:40.104
+Según Google DeepMind: DeepMind lanza Lyria 4 para co‑producción musical.
+
+00:02:40.201 --> 00:02:44.892
+Google DeepMind presentó Lyria 4, la última versión de su modelo de generación de
+
+00:02:44.892 --> 00:02:50.282
+música que permite a usuarios y creadores colaborar en tiempo real. El sistema evoluciona
+
+00:02:50.282 --> 00:02:55.330
+más allá de la simple composición automática, ofreciendo herramientas de edición y adaptación al
+
+00:02:55.330 --> 00:03:00.996
+estilo del interlocutor. Según la empresa, Lyria 4 reduce la latencia y amplía la
+
+00:03:00.996 --> 00:03:06.936
+variedad tonal, facilitando su integración en flujos de trabajo creativos y plataformas de audio.
+
+00:03:07.033 --> 00:03:13.296
+Según Hugging Face: NVIDIA y Hugging Face lanzan modelo tabular para LLMs.
+
+00:03:13.393 --> 00:03:19.048
+Kumo-Labs, una colaboración entre NVIDIA y Hugging Face, presentó un modelo de predicción tabular
+
+00:03:19.048 --> 00:03:22.488
+que permite a los grandes modelos de lenguaje aprender en contexto a partir de
+
+00:03:22.488 --> 00:03:29.974
+datos estructurados. El modelo, llamado Tabular Language Prediction, integra técnicas de aprendizaje por in-context
+
+00:03:29.974 --> 00:03:35.569
+y está pensado para tareas como clasificación y regresión sobre tablas. Se ofrece como
+
+00:03:35.569 --> 00:03:40.129
+parte de la plataforma Hugging Face, facilitando su uso en entornos de desarrollo y
+
+00:03:40.129 --> 00:03:41.616
+producción.
+
+00:03:41.713 --> 00:03:46.968
+Según WWWhat's new: Cómo funciona la asistencia jurídica gratuita en España.
+
+00:03:47.065 --> 00:03:51.672
+Tenés derecho a asistencia jurídica gratuita si tus ingresos familiares no superan entre dos
+
+00:03:51.672 --> 00:03:56.518
+y tres veces el IPREM y no poseés patrimonio suficiente, salvo casos especiales como
+
+00:03:56.518 --> 00:04:01.968
+víctimas de violencia de género o terrorismo, que la reciben sin filtro de ingresos.
+
+00:04:01.968 --> 00:04:07.075
+El IPREM de 2026 es 600 €/mes, y el límite varía según
+
+00:04:07.075 --> 00:04:11.384
+el número de miembros del hogar: 2 × IPREM si vivís solo, 2,5 ×
+
+00:04:11.384 --> 00:04:14.396
+si son menos de cuatro, y 3 × si son cuatro o más o
+
+00:04:14.396 --> 00:04:19.991
+familia numerosa. La Comisión de Asistencia Jurídica Gratuita de cada territorio puede ampliar el
+
+00:04:19.991 --> 00:04:24.192
+límite hasta 5 × IPREM por circunstancias excepcionales.
+
+00:04:24.290 --> 00:04:27.168
+Google, Microsoft y NVIDIA.
+
+00:04:27.265 --> 00:04:32.808
+Según Xataka: Google lanza Gemini Agent, asistente proactivo limitado.
+
+00:04:32.905 --> 00:04:37.905
+Google presentó Gemini Agent, una nueva pestaña dentro de Gemini que actúa como asistente
+
+00:04:37.905 --> 00:04:44.319
+proactivo, capaz de resumir agendas, detectar conflictos y ejecutar tareas en segundo plano. El
+
+00:04:44.319 --> 00:04:49.879
+servicio es gratuito y se despliega inicialmente en EE. UU., Canadá, Australia y Corea del
+
+00:04:49.879 --> 00:04:55.998
+Sur, sin fechas de llegada para España o Europa. Se integra con Gmail, Calendar,
+
+00:04:55.998 --> 00:05:01.831
+Drive, Google Pay y permite interacción vía web, app, iMessage y correo electrónico, pero
+
+00:05:01.831 --> 00:05:04.128
+no con WhatsApp o Telegram.
+
+00:05:04.225 --> 00:05:09.336
+Según The Verge: Google renueva Gemini con modo agente similar a Muse.
+
+00:05:09.433 --> 00:05:14.397
+Google está remodelando Gemini, pasando de la versión Spark a un nuevo agente accesible
+
+00:05:14.397 --> 00:05:19.157
+en la pestaña "Agent". El cambio busca equiparar el producto a los agentes de
+
+00:05:19.157 --> 00:05:24.550
+IA de Meta, como Muse, y ahora se ofrece de forma gratuita. La actualización
+
+00:05:24.550 --> 00:05:29.347
+pretende que Gemini sea más proactivo y personal, intentando recuperar terreno en la carrera
+
+00:05:29.347 --> 00:05:31.152
+de agentes de IA.
+
+00:05:31.249 --> 00:05:37.632
+Según Google Blog: Google lanza Gemini Decision 2 con mejoras de contexto y multimodalidad.
+
+00:05:37.730 --> 00:05:42.623
+Google anunció Gemini Decision 2, una actualización de su Decisions API que promete mayor
+
+00:05:42.623 --> 00:05:48.667
+velocidad y rendimiento en tareas de largo contexto, multimodales y de enrutamiento. El nuevo
+
+00:05:48.667 --> 00:05:53.882
+modelo se posiciona como una frontera tecnológica para aplicaciones que requieren procesar grandes volúmenes
+
+00:05:53.882 --> 00:06:00.012
+de información y combinar texto, imágenes y otros datos. La mejora busca reducir latencias
+
+00:06:00.012 --> 00:06:04.008
+y ampliar la capacidad de respuesta en entornos de IA empresarial.
+
+00:06:04.106 --> 00:06:05.976
+Ciberdefensa.
+
+00:06:06.073 --> 00:06:11.568
+Según Segu-Info: Redsys e Indra confirman robo de medio millón de tarjetas.
+
+00:06:11.665 --> 00:06:16.844
+Redsys, la infraestructura que procesa los pagos de los bancos españoles, detectó una intrusión
+
+00:06:16.844 --> 00:06:22.758
+durante el Black Friday y Cyber Monday. Los atacantes extrajeron número, fecha de caducidad
+
+00:06:22.758 --> 00:06:27.925
+y CVV de al menos 500.000 tarjetas introducidas manualmente en compras online, pero no el
+
+00:06:27.925 --> 00:06:33.151
+nombre del titular. Hasta ahora no se han identificado operaciones fraudulentas y no existe
+
+00:06:33.151 --> 00:06:38.139
+un canal para que los usuarios verifiquen si su tarjeta está comprometida. La falta
+
+00:06:38.139 --> 00:06:42.258
+de autenticación reforzada en pagos menores y en comercios fuera del EEE facilita el
+
+00:06:42.258 --> 00:06:44.472
+uso de los datos robados.
+
+00:06:44.569 --> 00:06:47.352
+Análisis desde la Línea de Comando.
+
+00:06:47.449 --> 00:06:52.830
+Redsys, el “cerebro” que dirige los pagos de los bancos españoles, detectó una intrusión
+
+00:06:52.830 --> 00:06:57.482
+justo en la tormenta de compras del Black Friday y Cyber Monday. La brecha
+
+00:06:57.482 --> 00:07:02.447
+expuso número, vencimiento y CVV de medio millón de tarjetas, pero no el nombre
+
+00:07:02.447 --> 00:07:07.304
+del titular. Para el programador la moraleja es clara: si el flujo de datos
+
+00:07:07.304 --> 00:07:11.780
+no lleva autenticación fuerte, cualquier script que se cuela en la cadena puede extraerlo
+
+00:07:11.780 --> 00:07:16.697
+sin necesidad de un exploit sofisticado. La ausencia de verificación de nombre en la
+
+00:07:16.697 --> 00:07:20.506
+mayoría de los comercios online convierte esos tres campos en la llave maestra que
+
+00:07:20.506 --> 00:07:25.982
+los criminales ya están usando, sobre todo en transacciones bajo 30 euros, donde la PSD2
+
+00:07:25.982 --> 00:07:31.637
+permite omitir la autenticación reforzada. Desde la perspectiva de la defensa, la falta de
+
+00:07:31.637 --> 00:07:34.828
+canales de consulta para los usuarios deja a los bancos y a Indra en
+
+00:07:34.828 --> 00:07:39.435
+el mismo silencio que los atacantes: la detección tardía y la imposibilidad de confirmar
+
+00:07:39.435 --> 00:07:44.828
+el daño. Y en el terreno del poder, el escándalo plantea una pregunta incómoda: ¿
+
+00:07:44.828 --> 00:07:48.863
+quién vigila a los guardianes de la infraestructura financiera cuando el propio Estado delega
+
+00:07:48.863 --> 00:07:54.672
+la seguridad a empresas privadas? La respuesta sigue sin estar en la pantalla.
+
+00:07:54.769 --> 00:07:59.712
+Según INCIBE: Clibo Manager expone datos de clubes y usuarios.
+
+00:07:59.809 --> 00:08:05.035
+INCIBE ha publicado seis vulnerabilidades de alta severidad en Clibo Manager 1.25
+
+00:08:05.035 --> 00:08:10.652
+.8.13, una plataforma para la gestión de clubes deportivos. Los fallos
+
+00:08:10.652 --> 00:08:16.771
+permiten a usuarios autenticados acceder sin autorización a datos personales, hashes de contraseñas, claves
+
+00:08:16.771 --> 00:08:22.390
+de pago Redsys y documentos de miembros, además de descargar códigos QR de abonos.
+
+00:08:22.390 --> 00:08:27.057
+Las vulnerabilidades fueron descubiertas por Bruno López Trigo y corregidas por Quantico Web en
+
+00:08:27.057 --> 00:08:29.640
+septiembre de 2026.
+
+00:08:29.737 --> 00:08:34.106
+Según The Hacker News: Ataque a cadena de suministro filtra secretos en logs de
+
+00:08:34.106 --> 00:08:36.216
+GitHub Actions.
+
+00:08:36.313 --> 00:08:40.896
+Investigadores de ciberseguridad detectaron un ataque a la cadena de suministro que comprometió el
+
+00:08:40.896 --> 00:08:47.704
+repositorio "bex-co/bex". Los atacantes insertaron hooks de recolección de credenciales en cuatro
+
+00:08:47.704 --> 00:08:51.430
+scripts de CI y modificaron el redactor de logs del repositorio para que los
+
+00:08:51.430 --> 00:08:56.537
+datos robados se publicaran en los logs de GitHub Actions. De esta forma, la
+
+00:08:56.537 --> 00:09:01.320
+información confidencial quedó expuesta en los registros públicos de la plataforma.
+
+00:09:01.417 --> 00:09:03.528
+Poder y tecnología.
+
+00:09:03.625 --> 00:09:08.736
+Según El País: IA controla tu PC y automatiza tareas rutinarias.
+
+00:09:08.833 --> 00:09:13.047
+El autor describe cómo delega a una inteligencia artificial el manejo de su ordenador
+
+00:09:13.047 --> 00:09:19.033
+cada mañana. La IA abre el correo, filtra los mensajes importantes, resume y redacta
+
+00:09:19.033 --> 00:09:26.640
+respuestas, busca archivos y extrae información. También consulta fuentes para redactar artículos, verifica datos
+
+00:09:26.640 --> 00:09:31.581
+y organiza el contenido. El objetivo es ahorrar tiempo y evitar la acumulación de
+
+00:09:31.581 --> 00:09:33.624
+tareas repetitivas.
+
+00:09:33.721 --> 00:09:39.504
+Según elDiario.es: Juez obliga a Proton a bloquear webs indicadas por LaLiga.
+
+00:09:39.601 --> 00:09:43.196
+Un juez de Córdoba ordenó a la empresa suiza Proton que bloquee los sitios
+
+00:09:43.196 --> 00:09:48.101
+web que LaLiga señale por supuesta retransmisión pirata de fútbol, aunque reconoce que esas
+
+00:09:48.101 --> 00:09:54.349
+listas pueden contener errores y afectar a páginas legítimas. LaLiga entrega a operadoras direcciones
+
+00:09:54.349 --> 00:09:59.075
+IP que considera vinculadas a la piratería, lo que ha dejado inaccesibles servicios como
+
+00:09:59.075 --> 00:10:05.551
+Redsys, X, Steam y diversas instituciones. Si Proton no cumple, el tribunal remitirá el
+
+00:10:05.551 --> 00:10:09.864
+caso a la Fiscalía; la compañía ya ha recurrido la medida.
+
+00:10:09.961 --> 00:10:15.888
+Según Infobae: SpaceX busca licencias de 800 MHz para Starlink Mobile.
+
+00:10:15.985 --> 00:10:21.092
+SpaceX acordó comprar una franja de espectro de 800 MHz a Grain Management, con el
+
+00:10:21.092 --> 00:10:26.471
+objetivo de usarla para ofrecer telefonía móvil a través de Starlink. La compra, que
+
+00:10:26.471 --> 00:10:31.388
+aún necesita la aprobación de la FCC, permitiría cubrir mejor interiores y competir con
+
+00:10:31.388 --> 00:10:38.149
+AT&T, T‑Mobile y Verizon. AT&T solicitó una revisión más estricta para evitar que SpaceX
+
+00:10:38.149 --> 00:10:44.971
+acumule licencias sin utilizarlas. SpaceX calificó la objeción como una teoría conspirativa y afirmó
+
+00:10:44.971 --> 00:10:49.680
+que su tecnología será más eficiente que la de los operadores tradicionales.
+
+00:10:49.777 --> 00:10:51.552
+Programación.
+
+00:10:51.649 --> 00:10:57.864
+Según GitHub Blog: GitHub Copilot Fusion reduce energía y costo en pruebas de código.
+
+00:10:57.961 --> 00:11:01.783
+Un análisis conjunto de GitHub y el AI for Good Lab muestra que Copilot
+
+00:11:01.783 --> 00:11:07.806
+Fusion Max consume un 41 % menos de energía y cuesta 58 % menos por intento
+
+00:11:07.806 --> 00:11:11.783
+que su competidor Opus 5.5 Max con Claude Code en el benchmark
+
+00:11:11.783 --> 00:11:18.256
+Terminal‑Bench 4.1. El modelo logra una tasa de éxito del 71,2 % frente
+
+00:11:18.256 --> 00:11:27.399
+al 65,8 % del rival, usando 471 Wh frente a 800 Wh por intento. La medición se
+
+00:11:27.399 --> 00:11:34.185
+basa en estimaciones de consumo por tokens y se realizó sobre 330 intentos en 66 tareas.
+
+00:11:34.185 --> 00:11:38.887
+Un 80 % de más de mil usuarios de GitHub encuestados mostró interés en herramientas
+
+00:11:38.887 --> 00:11:42.120
+que mejoren la eficiencia energética del código.
+
+00:11:42.217 --> 00:11:43.992
+Python.
+
+00:11:44.089 --> 00:11:50.520
+Según Python Insider: Python 3.16.0 alpha 3 introduce el operador ??
+
+00:11:50.617 --> 00:11:55.331
+Python Insider anunció la disponibilidad de la tercera versión alpha de Python 3.
+
+00:11:55.331 --> 00:12:01.127
+16.0. Esta versión incorpora el nuevo operador ??, que permite especificar un valor
+
+00:12:01.127 --> 00:12:07.460
+alternativo cuando una expresión resulta None. Es una mejora sintáctica dirigida a simplificar patrones
+
+00:12:07.460 --> 00:12:12.317
+de manejo de valores nulos en el código. La versión sigue en fase alpha,
+
+00:12:12.317 --> 00:12:16.032
+por lo que está pensada para pruebas y feedback de la comunidad.
+
+00:12:16.130 --> 00:12:17.904
+Linux.
+
+00:12:18.001 --> 00:12:22.992
+Según Ubunlog: Eric Eickmeyer deja Ubuntu tras conflictos de gobernanza.
+
+00:12:23.089 --> 00:12:28.780
+El principal desarrollador de Ubuntu Studio y responsable técnico de Edubuntu, Eric Eickmeyer, anunció
+
+00:12:28.780 --> 00:12:35.265
+su salida del proyecto Ubuntu el 12 de diciembre de 2026. Cita problemas de gestión, falta
+
+00:12:35.265 --> 00:12:40.075
+de imparcialidad y ausencia de procesos claros en la gobernanza, además de disputas sobre
+
+00:12:40.075 --> 00:12:45.039
+moderación y acceso a cargos del consejo. El Consejo de la Comunidad asegura que
+
+00:12:45.039 --> 00:12:50.208
+mantendrá las versiones en soporte y busca nuevos colaboradores para ambos proyectos.
+
+00:12:50.305 --> 00:12:53.904
+Y para practicar, la noticia del día en inglés.
+
+00:12:54.009 --> 00:12:59.400
+From Infobae: Company Plans Mobile Service with Satellite Network.
+
+00:12:59.505 --> 00:13:03.936
+A space launch company wants to become a mobile phone operator in the United
+
+00:13:03.936 --> 00:13:09.511
+States. It is trying to buy radio frequencies that help phone calls and data
+
+00:13:09.511 --> 00:13:17.400
+work inside buildings. The purchase still needs approval from the communications regulator. Another big
+
+00:13:17.400 --> 00:13:23.219
+phone company asked the regulator to check the deal carefully. The company says its
+
+00:13:23.219 --> 00:13:28.844
+new service will first help remote areas and later also city and suburban places,
+
+00:13:28.844 --> 00:13:32.568
+using both satellites and ground antennas.
+
+00:13:32.665 --> 00:13:37.782
+Eso fue Línea de Comando. Si te sirvió, seguinos en Spotify o en tu
+
+00:13:37.782 --> 00:13:43.854
+app de podcasts, dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana,
+
+00:13:43.854 --> 00:13:45.168
+más.

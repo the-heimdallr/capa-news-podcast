@@ -1,0 +1,535 @@
+WEBVTT
+
+00:00:00.098 --> 00:00:07.047
+Hola, ¿qué tal? Esto es Línea de Comando: tecnología, ciberdefensa y poder. Hoy es
+
+00:00:07.047 --> 00:00:13.536
+lunes 14 de diciembre. Vienen 20 noticias y el análisis de las 1 que más pesan.
+
+00:00:13.633 --> 00:00:17.550
+Los resúmenes y el análisis están hechos con inteligencia artificial a partir de las
+
+00:00:17.550 --> 00:00:22.536
+noticias, con la mirada de Javier Velazquez. Las fuentes están en las notas del
+
+00:00:22.536 --> 00:00:24.048
+episodio.
+
+00:00:24.146 --> 00:00:26.472
+Inteligencia artificial.
+
+00:00:26.569 --> 00:00:31.488
+Según Xataka: Taiwán registra crecimiento récord impulsado por IA.
+
+00:00:31.585 --> 00:00:37.966
+Según el DGBAS, el PIB de Taiwán crecerá 13,28 % en 2026, la mayor tasa
+
+00:00:37.966 --> 00:00:47.571
+desde 1978, y sus exportaciones podrían alcanzar 938.640 millones de dólares. El impulso proviene del
+
+00:00:47.571 --> 00:00:51.499
+papel central de la isla en la cadena de suministro de IA, con TSMC
+
+00:00:51.499 --> 00:00:56.011
+fabricando la mayor parte de los chips avanzados y suministrando más del 90 % de
+
+00:00:56.011 --> 00:01:01.154
+los servidores de IA a nivel mundial. Sin embargo, el país depende fuertemente de
+
+00:01:01.154 --> 00:01:06.654
+este sector: más del 20 % del PIB y el 44 % de sus exportaciones son
+
+00:01:06.654 --> 00:01:11.452
+bienes TIC, lo que lo expone a posibles restricciones estadounidenses y a una regulación
+
+00:01:11.452 --> 00:01:13.584
+más estricta de la IA.
+
+00:01:13.681 --> 00:01:19.392
+Según WWWhat's new: Ledger alerta vulnerabilidad en direcciones Taproot antiguas.
+
+00:01:19.489 --> 00:01:24.894
+Ledger confirmó un fallo que expone direcciones Bitcoin Taproot (bc1p) en versiones de su
+
+00:01:24.894 --> 00:01:29.701
+app anteriores a la 2.6.0. Recomienda mover los fondos a
+
+00:01:29.701 --> 00:01:35.880
+una dirección SegWit nativa (bc1q) de inmediato y actualizar solo desde la aplicación oficial,
+
+00:01:35.880 --> 00:01:41.189
+advirtiendo sobre intentos de phishing. El problema afecta solo a cuentas que enviaron desde
+
+00:01:41.189 --> 00:01:47.130
+Taproot; la frase de recuperación y otras tipos de direcciones permanecen seguras. Se estima
+
+00:01:47.130 --> 00:01:52.761
+que alrededor de 1.211 BTC podrían estar en riesgo, aunque solo 1,1 BTC se
+
+00:01:52.761 --> 00:01:55.248
+han reportado como vaciados.
+
+00:01:55.345 --> 00:01:58.128
+Análisis desde la Línea de Comando.
+
+00:01:58.225 --> 00:02:02.213
+Ledger admitió que sus versiones antiguas de la app de Bitcoin dejan al descubierto
+
+00:02:02.213 --> 00:02:07.794
+las direcciones Taproot (bc1p). No es un bug que haga “volar” la frase de
+
+00:02:07.794 --> 00:02:12.199
+recuperación; lo que se expone es la lista de salidas que ya enviaron fondos,
+
+00:02:12.199 --> 00:02:16.723
+y sólo esas pueden ser drenadas. El parche llegó en la 2.6
+
+00:02:16.723 --> 00:02:21.032
+.0 y, según el aviso, basta con mover los bitcoins a una dirección
+
+00:02:21.032 --> 00:02:27.854
+SegWit nativa (bc1q) con suficiente fee y verificarla en pantalla. El mensaje también advierte
+
+00:02:27.854 --> 00:02:33.270
+de phishing: la actualización solo debe hacerse desde la app oficial. El riesgo real
+
+00:02:33.270 --> 00:02:38.270
+lo vive quien usó un Nano S, Nano X, Gen5, Flex o Stax para
+
+00:02:38.270 --> 00:02:43.711
+enviar desde una Taproot antes del parche: alrededor de 1.211 BTC estarían “en la
+
+00:02:43.711 --> 00:02:50.211
+mira”, aunque ya se detectaron 22 direcciones vaciadas, sumando poco más de un bitcoin. La
+
+00:02:50.211 --> 00:02:55.901
+vulnerabilidad no afecta a direcciones SegWit nativas, anidadas o heredadas, ni a cuentas Taproot
+
+00:02:55.901 --> 00:03:02.151
+que sólo recibieron fondos. Para el usuario, la lección es clara: no reutilices direcciones
+
+00:03:02.151 --> 00:03:07.473
+y revisa siempre la versión del firmware. Para Ledger, el susto refuerza la dependencia
+
+00:03:07.473 --> 00:03:13.675
+de la confianza; dos incidentes en meses (robos de 86 M USD en octubre) demuestran
+
+00:03:13.675 --> 00:03:18.497
+que la reputación es su activo más vulnerable. ¿Cuántas veces más tendrás que mover
+
+00:03:18.497 --> 00:03:22.728
+fondos antes de que el “cambio” sea realmente una mejora?
+
+00:03:22.825 --> 00:03:28.632
+Según Google DeepMind: AlphaFold Kinome revela la arquitectura de señalización celular.
+
+00:03:28.729 --> 00:03:34.074
+DeepMind presenta AlphaFold Kinome, una herramienta que usa estructuras 3D de proteínas para mapear
+
+00:03:34.074 --> 00:03:39.667
+las rutas de señalización de quinasas en seis especies. El proyecto permite visualizar cómo
+
+00:03:39.667 --> 00:03:43.941
+se conectan los componentes internos de la célula y facilita la identificación de posibles
+
+00:03:43.941 --> 00:03:50.712
+dianas terapéuticas. La base de datos está disponible públicamente para la comunidad científica.
+
+00:03:50.810 --> 00:03:53.688
+Google, Microsoft y NVIDIA.
+
+00:03:53.785 --> 00:03:59.760
+Según Xataka: Modder duplica VRAM de GTX 970 con plancha y soldadura.
+
+00:03:59.857 --> 00:04:06.274
+Un usuario de Reddit llamado Think286 convirtió una GeForce GTX 970 de segunda mano
+
+00:04:06.274 --> 00:04:10.012
+en una GPU de 8 GB de VRAM usando una plancha de ropa y una
+
+00:04:10.012 --> 00:04:16.129
+estación de aire caliente. Reemplazó ocho chips de 512 MB por módulos de 1 GB de
+
+00:04:16.129 --> 00:04:21.545
+Samsung, realizando reballing con soldadura sin plomo y manteniendo la PCB a 120 C. La
+
+00:04:21.545 --> 00:04:25.938
+VBIOS original ya contenía un perfil de 8 GB, por lo que no fue necesario
+
+00:04:25.938 --> 00:04:32.010
+modificar el firmware. El proyecto costó alrededor de 70 dólares, incluido el hardware y las
+
+00:04:32.010 --> 00:04:33.672
+herramientas.
+
+00:04:33.769 --> 00:04:38.880
+Según Google Blog: Nano Banana 3 y sus tendencias más destacadas.
+
+00:04:38.977 --> 00:04:44.977
+Google recorre las 14 tendencias que marcaron 2026 con Nano Banana 3, entre ellas la creación
+
+00:04:44.977 --> 00:04:50.153
+de mundos miniaturizados y la aparición de carteles de viajes en formato diminuto. El
+
+00:04:50.153 --> 00:04:54.701
+blog destaca cómo estas ideas están redefiniendo la interacción con entornos virtuales y la
+
+00:04:54.701 --> 00:05:01.392
+estética digital. Cada tendencia muestra la evolución del ecosistema Nano Banana durante el año.
+
+00:05:01.489 --> 00:05:07.224
+Según NVIDIA Blog: NVIDIA Omniverse integra IA frontier para crear simulaciones.
+
+00:05:07.321 --> 00:05:13.119
+NVIDIA muestra cómo desarrolladores usan modelos de IA avanzados, como GPT‑6 Astra, junto a
+
+00:05:13.119 --> 00:05:18.238
+las librerías de Omniverse para generar simulaciones físicas y visuales mediante instrucciones en lenguaje
+
+00:05:18.238 --> 00:05:23.378
+natural. En el ejemplo de Sparsha Srinath, un café virtual se construyó en cinco
+
+00:05:23.378 --> 00:05:28.593
+días, con un gasto de 40 dólares en GPU L40S a través de NVIDIA Brev,
+
+00:05:28.593 --> 00:05:33.890
+y se corrigieron colisiones usando activos de Hugging Face. Otro caso ilustra a Michael
+
+00:05:33.890 --> 00:05:38.438
+LaFleche diseñando y probando un brazo robótico para dos pasajeros mediante IA y la
+
+00:05:38.438 --> 00:05:44.520
+plataforma Onshape, generando CAD, verificando errores y produciendo un video renderizado.
+
+00:05:44.617 --> 00:05:48.720
+Según Google Blog: Una década de IA en salud de Google.
+
+00:05:48.817 --> 00:05:54.091
+Google celebra diez años desde su estudio sobre detección de retinopatía diabética, resaltando la
+
+00:05:54.091 --> 00:05:59.672
+evolución de la investigación en salud impulsada por inteligencia artificial. El blog recuenta los
+
+00:05:59.672 --> 00:06:05.041
+avances logrados en publicaciones revisadas por pares, mostrando cómo los algoritmos han mejorado la
+
+00:06:05.041 --> 00:06:10.910
+precisión y la escalabilidad de diagnósticos médicos. También se menciona la ampliación de proyectos
+
+00:06:10.910 --> 00:06:17.112
+a otras áreas clínicas, aunque sin entrar en detalles específicos sobre resultados o impactos.
+
+00:06:17.210 --> 00:06:19.080
+Ciberdefensa.
+
+00:06:19.177 --> 00:06:25.032
+Según Segu-Info: ARTEX automatiza ataques contra IIS y ASP.NET.
+
+00:06:25.129 --> 00:06:30.046
+Microsoft Threat Intelligence informó que la plataforma de pentesting ARTEX, basada en IA y
+
+00:06:30.046 --> 00:06:35.082
+código abierto, está siendo usada por grupos criminales y estatales para automatizar todo el
+
+00:06:35.082 --> 00:06:41.115
+ciclo de ataque, desde reconocimiento hasta acceso persistente, en minutos. El backend en Go
+
+00:06:41.115 --> 00:06:46.734
+y la interfaz en Next.js permiten integrar herramientas como Nmap, Metasploit y Hashcat,
+
+00:06:46.734 --> 00:06:51.329
+y compartir un grafo de conocimiento entre agentes. A pesar de que el código
+
+00:06:51.329 --> 00:06:56.889
+fuente original fue retirado, siguen circulando forks, y la empresa china ThreatBook lanzó una
+
+00:06:56.889 --> 00:06:59.616
+versión comercial llamada ARTEX Pro.
+
+00:06:59.713 --> 00:07:05.136
+Según INCIBE: IIS permite eludir autenticación por rutas equivalentes.
+
+00:07:05.233 --> 00:07:11.400
+Una vulnerabilidad crítica en Internet Information Services (IIS) permite que un atacante remoto sin
+
+00:07:11.400 --> 00:07:16.447
+credenciales evada las restricciones de acceso cuando la aplicación usa autenticación por formularios de
+
+00:07:16.447 --> 00:07:24.659
+ASP.NET. Manipulando la URL, se puede acceder a recursos protegidos, obtener datos sensibles, provocar
+
+00:07:24.659 --> 00:07:31.564
+denegación de servicio o, en configuraciones específicas, ejecutar código en el servidor. Microsoft la
+
+00:07:31.564 --> 00:07:36.231
+califica como alta, ya la está explotando activamente y recomienda aplicar los parches de
+
+00:07:36.231 --> 00:07:40.800
+diciembre de 2026 y reiniciar los servidores afectados.
+
+00:07:40.897 --> 00:07:46.608
+Según The Hacker News: Hackers chinos usan inundaciones Nepal-Tíbet para phishing.
+
+00:07:46.705 --> 00:07:51.122
+Un actor de amenaza vinculado a China está aprovechando la tragedia de las inundaciones
+
+00:07:51.122 --> 00:07:58.036
+de agosto de 2026 en Nepal y Tíbet para lanzar campañas de spear‑phishing contra organizaciones tibetanas.
+
+00:07:58.036 --> 00:08:03.679
+El objetivo es instalar el implante Sliver, una herramienta de acceso remoto. La operación
+
+00:08:03.679 --> 00:08:09.203
+ha sido atribuida al grupo de ciberespionaje conocido como StormBamboo, antes llamado StormCloud, y
+
+00:08:09.203 --> 00:08:12.936
+que también se relaciona con la denominación Bronze Highland.
+
+00:08:13.033 --> 00:08:15.144
+Poder y tecnología.
+
+00:08:15.241 --> 00:08:20.712
+Según El País: Centros de datos europeos podrían igualar consumo de Alemania.
+
+00:08:20.809 --> 00:08:26.035
+Una investigación de Investigate Europe y varios medios, incluido El País, advierte que los
+
+00:08:26.035 --> 00:08:30.750
+planes de la UE para impulsar la IA podrían generar 120 millones de toneladas anuales
+
+00:08:30.750 --> 00:08:36.259
+de gases de efecto invernadero, equivalentes a las emisiones de Bélgica. Si se construyen
+
+00:08:36.259 --> 00:08:41.640
+las más de 800 instalaciones proyectadas, las emisiones se multiplicarían por ocho y el consumo
+
+00:08:41.640 --> 00:08:46.128
+eléctrico por diez, alcanzando niveles comparables al de Alemania.
+
+00:08:46.225 --> 00:08:51.768
+Según Rest of World: Nvidia reinstaura a Huang tras presión de la Casa Blanca.
+
+00:08:51.865 --> 00:08:55.877
+El consejo de Nvidia revocó el despido de su CEO Jensen Huang apenas once
+
+00:08:55.877 --> 00:09:01.398
+días después, tras recibir indicios de la Casa Blanca. La maniobra ha sido interpretada
+
+00:09:01.398 --> 00:09:05.160
+como una señal de que EE. UU. busca frenar una carrera de IA que percibe
+
+00:09:05.160 --> 00:09:09.684
+como de suma cero con China. El regreso de Huang reaviva el debate sobre
+
+00:09:09.684 --> 00:09:14.424
+la influencia gubernamental en decisiones corporativas del sector tecnológico.
+
+00:09:14.521 --> 00:09:20.568
+Según El País: Etiquetas Bluetooth: cómo localizan objetos y su riesgo de privacidad.
+
+00:09:20.665 --> 00:09:24.987
+Los dispositivos de rastreo por Bluetooth, como los AirTag de Apple y sus competidores
+
+00:09:24.987 --> 00:09:30.356
+de Samsung, Motorola, Chipolo y Pebblebee, se adhieren a objetos para transmitir su última
+
+00:09:30.356 --> 00:09:35.996
+posición al móvil del usuario. Funcionan mediante señales de corto alcance que son captadas
+
+00:09:35.996 --> 00:09:41.020
+por dispositivos cercanos y enviadas a la nube. La conveniencia de encontrar llaves o
+
+00:09:41.020 --> 00:09:45.258
+carteras viene acompañada de dudas sobre el seguimiento no autorizado y la exposición de
+
+00:09:45.258 --> 00:09:47.712
+datos de ubicación a terceros.
+
+00:09:47.809 --> 00:09:53.856
+Según elDiario.es: Fallas en sistemas de inmigración exponen millones de pasaportes.
+
+00:09:53.953 --> 00:09:59.358
+Un investigador de ciberseguridad descubrió que vulnerabilidades en los sistemas de inmigración de Nigeria,
+
+00:09:59.358 --> 00:10:06.298
+Etiopía, Ghana, Zambia, Fiyi y Sri Lanka dejaron al descubierto documentos de identificación, solicitudes
+
+00:10:06.298 --> 00:10:11.582
+de visado, huellas dactilares y planes de viaje de millones de personas. Entre los
+
+00:10:11.582 --> 00:10:17.248
+datos filtrados aparecen pasaportes de figuras públicas como Emmanuel Macron, Bill Gates, Angelina Jolie
+
+00:10:17.248 --> 00:10:21.677
+y miembros de la realeza europea. La brecha, que afectó a más de tres
+
+00:10:21.677 --> 00:10:27.094
+millones de solicitudes, ya habría sido corregida y, según la información disponible, no se
+
+00:10:27.094 --> 00:10:29.664
+reportan afectados españoles.
+
+00:10:29.761 --> 00:10:31.536
+Python.
+
+00:10:31.633 --> 00:10:36.840
+Según Real Python: Cómo usar np.arange() en NumPy.
+
+00:10:36.937 --> 00:10:42.068
+np.arange() genera un ndarray con valores espaciados uniformemente a partir de los parámetros
+
+00:10:42.068 --> 00:10:47.542
+start, stop y step, y opcionalmente define el tipo de dato. La función requiere
+
+00:10:47.542 --> 00:10:52.423
+al menos uno de esos parámetros y lanza ZeroDivisionError si step es cero. Se
+
+00:10:52.423 --> 00:10:57.101
+incluye también los argumentos device y like para interoperabilidad, aunque no se usan en
+
+00:10:57.101 --> 00:11:02.542
+el tutorial. El ejemplo está probado con NumPy 2.5.5 y
+
+00:11:02.542 --> 00:11:06.576
+Python 3.15, y la instalación se realiza vía pip.
+
+00:11:06.674 --> 00:11:08.616
+Más tecnología.
+
+00:11:08.713 --> 00:11:14.352
+Según Hipertextual: Windows 11 probó soporte preliminar para temas dinámicos.
+
+00:11:14.449 --> 00:11:19.247
+Microsoft habría subido a la Store varios paquetes de temas dinámicos para Windows 11,
+
+00:11:19.247 --> 00:11:24.411
+pero los retiró rápidamente. Los usuarios que los instalaron reportan que el sistema no
+
+00:11:24.411 --> 00:11:31.375
+los reconoce correctamente, mostrando imágenes divididas entre versiones diurna y nocturna. La filtración sugiere
+
+00:11:31.375 --> 00:11:36.006
+que una próxima actualización podría incluir soporte oficial para cambiar colores y fondos según
+
+00:11:36.006 --> 00:11:40.280
+la hora y la zona. Hasta ahora la empresa no ha confirmado fechas ni
+
+00:11:40.280 --> 00:11:42.312
+detalles oficiales.
+
+00:11:42.409 --> 00:11:47.520
+Según Xataka: Google Maps desvía tráfico a Navasa y colapsa el pueblo.
+
+00:11:47.617 --> 00:11:51.474
+El ayuntamiento de Jaca solicitó a Google que elimine de su navegador la ruta
+
+00:11:51.474 --> 00:11:57.081
+alternativa HU‑V‑3011, que atraviesa el pequeño pueblo de Navasa, porque el desvío de tráfico
+
+00:11:57.081 --> 00:12:01.700
+está saturando sus calles, dañando la infraestructura y limitando la vida cotidiana de sus
+
+00:12:01.700 --> 00:12:08.186
+51 habitantes. La congestión se produce durante la operación retorno del puente, cuando la autovía
+
+00:12:08.186 --> 00:12:11.616
+A‑23 está parcialmente cerrada por obras.
+
+00:12:11.713 --> 00:12:16.896
+Según Infobae: CEO de Anthropic minimiza riesgo existencial de IA.
+
+00:12:16.993 --> 00:12:21.957
+Dario Amodei, CEO de Anthropic, afirmó en 60 Minutes que la probabilidad de que la
+
+00:12:21.957 --> 00:12:26.967
+IA elimine a la humanidad en la próxima década es mucho menor al 10 %.
+
+00:12:26.967 --> 00:12:31.943
+Rechazó la cifra citada por un ex‑empleado de la compañía, argumentando que la probabilidad
+
+00:12:31.943 --> 00:12:35.110
+no es la forma adecuada de evaluar el riesgo y que cada paso debe
+
+00:12:35.110 --> 00:12:41.586
+acercarse a un riesgo cercano a 0 %. Reconoció que el desconocimiento del funcionamiento interno
+
+00:12:41.586 --> 00:12:45.443
+de los modelos y la aceleración en la creación de nuevas IA –del 5 %
+
+00:12:45.443 --> 00:12:49.717
+al 20‑30 % en los últimos años– hacen que la amenaza sea una bola
+
+00:12:49.717 --> 00:12:54.491
+de nieve, aunque aseguró que Anthropic no tiene modelos que considere demasiado peligrosos para
+
+00:12:54.491 --> 00:12:55.872
+lanzar.
+
+00:12:55.969 --> 00:13:02.160
+Según Hipertextual: Space Grade Linux: Linux para satélites y misiones espaciales.
+
+00:13:02.257 --> 00:13:06.960
+La Fundación Linux lanzó la Space Grade Linux Foundation, una entidad que mantendrá una
+
+00:13:06.960 --> 00:13:13.707
+distribución basada en Yocto pensada para satélites, estaciones y vehículos orbitales. La iniciativa busca
+
+00:13:13.707 --> 00:13:19.326
+estandarizar el software espacial, reduciendo la necesidad de crear plataformas desde cero y facilitando
+
+00:13:19.326 --> 00:13:24.600
+pruebas y actualizaciones de seguridad comunes. El objetivo es ofrecer una base abierta y
+
+00:13:24.600 --> 00:13:29.874
+fiable que pueda operar durante décadas en entornos extremos, con participación de agencias públicas
+
+00:13:29.874 --> 00:13:31.848
+y empresas privadas.
+
+00:13:31.946 --> 00:13:34.224
+Repositorios de GitHub.
+
+00:13:34.321 --> 00:13:39.672
+Según Hacker News: Jóvenes pierden interés en contenido generado por IA.
+
+00:13:39.769 --> 00:13:44.448
+Según el reporte de Hacker News, la audiencia juvenil está disminuyendo su consumo de
+
+00:13:44.448 --> 00:13:49.850
+material creado por inteligencia artificial. Los datos apuntan a una caída en la interacción
+
+00:13:49.850 --> 00:13:55.445
+y preferencia por contenidos tradicionales o creados por humanos. El fenómeno sugiere un posible
+
+00:13:55.445 --> 00:14:00.744
+cansancio o desconfianza hacia la producción automatizada entre los usuarios más jóvenes.
+
+00:14:00.841 --> 00:14:04.440
+Y para practicar, la noticia del día en inglés.
+
+00:14:04.545 --> 00:14:08.880
+From Google DeepMind: New Tool Maps Cell Signals.
+
+00:14:08.985 --> 00:14:15.421
+A new tool uses three‑dimensional protein structures to show how cells send signals. It
+
+00:14:15.421 --> 00:14:20.893
+looks at many proteins that act like switches inside the cell. The tool works
+
+00:14:20.893 --> 00:14:27.657
+with several different species. By understanding the shapes of these proteins, scientists can see
+
+00:14:27.657 --> 00:14:33.213
+the internal wiring of the cell. This helps researchers learn more about how cells
+
+00:14:33.213 --> 00:14:35.880
+communicate and respond.
+
+00:14:35.977 --> 00:14:41.094
+Eso fue Línea de Comando. Si te sirvió, seguinos en Spotify o en tu
+
+00:14:41.094 --> 00:14:47.166
+app de podcasts, dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana,
+
+00:14:47.166 --> 00:14:48.480
+más.

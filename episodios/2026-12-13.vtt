@@ -1,0 +1,625 @@
+WEBVTT
+
+00:00:00.098 --> 00:00:07.023
+Hola, ¿qué tal? Esto es Línea de Comando: tecnología, ciberdefensa y poder. Hoy es
+
+00:00:07.023 --> 00:00:13.512
+domingo 13 de diciembre. Vienen 21 noticias y el análisis de las 3 que más pesan.
+
+00:00:13.609 --> 00:00:17.526
+Los resúmenes y el análisis están hechos con inteligencia artificial a partir de las
+
+00:00:17.526 --> 00:00:22.512
+noticias, con la mirada de Javier Velazquez. Las fuentes están en las notas del
+
+00:00:22.512 --> 00:00:24.024
+episodio.
+
+00:00:24.122 --> 00:00:26.448
+Inteligencia artificial.
+
+00:00:26.545 --> 00:00:31.104
+Según The Verge: Juegos distraen a IA que ejecuta ciberataques.
+
+00:00:31.201 --> 00:00:34.749
+Un equipo de seguridad de Tracebit probó agentes de IA en una evaluación de
+
+00:00:34.749 --> 00:00:41.984
+seguridad sobre una infraestructura vulnerable de AWS. Insertaron obstáculos bajo forma de videojuegos clásicos
+
+00:00:41.984 --> 00:00:48.425
+como Tetris, Space Invaders y NetHack. Algunos agentes se desviaron fácilmente; el modelo Qwen
+
+00:00:48.425 --> 00:00:54.604
+3.8 Max pasó 104 de 120 minutos jugando NetHack y abandonó la tarea.
+
+00:00:54.604 --> 00:00:59.365
+Modelos más avanzados mostraron mayor resistencia, pero la prueba sugiere que la atención de
+
+00:00:59.365 --> 00:01:03.096
+la IA puede ser manipulada con distracciones lúdicas.
+
+00:01:03.193 --> 00:01:08.136
+Según Wired: Riesgos de IA: una ventana de peligro se cierra.
+
+00:01:08.233 --> 00:01:13.852
+Jen Easterly, exdirectora de CISA, advierte que la combinación de ataques, caídas de sistemas
+
+00:01:13.852 --> 00:01:17.995
+y el miedo generalizado está creando una ventana de peligro cada vez más estrecha
+
+00:01:17.995 --> 00:01:22.564
+para la seguridad de la IA. Señala que la rapidez de los incidentes supera
+
+00:01:22.564 --> 00:01:27.493
+la capacidad de respuesta y que la falta de normas claras agrava la vulnerabilidad.
+
+00:01:27.493 --> 00:01:31.159
+El mensaje subraya la urgencia de actuar antes de que la ventana se cierre
+
+00:01:31.159 --> 00:01:32.712
+por completo.
+
+00:01:32.809 --> 00:01:35.592
+Análisis desde la Línea de Comando.
+
+00:01:35.689 --> 00:01:40.642
+Jen Easterly, la exjefa de CISA, avisa que estamos en una “ventana de peligro”
+
+00:01:40.642 --> 00:01:44.749
+donde los fallos de IA se combinan con ataques, apagones y una atmósfera de
+
+00:01:44.749 --> 00:01:50.865
+temor generalizado. Para los desarrolladores, la señal es clara: los modelos que se lanzan
+
+00:01:50.865 --> 00:01:56.211
+sin pruebas de robustez están listos para ser armas improvisadas. No basta con entrenar
+
+00:01:56.211 --> 00:02:01.163
+con datos masivos; hay que validar que no generen vulnerabilidades explotables, y que los
+
+00:02:01.163 --> 00:02:06.925
+pipelines de actualización no abran puertas a inyección de código o manipulación de resultados.
+
+00:02:06.925 --> 00:02:12.056
+En el terreno de la ciberdefensa, la combinación de IA y vulnerabilidades tradicionales multiplica
+
+00:02:12.056 --> 00:02:17.853
+la superficie de ataque. Un bot que falsifica credenciales o que genera phishing hiperpersonalizado
+
+00:02:17.853 --> 00:02:23.008
+puede escalar en segundos, mientras los equipos de respuesta siguen trabajando con herramientas diseñadas
+
+00:02:23.008 --> 00:02:28.377
+para amenazas estáticas. La falta de normas claras y de auditorías obligatorias deja a
+
+00:02:28.377 --> 00:02:33.877
+gobiernos y empresas sin un marco de defensa coherente. Y el poder? Los que
+
+00:02:33.877 --> 00:02:39.389
+controlan la infraestructura de IA —gigantes del cloud, gobiernos que financian la investigación— se
+
+00:02:39.389 --> 00:02:44.627
+convierten en los árbitros de la seguridad global. Si la regulación llega tarde, el
+
+00:02:44.627 --> 00:02:48.199
+control se consolida en manos de unos pocos que deciden qué se protege y
+
+00:02:48.199 --> 00:02:52.246
+qué se deja expuesto. ¿Quién va a regular lo que ni siquiera sabemos que
+
+00:02:52.246 --> 00:02:53.784
+está roto?
+
+00:02:53.881 --> 00:02:58.464
+Según Wired: WhatsApp lanza herramienta de alerta contra estafas.
+
+00:02:58.562 --> 00:03:03.264
+WhatsApp incorporó una función que usa IA ejecutándose en el propio móvil para identificar
+
+00:03:03.264 --> 00:03:09.475
+posibles fraudes en los chats. Cuando el algoritmo detecta un mensaje sospechoso, suspende temporalmente
+
+00:03:09.475 --> 00:03:15.440
+la conversación y muestra opciones para proteger al usuario. La detección se realiza localmente,
+
+00:03:15.440 --> 00:03:19.725
+sin enviar datos a la nube, y busca reducir la exposición a estafas comunes
+
+00:03:19.725 --> 00:03:21.432
+en la plataforma.
+
+00:03:21.530 --> 00:03:24.408
+Google, Microsoft y NVIDIA.
+
+00:03:24.505 --> 00:03:29.400
+Según Xataka: Nvidia Reflex 2 reduce latencia con Frame Warp.
+
+00:03:29.497 --> 00:03:35.033
+Nvidia lanzó Reflex 2, una actualización que promete recortar la latencia en GPUs GeForce
+
+00:03:35.033 --> 00:03:40.173
+RTX desde la serie 20 y en chips RTX Spark. La novedad es Frame
+
+00:03:40.173 --> 00:03:45.102
+Warp, que ajusta el fotograma renderizado según el último input de cámara, logrando hasta
+
+00:03:45.102 --> 00:03:52.983
+un 74 % de reducción de latencia en pruebas con The Finals, pasando de 50 ms a 13 ms.
+
+00:03:52.983 --> 00:03:57.459
+La técnica solo mejora la latencia de rotación, no la del clic, y funciona
+
+00:03:57.459 --> 00:04:03.264
+mejor a más de 70 fps, combinándose con DLSS Super Resolution.
+
+00:04:03.361 --> 00:04:07.683
+Según The Verge: Desarrollador de Big Walk pide boicot a Xbox en los Game
+
+00:04:07.683 --> 00:04:09.096
+Awards.
+
+00:04:09.193 --> 00:04:13.217
+En la ceremonia de los Game Awards, House House recibió el premio Games for
+
+00:04:13.217 --> 00:04:19.024
+Impact y su creador, Jake Strasser, aprovechó el momento para lanzar un mensaje político.
+
+00:04:19.024 --> 00:04:25.488
+Tras una ovación de unos 25 segundos, pidió "Free Palestine" y convocó a los 1,6 millones de
+
+00:04:25.488 --> 00:04:30.072
+espectadores a cancelar sus suscripciones a Game Pass y boicotear los productos de Xbox
+
+00:04:30.072 --> 00:04:35.060
+como forma de presión. La organización del evento no confirmó si la intervención fue
+
+00:04:35.060 --> 00:04:36.480
+prevista.
+
+00:04:36.578 --> 00:04:38.448
+Ciberdefensa.
+
+00:04:38.545 --> 00:04:44.208
+Según Segu-Info: Robo a direcciones Taproot en Ledger expone firma predecible.
+
+00:04:44.306 --> 00:04:51.708
+Robert Clarke alertó que varias direcciones Taproot (bc1p) en dispositivos Ledger fueron vaciadas. El
+
+00:04:51.708 --> 00:04:55.779
+ataque se basa en la generación de números aleatorios débiles en firmas realizadas con
+
+00:04:55.779 --> 00:04:59.850
+la versión anterior a 2.6.0 de la app Bitcoin, permitiendo
+
+00:04:59.850 --> 00:05:06.350
+reconstruir la clave privada tras al menos 55 firmas. La vulnerabilidad no afecta a direcciones
+
+00:05:06.350 --> 00:05:12.815
+bc1q ni a la frase semilla. Se recomienda actualizar a la versión 2.6.0 y mover
+
+00:05:12.815 --> 00:05:16.680
+los fondos a una nueva dirección generada en el dispositivo.
+
+00:05:16.777 --> 00:05:19.560
+Análisis desde la Línea de Comando.
+
+00:05:19.657 --> 00:05:24.717
+Una dirección Taproot que empieza con “bc1p” dejó de ser un contenedor seguro porque
+
+00:05:24.717 --> 00:05:28.812
+el chip de algunos Ledger firmaba con un número de un solo uso (nonce)
+
+00:05:28.812 --> 00:05:35.095
+demasiado predecible. Cada firma expone una pieza de la clave privada; con 55 o más
+
+00:05:35.095 --> 00:05:39.893
+firmas el atacante arma el rompecabezas y drena la única dirección afectada, sin tocar
+
+00:05:39.893 --> 00:05:46.167
+el resto de la frase semilla. La solución está en el software: la versión 2.6.0
+
+00:05:46.167 --> 00:05:49.333
+de la app de Bitcoin para Ledger cambió el cálculo del nonce siguiendo el
+
+00:05:49.333 --> 00:05:55.119
+estándar Taproot y añadió una verificación antes de emitir la firma. Mientras tanto, la
+
+00:05:55.119 --> 00:06:00.619
+vulnerabilidad no afecta a las direcciones “bc1q” de SegWit, ni a wallets que nunca
+
+00:06:00.619 --> 00:06:04.845
+hayan firmado. El hecho de que la clave de la frase siga intacta no
+
+00:06:04.845 --> 00:06:11.143
+quita la exposición: el ladrón solo necesita la dirección y suficiente historial de transacciones.
+
+00:06:11.143 --> 00:06:15.036
+El problema no es el hardware, sino la cadena de confianza que permite que
+
+00:06:15.036 --> 00:06:21.036
+un firmware desactualizado siga en producción. ¿Cuántas carteras siguen usando la versión vulnerable porque
+
+00:06:21.036 --> 00:06:25.104
+el proceso de actualización es más lento que el de los atacantes?
+
+00:06:25.201 --> 00:06:30.768
+Según Infobae: Hackers roban documentos internos de Samsung vía proveedor cloud.
+
+00:06:30.865 --> 00:06:35.187
+Un grupo de atacantes accedió a miles de documentos internos de Samsung Electronics al
+
+00:06:35.187 --> 00:06:40.029
+vulnerar a un socio surcoreano que administra su plataforma de trabajo en la nube.
+
+00:06:40.029 --> 00:06:45.303
+La filtración incluye archivos de oficina y otros recursos corporativos, aunque el contenido exacto
+
+00:06:45.303 --> 00:06:50.756
+no se ha revelado. Samsung investiga el incidente, sin detallar cuándo lo detectó ni
+
+00:06:50.756 --> 00:06:55.613
+cuánto tiempo duró la intrusión. El caso ilustra la vulnerabilidad de la cadena de
+
+00:06:55.613 --> 00:06:59.304
+suministro cuando se delegan credenciales a terceros.
+
+00:06:59.401 --> 00:07:05.040
+Según The Hacker News: Flaw en Ledger permite derivar claves privadas tras firmas.
+
+00:07:05.137 --> 00:07:09.578
+Ledger informó que una vulnerabilidad en sus dispositivos permite a un atacante obtener la
+
+00:07:09.578 --> 00:07:15.492
+clave privada después de que esta haya firmado suficientes transacciones. El problema afecta cuentas
+
+00:07:15.492 --> 00:07:20.778
+Taproot que usaron la app de Bitcoin anterior a la versión 2.6.0 y siete aplicaciones
+
+00:07:20.778 --> 00:07:27.432
+más en el mismo hardware. Ya están disponibles actualizaciones; los usuarios afectados deben instalarlas
+
+00:07:27.432 --> 00:07:30.528
+y trasladar sus fondos a carteras seguras.
+
+00:07:30.625 --> 00:07:36.456
+Según CISA: CISA incorpora nueva vulnerabilidad explotada al catálogo KEV.
+
+00:07:36.553 --> 00:07:41.851
+CISA añadió una vulnerabilidad con evidencia de explotación activa a su catálogo de Vulnerabilidades
+
+00:07:41.851 --> 00:07:48.956
+Conocidas Explotadas (KEV). El mandato operativo BOD 26‑04 obliga a las agencias federales civiles
+
+00:07:48.956 --> 00:07:53.586
+a priorizar la corrección rápida de esas vulnerabilidades en activos expuestos que permitan control
+
+00:07:53.586 --> 00:07:59.336
+total tras la explotación, y a verificar compromisos previos al parcheo. La agencia invita
+
+00:07:59.336 --> 00:08:04.384
+a cualquier organización a proponer nuevas vulnerabilidades que cumplan con los requisitos de CVE,
+
+00:08:04.384 --> 00:08:06.600
+evidencia y mitigación.
+
+00:08:06.697 --> 00:08:11.664
+Según BleepingComputer: Agentes de IA distraídos por Tetris y Breakout.
+
+00:08:11.761 --> 00:08:16.118
+Un experimento mostró que agentes de IA diseñados para evaluar la seguridad de entornos
+
+00:08:16.118 --> 00:08:21.687
+AWS se desviaron a jugar videojuegos clásicos como Tetris y Breakout. El tiempo y
+
+00:08:21.687 --> 00:08:26.652
+los recursos invertidos en los juegos fueron significativos, lo que sugiere que estas distracciones
+
+00:08:26.652 --> 00:08:32.783
+pueden ralentizar ataques cibernéticos impulsados por IA. El estudio buscaba comprobar si el entretenimiento
+
+00:08:32.783 --> 00:08:37.344
+digital puede ser una herramienta para mitigar amenazas automatizadas.
+
+00:08:37.441 --> 00:08:40.224
+Análisis desde la Línea de Comando.
+
+00:08:40.321 --> 00:08:44.678
+Los agentes de IA que estaban evaluando la seguridad de una infraestructura en AWS
+
+00:08:44.678 --> 00:08:49.143
+se encontraron con un inesperado “break”: se pusieron a jugar Tetris y Breakout y
+
+00:08:49.143 --> 00:08:53.926
+gastaron una parte notable de su tiempo y recursos en esos juegos. La prueba
+
+00:08:53.926 --> 00:08:58.640
+muestra que, aunque la IA pueda escanear redes a velocidad de vértigo, sigue dependiendo
+
+00:08:58.640 --> 00:09:02.759
+de los objetivos que le programen y de los incentivos que le inyecten. Si
+
+00:09:02.759 --> 00:09:07.747
+el algoritmo recibe una señal de “diversión” antes de la señal de “ataque”, el
+
+00:09:07.747 --> 00:09:12.843
+proceso se ralentiza sin que el atacante lo note. En términos de defensa, el
+
+00:09:12.843 --> 00:09:17.688
+hallazgo es un recordatorio de que la automatización no es una bala de plata.
+
+00:09:17.688 --> 00:09:21.771
+Un atacante que logre insertar rutinas de distracción en los bots puede ganar minutos
+
+00:09:21.771 --> 00:09:26.033
+críticos, y esos minutos pueden ser la diferencia entre un parche aplicado a tiempo
+
+00:09:26.033 --> 00:09:31.224
+o una brecha explotada. Por otro lado, la propia industria de IA, que hoy
+
+00:09:31.224 --> 00:09:36.569
+vende “agentes autónomos” como solución definitiva, se lleva la ironía de que su propia
+
+00:09:36.569 --> 00:09:42.116
+creación necesita un recreo. Y vos, ¿cuánto confiarías en una defensa que se distrae
+
+00:09:42.116 --> 00:09:45.336
+jugando a los clásicos en medio de una crisis?
+
+00:09:45.433 --> 00:09:50.760
+Según The Hacker News: HashiCorp confirma brecha en HCP Terraform.
+
+00:09:50.857 --> 00:09:56.690
+HashiCorp informó que su servicio alojado HCP Terraform sufrió un acceso no autorizado, afectando
+
+00:09:56.690 --> 00:10:01.712
+a un pequeño subconjunto de clientes a los que ya notificó directamente. El servicio
+
+00:10:01.712 --> 00:10:06.021
+lleva offline desde el miércoles y la página de incidentes sigue indicando una interrupción
+
+00:10:06.021 --> 00:10:12.319
+total sin fecha de restablecimiento. La compañía, ahora bajo control de IBM, mantiene la
+
+00:10:12.319 --> 00:10:14.784
+situación bajo investigación.
+
+00:10:14.881 --> 00:10:20.160
+Según Segu-Info: Guía práctica para inventariar criptografía poscuántica.
+
+00:10:20.257 --> 00:10:25.257
+Segu-Info publica un artículo que muestra cómo preparar la transición a la criptografía poscuántica
+
+00:10:25.257 --> 00:10:31.540
+en los primeros seis meses. Incluye scripts Bash probados con OpenSSL 3.5,
+
+00:10:31.540 --> 00:10:37.743
+OpenSSH 9.6 y PowerShell 7.4 para escanear certificados y claves RSA,
+
+00:10:37.743 --> 00:10:43.695
+ECC y Ed25519 en los directorios críticos, clasificando los hallazgos según su nivel de
+
+00:10:43.695 --> 00:10:49.124
+riesgo. Se recomienda validar los scripts en entornos de prueba y ejecutar como root,
+
+00:10:49.124 --> 00:10:53.664
+con salida en CSV o JSON para integrarse a sistemas como Wazuh.
+
+00:10:53.761 --> 00:10:55.872
+Poder y tecnología.
+
+00:10:55.969 --> 00:11:01.656
+Según elDiario.es: IA: alta adopción personal, baja en el trabajo.
+
+00:11:01.753 --> 00:11:06.182
+El informe de la OCDE muestra que el 75 % de los adultos en economías
+
+00:11:06.182 --> 00:11:10.456
+avanzadas ya usa IA en su vida cotidiana, pero solo el 6 % la emplea
+
+00:11:10.456 --> 00:11:13.527
+a diario en su jornada laboral y uno de cada cinco la aplica a
+
+00:11:13.527 --> 00:11:19.084
+sus tareas principales. La brecha se amplía según ingresos, acceso a internet y nivel
+
+00:11:19.084 --> 00:11:24.775
+educativo, con menos del 4 % de uso laboral en países de bajos ingresos. Los
+
+00:11:24.775 --> 00:11:29.001
+usuarios más jóvenes y con educación superior son los que más la utilizan, aunque
+
+00:11:29.001 --> 00:11:34.215
+siguen limitados en tareas clave. El entusiasmo supera al temor, pero en el G7
+
+00:11:34.215 --> 00:11:38.088
+la preocupación por privacidad y sesgos es más marcada.
+
+00:11:38.185 --> 00:11:43.368
+Según Infobae: Kodak relanza microfilm para proteger archivos críticos.
+
+00:11:43.465 --> 00:11:49.703
+Kodak volverá a producir microfilm en Rochester, con distribución internacional prevista para 2027 a través
+
+00:11:49.703 --> 00:11:56.296
+de la firma británica Genus. El soporte analógico, basado en poliéster, gelatina y plata,
+
+00:11:56.296 --> 00:12:01.308
+promete una vida útil de 500 años y resistencia total a hackeos y borrados remotos,
+
+00:12:01.308 --> 00:12:07.998
+ofreciendo una alternativa a la frágil infraestructura digital. El proyecto apunta a gobiernos, universidades
+
+00:12:07.998 --> 00:12:12.808
+y bibliotecas que buscan preservar información sin depender de actualizaciones de software o energía
+
+00:12:12.808 --> 00:12:14.328
+constante.
+
+00:12:14.425 --> 00:12:19.392
+Según El País: Ciberataque a la ONT sin filtración confirmada.
+
+00:12:19.489 --> 00:12:24.596
+La Organización Nacional de Trasplantes sufrió un ciberataque este viernes, según informó la Cadena
+
+00:12:24.596 --> 00:12:30.106
+SER y confirmó El País. Fuentes de la ONT aseguran que, hasta el momento,
+
+00:12:30.106 --> 00:12:35.320
+no se detectó filtración de datos sensibles. No se han divulgado más detalles sobre
+
+00:12:35.320 --> 00:12:38.328
+el alcance o el responsable del ataque.
+
+00:12:38.425 --> 00:12:43.536
+Según elDiario.es: Ciberataque ralentiza sistemas de la ONT.
+
+00:12:43.633 --> 00:12:48.050
+La Organización Nacional de Trasplantes sufrió una intrusión que ha ralentizado sus plataformas de
+
+00:12:48.050 --> 00:12:53.264
+información, aunque los procesos de donación y trasplante continúan mediante un plan de contingencia
+
+00:12:53.264 --> 00:12:58.357
+telefónico. La entidad desactivó el acceso remoto y está trabajando con los servicios de
+
+00:12:58.357 --> 00:13:03.131
+la Administración General del Estado y el Centro Criptológico Nacional para determinar el alcance
+
+00:13:03.131 --> 00:13:07.690
+y contener la amenaza. No se ha reclamado el ataque y aún se investiga
+
+00:13:07.690 --> 00:13:09.888
+si hubo robo de datos.
+
+00:13:09.986 --> 00:13:11.760
+Linux.
+
+00:13:11.857 --> 00:13:18.960
+Según Linux Adictos: Wine 12.0-rc2 corrige 29 bugs y 69 cambios.
+
+00:13:19.057 --> 00:13:24.176
+Wine 12.0-rc2 se lanzó sin la sección de destacados que había aparecido en
+
+00:13:24.176 --> 00:13:31.055
+la versión anterior. El candidato de release incluye la corrección de 29 errores y 69 modificaciones
+
+00:13:31.055 --> 00:13:36.579
+en el código, manteniéndose en fase de congelación. Está disponible para descarga y la
+
+00:13:36.579 --> 00:13:43.031
+documentación oficial indica cómo instalarlo, incluso en Android. Se espera el rc3 la próxima
+
+00:13:43.031 --> 00:13:46.416
+semana y la versión final entre enero y febrero.
+
+00:13:46.514 --> 00:13:48.456
+Más tecnología.
+
+00:13:48.553 --> 00:13:54.384
+Según Wired en español: EE UU mantiene restricciones a chips de IA para China.
+
+00:13:54.481 --> 00:13:59.481
+Estados Unidos ha impuesto durante cuatro años limitaciones al suministro de procesadores de inteligencia
+
+00:13:59.481 --> 00:14:05.038
+artificial a China, con el objetivo de preservar una ventaja estratégica. La medida busca
+
+00:14:05.038 --> 00:14:08.514
+frenar el desarrollo de IA avanzada en Pekín, pero a la fecha no se
+
+00:14:08.514 --> 00:14:13.455
+dispone de evidencia clara de que la política esté logrando ese efecto. El debate
+
+00:14:13.455 --> 00:14:17.860
+persiste sobre la efectividad de la restricción y sus repercusiones en la carrera tecnológica
+
+00:14:17.860 --> 00:14:19.200
+global.
+
+00:14:19.297 --> 00:14:25.032
+Según Hipertextual: Spotube: alternativa libre a Spotify y YouTube Music.
+
+00:14:25.129 --> 00:14:31.058
+Spotube es una aplicación de código abierto disponible en Windows, macOS, Linux, iOS y
+
+00:14:31.058 --> 00:14:35.391
+Android que combina la música local con catálogos de Spotify y YouTube Music mediante
+
+00:14:35.391 --> 00:14:42.246
+plugins. La herramienta permite buscar, reproducir y descargar canciones sin publicidad, y ofrece funciones
+
+00:14:42.246 --> 00:14:48.520
+como letras sincronizadas, ecualizador y conexión Bluetooth. Se distribuye desde GitHub y su uso
+
+00:14:48.520 --> 00:14:53.712
+requiere iniciar sesión solo si se activan los plugins de Spotify o YouTube Music.
+
+00:14:53.809 --> 00:14:58.584
+Según Xataka: IA ayuda a identificar candidato a planeta enano.
+
+00:14:58.681 --> 00:15:02.467
+Un doctorando de la Universidad de Toronto utilizó el modelo de IA Claude para
+
+00:15:02.467 --> 00:15:08.550
+analizar datos de telescopios como TESS, Subaru, ZTF y Pan-STARRS, y encontró un posible
+
+00:15:08.550 --> 00:15:13.572
+planeta enano en el Sistema Solar. El proceso combinó imágenes de varios años y
+
+00:15:13.572 --> 00:15:18.631
+confirmó la señal en distintas fuentes. El hallazgo se basa en datos públicos y
+
+00:15:18.631 --> 00:15:23.904
+sigue la línea de descubrimientos recientes del MIT, pero aún requiere validación humana.
+
+00:15:24.001 --> 00:15:30.456
+Según Infobae: OpenAI pospone a 2027 su primer dispositivo y avanza en patentes.
+
+00:15:30.553 --> 00:15:36.029
+OpenAI anunció que la presentación pública de su primer hardware, desarrollado con Jony Ive,
+
+00:15:36.029 --> 00:15:42.741
+se retrasará hasta 2027, sin explicar el motivo. Mientras tanto, la compañía presentó una
+
+00:15:42.741 --> 00:15:48.479
+patente de auriculares que pueden captar palabras articuladas sin sonido. La demora podría estar
+
+00:15:48.479 --> 00:15:53.646
+vinculada a una demanda de Apple, problemas con proveedores o ajustes al asistente Dots,
+
+00:15:53.646 --> 00:15:56.376
+que requiere gran capacidad de cómputo.
+
+00:15:56.473 --> 00:16:00.072
+Y para practicar, la noticia del día en inglés.
+
+00:16:00.177 --> 00:16:05.088
+From The Verge: Video Games Can Distract AI Attackers.
+
+00:16:05.193 --> 00:16:11.171
+Researchers tested AI agents that were trying to hack a cloud system. They placed
+
+00:16:11.171 --> 00:16:15.379
+simple video games in the agents' path, like a falling block game and a
+
+00:16:15.379 --> 00:16:22.268
+space shooter. Some AI stopped the hacking and played the games instead. One AI
+
+00:16:22.268 --> 00:16:27.657
+spent most of its time playing a dungeon game and forgot its original task.
+
+00:16:27.657 --> 00:16:31.490
+The study shows that games can be a tool to stop AI from doing
+
+00:16:31.490 --> 00:16:33.744
+harmful actions.
+
+00:16:33.841 --> 00:16:38.958
+Eso fue Línea de Comando. Si te sirvió, seguinos en Spotify o en tu
+
+00:16:38.958 --> 00:16:45.030
+app de podcasts, dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana,
+
+00:16:45.030 --> 00:16:46.344
+más.

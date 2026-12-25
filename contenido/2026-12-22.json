@@ -1,0 +1,212 @@
+{
+ "piezas": [
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "China adapta IA a chips locales ante restricciones de EE.UU.",
+   "titulo_original": "China ya no puede comprar los mejores chips de Nvidia. Así que está adaptando su IA a los que fabrica en casa",
+   "enlace": "https://www.xataka.com/empresas-y-economia/china-no-puede-comprar-mejores-chips-nvidia-asi-que-esta-adaptando-su-ia-a-que-fabrica-casa",
+   "resumen": "China no puede adquirir los GPUs de gama alta de Nvidia y está diseñando modelos de IA pensados para sus propios procesadores. MiniMax lanzó el modelo M4, optimizado para el Ascend 950DT de Huawei, que tiene la mitad de ancho de banda HBM y solo un 13 % de la potencia FP4 del GB300 de Nvidia. Para compensar, usa una atención reducida (MSA2) y descarga parte de la caché KV a SSD (MFlashKV). Otras firmas chinas siguen la misma estrategia mientras EE.UU. endurece licencias de exportación y busca rastrear los chips críticos.",
+   "analisis": "China se quedó sin acceso a los GPUs de Nvidia y decidió diseñar sus modelos de IA pensando primero en los chips que fabrica en casa. MiniMax mostró el M4, que corre sobre el Ascend 950DT de Huawei, un procesador con la mitad del ancho de banda de memoria HBM y solo un 13 % de la potencia en FP4 que ofrece el GB300 de Nvidia. Para compensar, la firma inventó dos trucos: MSA2, que aligera la carga de atención, y MFlashKV, que descarga parte de la caché KV a SSD tradicionales. La solución suena ingeniosa, pero aún no hay métricas independientes que demuestren que el modelo realmente iguala a sus contrapartes occidentales. El problema no es solo el hardware: la restricción de exportación de EE. UU., reforzada con licencias y la Export Controls Modernization Act, está obligando a que los chips se rastreen y limitando el alquiler remoto de centros de datos extranjeros. Cada vez que Washington cierra una puerta, China abre otra, pero la puerta es más estrecha y costosa. El juego de poder queda claro: el acceso a la capacidad de cálculo sigue siendo la moneda de cambio. Si la única salida es “optimizar para menos”, ¿hasta dónde podrá seguir compitiendo China sin sacrificar la calidad de sus modelos?"
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "OpenAI abre Voyager y GPT‑Ada a socios selectos",
+   "titulo_original": "OpenAI lanza Voyager y reserva GPT-Ada, su nuevo modelo, para un grupo de empresas y laboratorios elegidos",
+   "enlace": "https://wwwhatsnew.com/2026/12/22/openai-voyager-gpt-ada-acceso-empresas-seleccionadas/",
+   "resumen": "OpenAI lanzó el programa Voyager, que brinda acceso anticipado a su nuevo modelo GPT‑Ada a un grupo limitado de empresas y laboratorios, entre ellos AMD, Shopify y Epic Games. El modelo podrá usarse vía API, Codex y plataformas de socios, pero sin precios públicos; la facturación será por tokens o acuerdos a medida. OpenAI indica que usará los resultados para mejorar sus productos masivos, aunque los detalles de propiedad intelectual y los costos exactos no se han revelado.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Google reconoce que su IA reduce el tráfico a sitios web",
+   "titulo_original": "Google admits AI search is making ‘far fewer people’ visit websites",
+   "enlace": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+   "resumen": "Google admitió que las funciones de búsqueda con IA están disminuyendo la cantidad de usuarios que visitan los sitios de origen de la información. En un blog de Google Cloud, los portavoces Vinod Muralidhar y Mike Hansen señalaron que \"muchas menos personas\" hacen clic en los enlaces citados por los motores de respuesta de IA y que la mayoría de los sitios no fueron diseñados para este escenario. El modelo tradicional de indexación y referencia está cambiando, afectando a editores y publicadores.",
+   "analisis": "Google admite que su IA de búsqueda está “robando” tráfico a los sitios que alimentan sus respuestas. La pieza clave es que el motor ya no entrega un listado de resultados, sino un fragmento listo para consumir, y el usuario rara vez pulsa “ver más”. Desde el punto de vista técnico, eso significa que el algoritmo extrae texto del HTML, lo sintetiza y lo muestra sin pasar por el enlace. El código no cambia, pero la interacción sí: el click‑through se vuelve opcional y, en la práctica, casi inexistente. En materia de seguridad, menos visitas implica menos exposición a los mecanismos de defensa habituales (CAPTCHAs, firewalls por tráfico). Al mismo tiempo, los editores quedan con un modelo de negocio que no contempló este consumo de datos; la pérdida de ingresos los empuja a buscar alternativas, a veces menos seguras, como suscripciones forzadas o paywalls agresivos. Políticamente, el desequilibrio refuerza el poder de Google como gatekeeper de la información. Si los editores no pueden monetizar, su capacidad de producir contenido independiente se debilita, y la regulación sobre plataformas de IA gana peso. ¿Quién controla la puerta cuando la puerta ya no necesita abrirse?"
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "Apple corrige vulnerabilidad zero‑day crítica",
+   "titulo_original": "Apple just patched a zero-day flaw tied to targeted attacks – update ASAP",
+   "enlace": "https://www.zdnet.com/tech/apple-ios-27-3-1-zero-day-patch/",
+   "resumen": "Apple lanzó una actualización que soluciona una vulnerabilidad zero‑day utilizada en ataques dirigidos. La falla permitía la ejecución de código arbitrario en dispositivos afectados, lo que la convertía en un objetivo atractivo para actores maliciosos. Se recomienda a todos los usuarios instalar la actualización lo antes posible para mitigar el riesgo.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Google DeepMind",
+   "titulo": "DeepMind lanza agente de supervisión de seguridad en tiempo real",
+   "titulo_original": "Bringing real-time security oversight to AI agents",
+   "enlace": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+   "resumen": "Google DeepMind presentó un agente interno diseñado para vigilar y controlar la seguridad de otros sistemas de IA mientras operan. El objetivo es detectar comportamientos anómalos o riesgos emergentes en tiempo real, ofreciendo una capa adicional de protección. La evaluación preliminar indica que el agente puede intervenir automáticamente para mitigar amenazas, aunque aún se están afinando sus criterios de detección y respuesta.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Hugging Face",
+   "titulo": "DFlash2 acelera LFM3 hasta 4.5x en portátiles y móviles",
+   "titulo_original": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+   "enlace": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+   "resumen": "Hugging Face anunció que su nuevo motor DFlash2 permite ejecutar el modelo LFM3 en laptops y teléfonos con una velocidad de hasta 4.5 veces mayor que versiones anteriores. La mejora se logra mediante optimizaciones de compilación y uso de hardware más eficiente. El anuncio se centra en la reducción de latencia y consumo energético para aplicaciones de IA en dispositivos de consumo.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Wired",
+   "titulo": "EEUU controla la guerra de chips IA contra China",
+   "titulo_original": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+   "enlace": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+   "resumen": "El Congreso aprobó un paquete legislativo para frenar el acceso de China a chips de inteligencia artificial de última generación. La presión surgió tras la intervención del CEO de Nvidia, Jensen Huang, que alertó sobre los riesgos de la tecnología. Las nuevas normas buscan limitar la exportación de componentes críticos y reforzar la vigilancia de proyectos de IA en territorio chino.",
+   "analisis": "El Congreso se metió de lleno en la guerra de chips de IA, y lo hizo sin esperar a que el mercado lo dictara. La presión surgió después de que el propio Jensen Huang, CEO de Nvidia, encendiera la discusión; sus comentarios fueron el catalizador para que legisladores aprueben un paquete de medidas que busca frenar el acceso de China a los procesadores más avanzados. Para los ingenieros, la noticia no cambia el diseño del silicio: los chips siguen siendo los mismos, pero ahora habrá un filtro político antes de que puedan exportarse. El proceso de certificación se vuelve otro paso más en la cadena de desarrollo, y eso retrasa los ciclos de lanzamiento y eleva los costos de cumplimiento. En términos de seguridad, el intento de contener la IA china es una jugada de “defensa preventiva”. Limitar el hardware no elimina la amenaza, solo la desplaza: los actores estatales pueden buscar rutas alternativas, como la fabricación local o el uso de chips de menor capacidad pero más accesibles. Políticamente, la medida refuerza la idea de que la soberanía tecnológica se mide en exportaciones controladas. ¿Cuántas veces más tendrá que volver a pasar el Congreso por la puerta del silicio antes de que la balanza de poder se mueva realmente?"
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "Samsung adelanta su línea de home theater 2027",
+   "titulo_original": "Samsung’s 2027 home theater lineup looks a lot like a modular competitor – what’s new",
+   "enlace": "https://www.zdnet.com/home-and-office/samsung-2027-ces-home-theater-news/",
+   "resumen": "Samsung mostró antes de tiempo su catálogo de sistemas de cine en casa para 2027 en el CES. La oferta se asemeja a la de un competidor modular, con diseños que permiten combinar componentes. La noticia destaca la anticipación del lanzamiento y la similitud estética, sin entrar en especificaciones técnicas.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Congreso aprueba paquete de control de exportación de chips",
+   "titulo_original": "Nvidia scandal propels Congress to crack down on chip exports",
+   "enlace": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "resumen": "Tras el escándalo de seguridad en Nvidia, la Cámara aprobó por unanimidad un paquete de tres proyectos de ley —AI OVERWATCH Act, MATCH Act y Chip Security Act— y los envió al presidente. El Senado también los aprobó sin objeciones, pese a que el proyecto de gasto de defensa al que estaban vinculados no pasó. Los textos buscan reforzar la supervisión federal sobre la exportación de semiconductores y limitar la venta de equipos de fabricación críticos.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "Xataka",
+   "titulo": "IA derriba barreras y acelera ciberataques",
+   "titulo_original": "Satya Nadella, CEO de Microsoft: \"La barrera para lanzar ciberataques se ha desplomado\"",
+   "enlace": "https://www.xataka.com/seguridad/satya-nadella-ceo-microsoft-barrera-para-lanzar-ciberataques-se-ha-desplomado",
+   "resumen": "Satya Nadella advierte que la inteligencia artificial ha reducido drásticamente el costo y la velocidad para lanzar ciberataques, permitiendo a actores con pocos recursos generar amenazas antes reservadas a estados. Cita incidentes recientes, como el acceso a un sistema de alertas del DOJ estadounidense y filtraciones masivas en Países Bajos, que demuestran la rapidez con la que los exploits basados en IA se materializan. Señala la asimetría creciente: mientras el atacante necesita encontrar un solo fallo, el defensor debe corregir todos, y los parches críticos pueden quedar obsoletos en minutos.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Segu-Info",
+   "titulo": "OpenWrt corrige vulnerabilidad de 13 años que da root vía web",
+   "titulo_original": "OpenWrt corrige una vulnerabilidad que permite acceso root y presente desde hace 13 años",
+   "enlace": "http://blog.segu-info.com.ar/2026/12/openwrt-corrige-una-vulnerabilidad-que.html",
+   "resumen": "OpenWrt lanzó la versión 25.12.7 para parchear una falla crítica en uhttpd que permitía ejecutar comandos como root sin autenticación a través de la interfaz web. El bug, presente desde 2013, afecta a todas las versiones que incluyen uhttpd-mod-ubus y tiene una puntuación CVSS de 9,8. La corrección añade validaciones, limita el tamaño de la respuesta y controla rutas repetidas. Los routers con versiones anteriores a 25.12.7 deben actualizar el paquete uhttpd o migrar a versiones soportadas, ya que la rama 24.10 está fuera de soporte.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "INCIBE",
+   "titulo": "Synology corrige cinco fallas críticas en PHP",
+   "titulo_original": "Múltiples vulnerabilidades en el paquete PHP de Synology",
+   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-el-paquete-php-de-synology",
+   "resumen": "Investigadores detectaron cinco vulnerabilidades críticas en el paquete PHP de Synology, una de ellas (CVE‑2026‑151070) permite inyección SQL cuando se usa el juego de caracteres gb18030 con MySQL. Synology lanzó actualizaciones para DSM y DSM Enterprise que corrigen los fallos y recomienda actualizar los paquetes PHP y evitar gb18030 hasta completar la instalación. Las otras cuatro vulnerabilidades no son explotables según el fabricante.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "The Hacker News",
+   "titulo": "Compromiso de la cadena de suministro en PyMilvus 3.0.6",
+   "titulo_original": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
+   "enlace": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
+   "resumen": "Investigadores de ciberseguridad detectaron que la versión 3.0.6 del paquete PyMilvus, SDK oficial de Python para la base de datos vectorial Milvus, incluye un malware que roba credenciales. El código malicioso se introdujo a través del propio pipeline de publicación del proyecto en PyPI. El ataque afecta a desarrolladores que usan la librería en entornos cloud y de IA, exponiendo sus claves de acceso. Los equipos de seguridad de varias firmas han alertado sobre la vulnerabilidad.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Dark Reading",
+   "titulo": "Nuevo certificado enseña a auditores a validar la gobernanza de IA",
+   "titulo_original": "AI Auditors Are Training Up to Find Proof of Governance In Action",
+   "enlace": "https://www.darkreading.com/cybersecurity-careers/ai-auditors-trust-issues-job-requirement",
+   "resumen": "Un programa de certificación ha sido lanzado para capacitar a auditores en la verificación de pruebas concretas de cumplimiento de la gobernanza de inteligencia artificial. La iniciativa busca pasar de listas de verificación genéricas a evidencias reales de que las políticas se aplican y se hacen cumplir. El objetivo es que los auditores puedan solicitar y evaluar esas pruebas de manera estructurada.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "The Hacker News",
+   "titulo": "Anthropic y OpenAI lanzan modelos IA con capacidades ofensivas",
+   "titulo_original": "Anthropic and OpenAI Launch New AI Models With Stronger Offensive Cyber Capabilities",
+   "enlace": "https://thehackernews.com/2026/12/anthropic-and-openai-launch-new-ai.html",
+   "resumen": "Anthropic presentó Claude Opus 5.6 y Sonnet 5.6, mientras OpenAI anunció nuevos modelos con mejoras en ciberseguridad, pocos días después de que Google publicara Gemini Titanium. Ambos proveedores afirman que sus versiones 5.6 superan a las 5.5 en habilidades ofensivas para pruebas de seguridad. La noticia indica una carrera rápida entre los grandes actores de IA para ofrecer herramientas que pueden ser usadas tanto en defensa como en ataques cibernéticos.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "El País",
+   "titulo": "Enfermerxs de Kaiser inician huelga por IA en hospitales",
+   "titulo_original": "25.000 profesionales de enfermería comienzan una huelga en California por temores sobre la implementación de la IA",
+   "enlace": "https://elpais.com/us/2026-12-21/25000-profesionales-de-enfermeria-comienzan-una-huelga-en-california-por-temores-sobre-la-implementacion-de-la-ia.html",
+   "resumen": "Alrededor de 25.000 enfermerxs de Kaiser Permanente, el mayor empleador privado de California, iniciaron una huelga de 48 horas. La medida responde a su preocupación por la implementación de inteligencia artificial en hospitales y centros médicos, que consideran insegura. Kaiser atiende a más de nueve millones de personas en el estado.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "elDiario.es",
+   "titulo": "Artex, la IA china que alimenta ciberataques globales",
+   "titulo_original": "Así funciona Artex, el 'general' de la IA detrás del caos mundial de ciberataques",
+   "enlace": "https://www.eldiario.es/tecnologia/funciona-artex-general-ia-detras-caos-mundial-ciberataques_1_13751566.html",
+   "resumen": "Baidu premió en septiembre a Artex, una herramienta de código abierto diseñada para integrar modelos de IA y detectar vulnerabilidades. Un mes después, su creador intentó eliminarla, pero ya existían al menos 12.000 copias. Desde entonces, Artex y variantes similares se usan en ataques contra bancos surcoreanos, sistemas de prestaciones en EE UU, supermercados australianos y entidades europeas, donde la IA dirige el ataque de forma autónoma, aumentando velocidad y escala sin cambiar las técnicas tradicionales.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "Infobae",
+   "titulo": "Apple abre funciones de iPhone a relojes externos en Japón",
+   "titulo_original": "Apple abrirá en Japón una función del iPhone a relojes de terceros por la ley de competencia móvil",
+   "enlace": "https://www.infobae.com/tecno/2026/12/22/apple-abrira-en-japon-una-funcion-del-iphone-a-relojes-de-terceros-por-la-ley-de-competencia-movil/",
+   "resumen": "Apple anunció que, a partir de 2027, permitirá que relojes de marcas distintas al Apple Watch reciban notificaciones con imágenes y respondan mensajes desde la muñeca, que el iPhone inicie el emparejamiento con accesorios cercanos y que comparta las contraseñas de Wi‑Fi guardadas. La medida responde a la Ley de Competencia de Software para Teléfonos Inteligentes, que prohíbe bloquear funciones del sistema operativo a terceros. En Japón la apertura se presenta como voluntaria, mientras que en la UE ya se implementó por obligación normativa.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "elDiario.es",
+   "titulo": "DGT sufre ciberataque y limita servicios",
+   "titulo_original": "La DGT sufre un ciberataque que provoca limitaciones temporales a varios de sus servicios",
+   "enlace": "https://www.eldiario.es/tecnologia/dgt-sufre-ciberataque-provoca-limitaciones-temporales-servicios_1_13751711.html",
+   "resumen": "La Dirección General de Tráfico informó que un incidente de ciberseguridad está provocando limitaciones temporales en varios de sus servicios y la caída de su página web. El organismo advierte que la situación podría repetirse en los próximos días mientras implementa medidas excepcionales para proteger los sistemas y la información de la ciudadanía. Está trabajando coordinadamente con el Centro Criptológico Nacional y el COCS, y el restablecimiento será progresivo según se verifiquen condiciones de seguridad.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Programación",
+   "fuente": "GitHub Blog",
+   "titulo": "Git 2.98 anuncia SHA‑256 y reftable como defaults",
+   "titulo_original": "Highlights from Git 2.98",
+   "enlace": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+   "resumen": "Git lanzó la versión 2.98 con 707 commits y 161 colaboradores. Saltó de 2.56.1 a 2.98.0 para señalar la llegada de la 3.0, que hará SHA‑256 el identificador por defecto y usará reftable para referencias. Además, compilará requerirá Rust. Incluye una nueva verificación de conectividad incremental que reduce el costo de pushes en repositorios grandes, aunque puede ser más lenta con muchos commits.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Hipertextual",
+   "titulo": "Samsung lanza el Exynos 2700 para algunos Galaxy S27",
+   "titulo_original": "Samsung anuncia el Exynos 2700, el chip que impulsará algunos Galaxy S27",
+   "enlace": "https://hipertextual.com/mobile/nuevo-chip-exynos-2700-es-oficial-samsung-galaxy-s27/",
+   "resumen": "Samsung presentó el nuevo SoC Exynos 2700, fabricado en 2 nm y con diez núcleos, incluido un par de núcleos Ultra. Promete hasta un 19 % más de rendimiento y 33 % mejor eficiencia energética frente al 2600, además de una GPU Xclipse 970 33 % más potente y 40 % menos consumo. El chip soportará RAM LPDDR5X, almacenamiento UFS 4.1/5.0, pantallas 4K 120 Hz y cámaras de hasta 320 MP, pero solo llegará a algunos mercados; en EE. UU. y en el modelo Ultra se mantendrá Snapdragon.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Xataka",
+   "titulo": "Intel ofrece chips IA a gigantes chinos como alternativa a Nvidia",
+   "titulo_original": "China ya ha encontrado con quién sustituir los chips para IA de Nvidia: Intel",
+   "enlace": "https://www.xataka.com/robotica-e-ia/china-ha-encontrado-quien-sustituir-chips-para-ia-nvidia-intel",
+   "resumen": "ByteDance, Alibaba y Tencent estarían negociando la compra de más de dos millones de GPUs Crescent Island de Intel, valoradas entre 16.000 y 22.000 millones de dólares. Los chips, presentados como Intel GPU D-Series (D270), buscan reemplazar la RTX Pro 5500, cuya exportación a China fue bloqueada por Nvidia. Intel no ha confirmado el acuerdo y afirma que cumple la normativa vigente. La posible venta representa un ingreso importante para Intel, que depende cada vez más del mercado chino, pero también lo expone a riesgos regulatorios y a la competencia de hardware local chino.",
+   "analisis": ""
+  }
+ ],
+ "ingles": {
+  "fuente": "The Verge",
+  "titulo": "Lawmakers Tighten Rules on Chip Exports",
+  "resumen": "Lawmakers are working on new rules for sending computer chips to other countries. The rules would give the government more power to watch chip sales. They also want to limit some equipment used to make chips. The goal is to protect security and keep technology safe.",
+  "enlace": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+  "titulo_original": "Nvidia scandal propels Congress to crack down on chip exports"
+ },
+ "modelos": [
+  "Groq openai/gpt-oss-120b"
+ ]
+}

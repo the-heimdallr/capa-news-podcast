@@ -1,0 +1,646 @@
+WEBVTT
+
+00:00:00.098 --> 00:00:07.047
+Hola, ¿qué tal? Esto es Línea de Comando: tecnología, ciberdefensa y poder. Hoy es
+
+00:00:07.047 --> 00:00:13.704
+martes 22 de diciembre. Vienen 22 noticias y el análisis de las 3 que más pesan.
+
+00:00:13.801 --> 00:00:17.718
+Los resúmenes y el análisis están hechos con inteligencia artificial a partir de las
+
+00:00:17.718 --> 00:00:22.704
+noticias, con la mirada de Javier Velazquez. Las fuentes están en las notas del
+
+00:00:22.704 --> 00:00:24.216
+episodio.
+
+00:00:24.314 --> 00:00:26.640
+Inteligencia artificial.
+
+00:00:26.737 --> 00:00:32.592
+Según Xataka: China adapta IA a chips locales ante restricciones de EE.UU.
+
+00:00:32.689 --> 00:00:36.725
+China no puede adquirir los GPUs de gama alta de Nvidia y está diseñando
+
+00:00:36.725 --> 00:00:43.520
+modelos de IA pensados para sus propios procesadores. MiniMax lanzó el modelo M4, optimizado
+
+00:00:43.520 --> 00:00:47.889
+para el Ascend 950DT de Huawei, que tiene la mitad de ancho de banda
+
+00:00:47.889 --> 00:00:54.056
+HBM y solo un 13 % de la potencia FP4 del GB300 de Nvidia. Para
+
+00:00:54.056 --> 00:00:59.937
+compensar, usa una atención reducida (MSA2) y descarga parte de la caché KV a
+
+00:00:59.937 --> 00:01:06.532
+SSD (MFlashKV). Otras firmas chinas siguen la misma estrategia mientras EE.UU. endurece licencias de
+
+00:01:06.532 --> 00:01:10.152
+exportación y busca rastrear los chips críticos.
+
+00:01:10.249 --> 00:01:13.032
+Análisis desde la Línea de Comando.
+
+00:01:13.129 --> 00:01:17.010
+China se quedó sin acceso a los GPUs de Nvidia y decidió diseñar sus
+
+00:01:17.010 --> 00:01:21.984
+modelos de IA pensando primero en los chips que fabrica en casa. MiniMax mostró
+
+00:01:21.984 --> 00:01:27.115
+el M4, que corre sobre el Ascend 950DT de Huawei, un procesador con la
+
+00:01:27.115 --> 00:01:30.996
+mitad del ancho de banda de memoria HBM y solo un 13 % de la
+
+00:01:30.996 --> 00:01:37.055
+potencia en FP4 que ofrece el GB300 de Nvidia. Para compensar, la firma inventó
+
+00:01:37.055 --> 00:01:42.936
+dos trucos: MSA2, que aligera la carga de atención, y MFlashKV, que descarga parte
+
+00:01:42.936 --> 00:01:48.710
+de la caché KV a SSD tradicionales. La solución suena ingeniosa, pero aún no
+
+00:01:48.710 --> 00:01:54.865
+hay métricas independientes que demuestren que el modelo realmente iguala a sus contrapartes occidentales.
+
+00:01:54.865 --> 00:02:00.198
+El problema no es solo el hardware: la restricción de exportación de EE. UU., reforzada
+
+00:02:00.198 --> 00:02:04.722
+con licencias y la Export Controls Modernization Act, está obligando a que los chips
+
+00:02:04.722 --> 00:02:09.948
+se rastreen y limitando el alquiler remoto de centros de datos extranjeros. Cada vez
+
+00:02:09.948 --> 00:02:14.460
+que Washington cierra una puerta, China abre otra, pero la puerta es más estrecha
+
+00:02:14.460 --> 00:02:19.329
+y costosa. El juego de poder queda claro: el acceso a la capacidad de
+
+00:02:19.329 --> 00:02:24.555
+cálculo sigue siendo la moneda de cambio. Si la única salida es “optimizar para
+
+00:02:24.555 --> 00:02:30.240
+menos”, ¿hasta dónde podrá seguir compitiendo China sin sacrificar la calidad de sus modelos?
+
+00:02:30.337 --> 00:02:35.856
+Según WWWhat's new: OpenAI abre Voyager y GPT‑Ada a socios selectos.
+
+00:02:35.953 --> 00:02:41.108
+OpenAI lanzó el programa Voyager, que brinda acceso anticipado a su nuevo modelo GPT‑Ada
+
+00:02:41.108 --> 00:02:45.965
+a un grupo limitado de empresas y laboratorios, entre ellos AMD, Shopify y Epic
+
+00:02:45.965 --> 00:02:51.784
+Games. El modelo podrá usarse vía API, Codex y plataformas de socios, pero sin
+
+00:02:51.784 --> 00:02:57.832
+precios públicos; la facturación será por tokens o acuerdos a medida. OpenAI indica que
+
+00:02:57.832 --> 00:03:02.998
+usará los resultados para mejorar sus productos masivos, aunque los detalles de propiedad intelectual
+
+00:03:02.998 --> 00:03:06.024
+y los costos exactos no se han revelado.
+
+00:03:06.121 --> 00:03:11.040
+Según The Verge: Google reconoce que su IA reduce el tráfico a sitios web.
+
+00:03:11.138 --> 00:03:15.066
+Google admitió que las funciones de búsqueda con IA están disminuyendo la cantidad de
+
+00:03:15.066 --> 00:03:19.206
+usuarios que visitan los sitios de origen de la información. En un blog de
+
+00:03:19.206 --> 00:03:24.670
+Google Cloud, los portavoces Vinod Muralidhar y Mike Hansen señalaron que "muchas menos personas"
+
+00:03:24.670 --> 00:03:28.004
+hacen clic en los enlaces citados por los motores de respuesta de IA y
+
+00:03:28.004 --> 00:03:32.706
+que la mayoría de los sitios no fueron diseñados para este escenario. El modelo
+
+00:03:32.706 --> 00:03:38.784
+tradicional de indexación y referencia está cambiando, afectando a editores y publicadores.
+
+00:03:38.881 --> 00:03:41.664
+Análisis desde la Línea de Comando.
+
+00:03:41.761 --> 00:03:46.178
+Google admite que su IA de búsqueda está “robando” tráfico a los sitios que
+
+00:03:46.178 --> 00:03:50.735
+alimentan sus respuestas. La pieza clave es que el motor ya no entrega un
+
+00:03:50.735 --> 00:03:55.533
+listado de resultados, sino un fragmento listo para consumir, y el usuario rara vez
+
+00:03:55.533 --> 00:04:00.794
+pulsa “ver más”. Desde el punto de vista técnico, eso significa que el algoritmo
+
+00:04:00.794 --> 00:04:06.318
+extrae texto del HTML, lo sintetiza y lo muestra sin pasar por el enlace.
+
+00:04:06.318 --> 00:04:10.842
+El código no cambia, pero la interacción sí: el click‑through se vuelve opcional y,
+
+00:04:10.842 --> 00:04:17.556
+en la práctica, casi inexistente. En materia de seguridad, menos visitas implica menos exposición
+
+00:04:17.556 --> 00:04:24.735
+a los mecanismos de defensa habituales (CAPTCHAs, firewalls por tráfico). Al mismo tiempo, los
+
+00:04:24.735 --> 00:04:28.997
+editores quedan con un modelo de negocio que no contempló este consumo de datos;
+
+00:04:28.997 --> 00:04:33.604
+la pérdida de ingresos los empuja a buscar alternativas, a veces menos seguras, como
+
+00:04:33.604 --> 00:04:40.378
+suscripciones forzadas o paywalls agresivos. Políticamente, el desequilibrio refuerza el poder de Google como
+
+00:04:40.378 --> 00:04:45.914
+gatekeeper de la información. Si los editores no pueden monetizar, su capacidad de producir
+
+00:04:45.914 --> 00:04:51.818
+contenido independiente se debilita, y la regulación sobre plataformas de IA gana peso. ¿Quién
+
+00:04:51.818 --> 00:04:55.632
+controla la puerta cuando la puerta ya no necesita abrirse?
+
+00:04:55.729 --> 00:05:00.456
+Según ZDNet: Apple corrige vulnerabilidad zero‑day crítica.
+
+00:05:00.553 --> 00:05:07.241
+Apple lanzó una actualización que soluciona una vulnerabilidad zero‑day utilizada en ataques dirigidos. La
+
+00:05:07.241 --> 00:05:12.253
+falla permitía la ejecución de código arbitrario en dispositivos afectados, lo que la convertía
+
+00:05:12.253 --> 00:05:17.813
+en un objetivo atractivo para actores maliciosos. Se recomienda a todos los usuarios instalar
+
+00:05:17.813 --> 00:05:21.528
+la actualización lo antes posible para mitigar el riesgo.
+
+00:05:21.625 --> 00:05:27.576
+Según Google DeepMind: DeepMind lanza agente de supervisión de seguridad en tiempo real.
+
+00:05:27.673 --> 00:05:32.268
+Google DeepMind presentó un agente interno diseñado para vigilar y controlar la seguridad de
+
+00:05:32.268 --> 00:05:37.778
+otros sistemas de IA mientras operan. El objetivo es detectar comportamientos anómalos o riesgos
+
+00:05:37.778 --> 00:05:44.195
+emergentes en tiempo real, ofreciendo una capa adicional de protección. La evaluación preliminar indica
+
+00:05:44.195 --> 00:05:49.099
+que el agente puede intervenir automáticamente para mitigar amenazas, aunque aún se están afinando
+
+00:05:49.099 --> 00:05:51.912
+sus criterios de detección y respuesta.
+
+00:05:52.009 --> 00:05:59.616
+Según Hugging Face: DFlash2 acelera LFM3 hasta 4.5x en portátiles y móviles.
+
+00:05:59.713 --> 00:06:04.451
+Hugging Face anunció que su nuevo motor DFlash2 permite ejecutar el modelo LFM3 en
+
+00:06:04.451 --> 00:06:08.570
+laptops y teléfonos con una velocidad de hasta 4.5 veces mayor que
+
+00:06:08.570 --> 00:06:14.604
+versiones anteriores. La mejora se logra mediante optimizaciones de compilación y uso de hardware
+
+00:06:14.604 --> 00:06:19.866
+más eficiente. El anuncio se centra en la reducción de latencia y consumo energético
+
+00:06:19.866 --> 00:06:23.184
+para aplicaciones de IA en dispositivos de consumo.
+
+00:06:23.281 --> 00:06:28.440
+Según Wired: EEUU controla la guerra de chips IA contra China.
+
+00:06:28.537 --> 00:06:32.597
+El Congreso aprobó un paquete legislativo para frenar el acceso de China a chips
+
+00:06:32.597 --> 00:06:38.106
+de inteligencia artificial de última generación. La presión surgió tras la intervención del CEO
+
+00:06:38.106 --> 00:06:43.701
+de Nvidia, Jensen Huang, que alertó sobre los riesgos de la tecnología. Las nuevas
+
+00:06:43.701 --> 00:06:48.475
+normas buscan limitar la exportación de componentes críticos y reforzar la vigilancia de proyectos
+
+00:06:48.475 --> 00:06:50.640
+de IA en territorio chino.
+
+00:06:50.737 --> 00:06:53.520
+Análisis desde la Línea de Comando.
+
+00:06:53.617 --> 00:06:56.820
+El Congreso se metió de lleno en la guerra de chips de IA, y
+
+00:06:56.820 --> 00:07:01.210
+lo hizo sin esperar a que el mercado lo dictara. La presión surgió después
+
+00:07:01.210 --> 00:07:06.317
+de que el propio Jensen Huang, CEO de Nvidia, encendiera la discusión; sus comentarios
+
+00:07:06.317 --> 00:07:10.639
+fueron el catalizador para que legisladores aprueben un paquete de medidas que busca frenar
+
+00:07:10.639 --> 00:07:16.174
+el acceso de China a los procesadores más avanzados. Para los ingenieros, la noticia
+
+00:07:16.174 --> 00:07:20.508
+no cambia el diseño del silicio: los chips siguen siendo los mismos, pero ahora
+
+00:07:20.508 --> 00:07:25.734
+habrá un filtro político antes de que puedan exportarse. El proceso de certificación se
+
+00:07:25.734 --> 00:07:29.781
+vuelve otro paso más en la cadena de desarrollo, y eso retrasa los ciclos
+
+00:07:29.781 --> 00:07:35.103
+de lanzamiento y eleva los costos de cumplimiento. En términos de seguridad, el intento
+
+00:07:35.103 --> 00:07:40.639
+de contener la IA china es una jugada de “defensa preventiva”. Limitar el hardware
+
+00:07:40.639 --> 00:07:46.698
+no elimina la amenaza, solo la desplaza: los actores estatales pueden buscar rutas alternativas,
+
+00:07:46.698 --> 00:07:50.305
+como la fabricación local o el uso de chips de menor capacidad pero más
+
+00:07:50.305 --> 00:07:56.496
+accesibles. Políticamente, la medida refuerza la idea de que la soberanía tecnológica se mide
+
+00:07:56.496 --> 00:08:01.639
+en exportaciones controladas. ¿Cuántas veces más tendrá que volver a pasar el Congreso por
+
+00:08:01.639 --> 00:08:06.000
+la puerta del silicio antes de que la balanza de poder se mueva realmente?
+
+00:08:06.097 --> 00:08:11.616
+Según ZDNet: Samsung adelanta su línea de home theater 2027.
+
+00:08:11.713 --> 00:08:15.475
+Samsung mostró antes de tiempo su catálogo de sistemas de cine en casa para
+
+00:08:15.475 --> 00:08:20.770
+2027 en el CES. La oferta se asemeja a la de un competidor modular,
+
+00:08:20.770 --> 00:08:26.544
+con diseños que permiten combinar componentes. La noticia destaca la anticipación del lanzamiento y
+
+00:08:26.544 --> 00:08:31.032
+la similitud estética, sin entrar en especificaciones técnicas.
+
+00:08:31.129 --> 00:08:36.240
+Según The Verge: Congreso aprueba paquete de control de exportación de chips.
+
+00:08:36.337 --> 00:08:40.778
+Tras el escándalo de seguridad en Nvidia, la Cámara aprobó por unanimidad un paquete
+
+00:08:40.778 --> 00:08:45.242
+de tres proyectos de ley —AI OVERWATCH Act, MATCH Act y Chip Security Act—
+
+00:08:45.242 --> 00:08:50.370
+y los envió al presidente. El Senado también los aprobó sin objeciones, pese a
+
+00:08:50.370 --> 00:08:54.692
+que el proyecto de gasto de defensa al que estaban vinculados no pasó. Los
+
+00:08:54.692 --> 00:08:59.537
+textos buscan reforzar la supervisión federal sobre la exportación de semiconductores y limitar la
+
+00:08:59.537 --> 00:09:02.496
+venta de equipos de fabricación críticos.
+
+00:09:02.594 --> 00:09:05.472
+Google, Microsoft y NVIDIA.
+
+00:09:05.569 --> 00:09:10.224
+Según Xataka: IA derriba barreras y acelera ciberataques.
+
+00:09:10.321 --> 00:09:14.762
+Satya Nadella advierte que la inteligencia artificial ha reducido drásticamente el costo y la
+
+00:09:14.762 --> 00:09:20.666
+velocidad para lanzar ciberataques, permitiendo a actores con pocos recursos generar amenazas antes reservadas
+
+00:09:20.666 --> 00:09:26.009
+a estados. Cita incidentes recientes, como el acceso a un sistema de alertas del
+
+00:09:26.009 --> 00:09:31.354
+DOJ estadounidense y filtraciones masivas en Países Bajos, que demuestran la rapidez con la
+
+00:09:31.354 --> 00:09:37.188
+que los exploits basados en IA se materializan. Señala la asimetría creciente: mientras el
+
+00:09:37.188 --> 00:09:42.426
+atacante necesita encontrar un solo fallo, el defensor debe corregir todos, y los parches
+
+00:09:42.426 --> 00:09:45.648
+críticos pueden quedar obsoletos en minutos.
+
+00:09:45.746 --> 00:09:47.616
+Ciberdefensa.
+
+00:09:47.713 --> 00:09:54.120
+Según Segu-Info: OpenWrt corrige vulnerabilidad de 13 años que da root vía web.
+
+00:09:54.217 --> 00:10:01.348
+OpenWrt lanzó la versión 25.12.7 para parchear una falla crítica en uhttpd que permitía ejecutar
+
+00:10:01.348 --> 00:10:06.489
+comandos como root sin autenticación a través de la interfaz web. El bug, presente
+
+00:10:06.489 --> 00:10:11.524
+desde 2013, afecta a todas las versiones que incluyen uhttpd-mod-ubus y tiene una puntuación
+
+00:10:11.524 --> 00:10:18.120
+CVSS de 9,8. La corrección añade validaciones, limita el tamaño de la respuesta y
+
+00:10:18.120 --> 00:10:25.322
+controla rutas repetidas. Los routers con versiones anteriores a 25.12.7 deben actualizar el paquete
+
+00:10:25.322 --> 00:10:29.620
+uhttpd o migrar a versiones soportadas, ya que la rama 24.10 está fuera de
+
+00:10:29.620 --> 00:10:31.080
+soporte.
+
+00:10:31.177 --> 00:10:36.096
+Según INCIBE: Synology corrige cinco fallas críticas en PHP.
+
+00:10:36.193 --> 00:10:42.253
+Investigadores detectaron cinco vulnerabilidades críticas en el paquete PHP de Synology, una de ellas (
+
+00:10:42.253 --> 00:10:52.476
+CVE‑2026‑151070) permite inyección SQL cuando se usa el juego de caracteres gb18030 con MySQL.
+
+00:10:52.476 --> 00:10:58.036
+Synology lanzó actualizaciones para DSM y DSM Enterprise que corrigen los fallos y recomienda
+
+00:10:58.036 --> 00:11:05.107
+actualizar los paquetes PHP y evitar gb18030 hasta completar la instalación. Las otras cuatro
+
+00:11:05.107 --> 00:11:09.048
+vulnerabilidades no son explotables según el fabricante.
+
+00:11:09.145 --> 00:11:14.181
+Según The Hacker News: Compromiso de la cadena de suministro en PyMilvus 3.
+
+00:11:14.181 --> 00:11:16.176
+0.6.
+
+00:11:16.273 --> 00:11:23.737
+Investigadores de ciberseguridad detectaron que la versión 3.0.6 del paquete PyMilvus, SDK oficial de Python
+
+00:11:23.737 --> 00:11:29.187
+para la base de datos vectorial Milvus, incluye un malware que roba credenciales. El
+
+00:11:29.187 --> 00:11:33.378
+código malicioso se introdujo a través del propio pipeline de publicación del proyecto en
+
+00:11:33.378 --> 00:11:38.949
+PyPI. El ataque afecta a desarrolladores que usan la librería en entornos cloud y
+
+00:11:38.949 --> 00:11:44.199
+de IA, exponiendo sus claves de acceso. Los equipos de seguridad de varias firmas
+
+00:11:44.199 --> 00:11:46.944
+han alertado sobre la vulnerabilidad.
+
+00:11:47.041 --> 00:11:53.184
+Según Dark Reading: Nuevo certificado enseña a auditores a validar la gobernanza de IA.
+
+00:11:53.281 --> 00:11:57.864
+Un programa de certificación ha sido lanzado para capacitar a auditores en la verificación
+
+00:11:57.864 --> 00:12:03.541
+de pruebas concretas de cumplimiento de la gobernanza de inteligencia artificial. La iniciativa busca
+
+00:12:03.541 --> 00:12:07.481
+pasar de listas de verificación genéricas a evidencias reales de que las políticas se
+
+00:12:07.481 --> 00:12:12.219
+aplican y se hacen cumplir. El objetivo es que los auditores puedan solicitar y
+
+00:12:12.219 --> 00:12:15.216
+evaluar esas pruebas de manera estructurada.
+
+00:12:15.313 --> 00:12:21.528
+Según The Hacker News: Anthropic y OpenAI lanzan modelos IA con capacidades ofensivas.
+
+00:12:21.625 --> 00:12:27.089
+Anthropic presentó Claude Opus 5.6 y Sonnet 5.6, mientras OpenAI
+
+00:12:27.089 --> 00:12:31.839
+anunció nuevos modelos con mejoras en ciberseguridad, pocos días después de que Google publicara
+
+00:12:31.839 --> 00:12:37.266
+Gemini Titanium. Ambos proveedores afirman que sus versiones 5.6 superan a las
+
+00:12:37.266 --> 00:12:43.075
+5.5 en habilidades ofensivas para pruebas de seguridad. La noticia indica una carrera
+
+00:12:43.075 --> 00:12:47.063
+rápida entre los grandes actores de IA para ofrecer herramientas que pueden ser usadas
+
+00:12:47.063 --> 00:12:50.328
+tanto en defensa como en ataques cibernéticos.
+
+00:12:50.425 --> 00:12:52.536
+Poder y tecnología.
+
+00:12:52.633 --> 00:12:57.744
+Según El País: Enfermerxs de Kaiser inician huelga por IA en hospitales.
+
+00:12:57.841 --> 00:13:04.210
+Alrededor de 25.000 enfermerxs de Kaiser Permanente, el mayor empleador privado de California, iniciaron
+
+00:13:04.210 --> 00:13:09.601
+una huelga de 48 horas. La medida responde a su preocupación por la implementación de
+
+00:13:09.601 --> 00:13:15.982
+inteligencia artificial en hospitales y centros médicos, que consideran insegura. Kaiser atiende a más
+
+00:13:15.982 --> 00:13:18.936
+de nueve millones de personas en el estado.
+
+00:13:19.033 --> 00:13:24.984
+Según elDiario.es: Artex, la IA china que alimenta ciberataques globales.
+
+00:13:25.081 --> 00:13:29.855
+Baidu premió en septiembre a Artex, una herramienta de código abierto diseñada para integrar
+
+00:13:29.855 --> 00:13:36.412
+modelos de IA y detectar vulnerabilidades. Un mes después, su creador intentó eliminarla, pero
+
+00:13:36.412 --> 00:13:42.519
+ya existían al menos 12.000 copias. Desde entonces, Artex y variantes similares se usan en
+
+00:13:42.519 --> 00:13:49.841
+ataques contra bancos surcoreanos, sistemas de prestaciones en EE UU, supermercados australianos y entidades europeas,
+
+00:13:49.841 --> 00:13:54.400
+donde la IA dirige el ataque de forma autónoma, aumentando velocidad y escala sin
+
+00:13:54.400 --> 00:13:57.144
+cambiar las técnicas tradicionales.
+
+00:13:57.241 --> 00:14:02.520
+Según Infobae: Apple abre funciones de iPhone a relojes externos en Japón.
+
+00:14:02.617 --> 00:14:08.034
+Apple anunció que, a partir de 2027, permitirá que relojes de marcas distintas al
+
+00:14:08.034 --> 00:14:12.939
+Apple Watch reciban notificaciones con imágenes y respondan mensajes desde la muñeca, que el
+
+00:14:12.939 --> 00:14:17.617
+iPhone inicie el emparejamiento con accesorios cercanos y que comparta las contraseñas de Wi‑Fi
+
+00:14:17.617 --> 00:14:23.496
+guardadas. La medida responde a la Ley de Competencia de Software para Teléfonos Inteligentes,
+
+00:14:23.496 --> 00:14:28.615
+que prohíbe bloquear funciones del sistema operativo a terceros. En Japón la apertura se
+
+00:14:28.615 --> 00:14:34.104
+presenta como voluntaria, mientras que en la UE ya se implementó por obligación normativa.
+
+00:14:34.201 --> 00:14:39.384
+Según elDiario.es: DGT sufre ciberataque y limita servicios.
+
+00:14:39.481 --> 00:14:44.553
+La Dirección General de Tráfico informó que un incidente de ciberseguridad está provocando limitaciones
+
+00:14:44.553 --> 00:14:48.753
+temporales en varios de sus servicios y la caída de su página web. El
+
+00:14:48.753 --> 00:14:53.467
+organismo advierte que la situación podría repetirse en los próximos días mientras implementa medidas
+
+00:14:53.467 --> 00:14:59.705
+excepcionales para proteger los sistemas y la información de la ciudadanía. Está trabajando coordinadamente
+
+00:14:59.705 --> 00:15:04.514
+con el Centro Criptológico Nacional y el COCS, y el restablecimiento será progresivo según
+
+00:15:04.514 --> 00:15:07.224
+se verifiquen condiciones de seguridad.
+
+00:15:07.321 --> 00:15:09.096
+Programación.
+
+00:15:09.193 --> 00:15:16.176
+Según GitHub Blog: Git 2.98 anuncia SHA‑256 y reftable como defaults.
+
+00:15:16.273 --> 00:15:25.640
+Git lanzó la versión 2.98 con 707 commits y 161 colaboradores. Saltó de 2.56.1 a 2
+
+00:15:25.640 --> 00:15:29.961
+.98.0 para señalar la llegada de la 3.0, que
+
+00:15:29.961 --> 00:15:37.390
+hará SHA‑256 el identificador por defecto y usará reftable para referencias. Además, compilará requerirá
+
+00:15:37.390 --> 00:15:43.033
+Rust. Incluye una nueva verificación de conectividad incremental que reduce el costo de pushes
+
+00:15:43.033 --> 00:15:47.736
+en repositorios grandes, aunque puede ser más lenta con muchos commits.
+
+00:15:47.834 --> 00:15:49.776
+Más tecnología.
+
+00:15:49.873 --> 00:15:56.376
+Según Hipertextual: Samsung lanza el Exynos 2700 para algunos Galaxy S27.
+
+00:15:56.473 --> 00:16:02.640
+Samsung presentó el nuevo SoC Exynos 2700, fabricado en 2 nm y con diez núcleos,
+
+00:16:02.640 --> 00:16:08.042
+incluido un par de núcleos Ultra. Promete hasta un 19 % más de rendimiento y
+
+00:16:08.042 --> 00:16:16.054
+33 % mejor eficiencia energética frente al 2600, además de una GPU Xclipse 970 33 %
+
+00:16:16.054 --> 00:16:24.316
+más potente y 40 % menos consumo. El chip soportará RAM LPDDR5X, almacenamiento UFS 4
+
+00:16:24.316 --> 00:16:31.209
+.1/5.0, pantallas 4K 120 Hz y cámaras de hasta 320 MP,
+
+00:16:31.209 --> 00:16:35.542
+pero solo llegará a algunos mercados; en EE. UU. y en el modelo Ultra se
+
+00:16:35.542 --> 00:16:37.536
+mantendrá Snapdragon.
+
+00:16:37.633 --> 00:16:43.392
+Según Xataka: Intel ofrece chips IA a gigantes chinos como alternativa a Nvidia.
+
+00:16:43.489 --> 00:16:48.263
+ByteDance, Alibaba y Tencent estarían negociando la compra de más de dos millones de
+
+00:16:48.263 --> 00:16:55.915
+GPUs Crescent Island de Intel, valoradas entre 16.000 y 22.000 millones de dólares. Los chips,
+
+00:16:55.915 --> 00:17:03.915
+presentados como Intel GPU D-Series (D270), buscan reemplazar la RTX Pro 5500, cuya exportación
+
+00:17:03.915 --> 00:17:08.784
+a China fue bloqueada por Nvidia. Intel no ha confirmado el acuerdo y afirma
+
+00:17:08.784 --> 00:17:14.701
+que cumple la normativa vigente. La posible venta representa un ingreso importante para Intel,
+
+00:17:14.701 --> 00:17:18.463
+que depende cada vez más del mercado chino, pero también lo expone a riesgos
+
+00:17:18.463 --> 00:17:22.128
+regulatorios y a la competencia de hardware local chino.
+
+00:17:22.225 --> 00:17:25.824
+Y para practicar, la noticia del día en inglés.
+
+00:17:25.929 --> 00:17:30.768
+From The Verge: Lawmakers Tighten Rules on Chip Exports.
+
+00:17:30.873 --> 00:17:36.795
+Lawmakers are working on new rules for sending computer chips to other countries. The
+
+00:17:36.795 --> 00:17:42.226
+rules would give the government more power to watch chip sales. They also want
+
+00:17:42.226 --> 00:17:47.712
+to limit some equipment used to make chips. The goal is to protect security
+
+00:17:47.712 --> 00:17:50.448
+and keep technology safe.
+
+00:17:50.545 --> 00:17:55.662
+Eso fue Línea de Comando. Si te sirvió, seguinos en Spotify o en tu
+
+00:17:55.662 --> 00:18:01.734
+app de podcasts, dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana,
+
+00:18:01.734 --> 00:18:03.048
+más.

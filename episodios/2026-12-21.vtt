@@ -1,0 +1,547 @@
+WEBVTT
+
+00:00:00.098 --> 00:00:07.047
+Hola, ¿qué tal? Esto es Línea de Comando: tecnología, ciberdefensa y poder. Hoy es
+
+00:00:07.047 --> 00:00:13.656
+lunes 21 de diciembre. Vienen 20 noticias y el análisis de las 1 que más pesan.
+
+00:00:13.753 --> 00:00:17.670
+Los resúmenes y el análisis están hechos con inteligencia artificial a partir de las
+
+00:00:17.670 --> 00:00:22.656
+noticias, con la mirada de Javier Velazquez. Las fuentes están en las notas del
+
+00:00:22.656 --> 00:00:24.168
+episodio.
+
+00:00:24.266 --> 00:00:26.592
+Inteligencia artificial.
+
+00:00:26.689 --> 00:00:31.728
+Según Xataka: IA multiplica ataques cibernéticos en España y el mundo.
+
+00:00:31.825 --> 00:00:38.087
+Renfe, Aena, Redsys, la Agencia Tributaria y otras organizaciones han sufrido filtraciones de datos
+
+00:00:38.087 --> 00:00:45.823
+en semanas recientes. La AEPD registró 1.576 notificaciones de brechas en octubre, cinco veces más
+
+00:00:45.823 --> 00:00:50.763
+que el mismo mes de 2025, y 7.500 en los últimos 12 meses frente a
+
+00:00:50.763 --> 00:00:58.108
+2.765 en 2025. Expertos atribuyen el aumento a herramientas de IA como Artex, que
+
+00:00:58.108 --> 00:01:02.918
+automatizan la búsqueda de vulnerabilidades y la extracción de datos, reduciendo la barrera de
+
+00:01:02.918 --> 00:01:07.632
+entrada para los ciberdelincuentes y acelerando los ataques de días a horas.
+
+00:01:07.729 --> 00:01:13.320
+Según Genbeta: IA de OpenAI identifica autor histórico en 20 minutos.
+
+00:01:13.417 --> 00:01:18.120
+El historiador Mark Humphries usó el modelo GPT‑6.2 Astra para analizar imágenes de
+
+00:01:18.120 --> 00:01:23.024
+un cuaderno de dibujos del siglo XIX y, tras proporcionar dos nombres posibles, la
+
+00:01:23.024 --> 00:01:27.381
+IA señaló al vizconde de Chabot, respaldado por una nota de una tesis doctoral
+
+00:01:27.381 --> 00:01:32.879
+de 2014. Con esa pista, Humphries encontró en archivos un diario del vizconde que
+
+00:01:32.879 --> 00:01:38.891
+coincidía con una ilustración de 1808. El hallazgo le tomó tres jornadas de redacción
+
+00:01:38.891 --> 00:01:42.474
+y permite a sus estudiantes enfocarse más en el análisis que en la transcripción
+
+00:01:42.474 --> 00:01:44.208
+de documentos.
+
+00:01:44.305 --> 00:01:49.824
+Según Xataka: Modelos de IA abiertos de EE UU y Europa compiten con China.
+
+00:01:49.921 --> 00:01:55.731
+Los nuevos modelos de IA de código abierto de EE UU y Europa, como Qwen4‑35B‑A3B,
+
+00:01:55.731 --> 00:02:01.004
+Glimmer 1.5 y Mistral 5 Nano, están alcanzando rendimientos que antes solo lograban
+
+00:02:01.004 --> 00:02:06.657
+los modelos chinos. Según benchmarks internos de Meta, Glimmer 1.5 supera a
+
+00:02:06.657 --> 00:02:12.181
+Qwen4 en la prueba DeepSWE, aunque la procedencia de los datos no está clara.
+
+00:02:12.181 --> 00:02:17.300
+Los modelos pueden ejecutarse en hardware modesto, pero se recomienda más memoria o GPUs
+
+00:02:17.300 --> 00:02:24.624
+potentes para mejor desempeño. China sigue liderando en descargas, pero la competencia se intensifica.
+
+00:02:24.721 --> 00:02:30.072
+Según Wired: El nuevo rechazo a los centros de datos: la IA como amenaza.
+
+00:02:30.169 --> 00:02:33.538
+Durante casi dos años la oposición a los centros de datos se centró en
+
+00:02:33.538 --> 00:02:39.476
+su consumo de agua y energía. En 2026 surgió una nueva razón de rechazo:
+
+00:02:39.476 --> 00:02:45.262
+la inteligencia artificial que se alimenta de esos mismos centros. Según Wired, la gente
+
+00:02:45.262 --> 00:02:49.524
+ahora los ve como la fuente de poder de los "dioses" de IA, generando
+
+00:02:49.524 --> 00:02:51.600
+temor y resistencia.
+
+00:02:51.697 --> 00:02:56.904
+Según ZDNet: Linux 7.4 llega con kernel extra‑grande.
+
+00:02:57.001 --> 00:03:01.799
+Linus Torvalds anunció la publicación del kernel Linux 7.4, una versión de
+
+00:03:01.799 --> 00:03:07.713
+gran tamaño que incorpora las últimas mejoras y correcciones. El nuevo lanzamiento está disponible
+
+00:03:07.713 --> 00:03:13.784
+para todos los usuarios y desarrolladores. Además, Torvalds pidió a los mantenedores que aprovechen
+
+00:03:13.784 --> 00:03:18.336
+las fiestas para descansar y no trabajar en parches durante el período festivo.
+
+00:03:18.434 --> 00:03:20.304
+Ciberdefensa.
+
+00:03:20.401 --> 00:03:25.776
+Según Segu-Info: Google expone exploit remoto crítico en kernel Linux.
+
+00:03:25.873 --> 00:03:34.956
+Una vulnerabilidad crítica (CVE‑2026‑98432) en el subsistema TCP/IPv4 del kernel Linux permite
+
+00:03:34.956 --> 00:03:39.647
+a un atacante remoto provocar una condición de carrera y un Use‑After‑Free mediante paquetes
+
+00:03:39.647 --> 00:03:47.335
+TCP SYN con opciones IPv4, afectando cualquier puerto abierto. El fallo, presente desde la
+
+00:03:47.335 --> 00:03:54.002
+versión 4.4, se ha demostrado con una única conexión TCP convencional, logrando ejecución de código
+
+00:03:54.002 --> 00:03:59.990
+como root sin autenticación. El parche oficial reemplaza la liberación inmediata por kfreercu() y
+
+00:03:59.990 --> 00:04:04.752
+protege la estructura de opciones IPv4 durante la lectura concurrente.
+
+00:04:04.849 --> 00:04:07.632
+Análisis desde la Línea de Comando.
+
+00:04:07.729 --> 00:04:12.739
+Google vuelve a recordarnos que el kernel de Linux no es un “código inmune”.
+
+00:04:12.739 --> 00:04:20.143
+La CVE‑2026‑98432, con un CVSS de 9.8, explota una condición de carrera en
+
+00:04:20.143 --> 00:04:27.727
+el three‑way handshake TCP sobre IPv4. Un paquete SYN con opciones IPv4, enviado a
+
+00:04:27.727 --> 00:04:31.786
+cualquier puerto abierto, dispara un Use‑After‑Free en el heap del kernel antes de que
+
+00:04:31.786 --> 00:04:36.846
+la aplicación de espacio de usuario siquiera toque la conexión. En la práctica, un
+
+00:04:36.846 --> 00:04:42.024
+atacante remoto puede saltar al nivel root sin credenciales, provocando desde un simple panic
+
+00:04:42.024 --> 00:04:47.441
+hasta una ejecución controlada de código. El detalle curioso es que la vulnerabilidad no
+
+00:04:47.441 --> 00:04:52.524
+depende de MPTCP; la demo de Anthropic la usó con un listener MPTCP, pero
+
+00:04:52.524 --> 00:04:56.322
+Google y el equipo de Go dejaron claro que cualquier servidor expuesto a Internet
+
+00:04:56.322 --> 00:05:01.810
+está en la mira. La solución pasa por reemplazar la liberación inmediata por kfreercu()
+
+00:05:01.810 --> 00:05:06.215
+en los destructores críticos, una medida que Red Hat ya incorpora aunque advierte que
+
+00:05:06.215 --> 00:05:11.524
+desactivar MPTCP no basta. El problema no es el “bug” sino la cadena de
+
+00:05:11.524 --> 00:05:15.977
+confianza que permite que un kernel tan extendido siga circulando sin parches críticos en
+
+00:05:15.977 --> 00:05:22.120
+producción. ¿Cuántas infraestructuras críticas siguen confiando en versiones del kernel que todavía exponen esa
+
+00:05:22.120 --> 00:05:23.808
+puerta trasera?
+
+00:05:23.905 --> 00:05:30.072
+Según INCIBE: HPE iLO expone 14 vulnerabilidades críticas y altas.
+
+00:05:30.169 --> 00:05:35.729
+Se han identificado 14 fallas en los productos HPE Integrated Lights-Out (iLO) y en el
+
+00:05:35.729 --> 00:05:41.298
+firmware de HPE Cray EX, incluidas dos de severidad crítica y nueve altas. Un
+
+00:05:41.298 --> 00:05:46.202
+atacante remoto sin autenticación podría evadir la autenticación vía IPMI sobre LAN o ejecutar
+
+00:05:46.202 --> 00:05:52.333
+código antes del arranque del sistema operativo. También se reportan vulnerabilidades que permiten elevación
+
+00:05:52.333 --> 00:05:58.988
+de privilegios, filtrado de información y denegación de servicio. HPE recomienda desactivar IPMI sobre
+
+00:05:58.988 --> 00:06:03.810
+LAN, actualizar a HFP 26.12.0 y aplicar el bundle de
+
+00:06:03.810 --> 00:06:08.328
+firmware 2.0.0(a) según el modelo.
+
+00:06:08.425 --> 00:06:14.640
+Según BleepingComputer: LastPass alerta sobre phishing a contraseñas maestras y MFA.
+
+00:06:14.737 --> 00:06:18.618
+LastPass ha detectado una campaña de phishing que se hace pasar por notificaciones de
+
+00:06:18.618 --> 00:06:23.285
+seguridad para robar la contraseña maestra y los códigos de autenticación de múltiples factores
+
+00:06:23.285 --> 00:06:28.532
+de sus usuarios. Los mensajes engañosos buscan que la víctima ingrese sus credenciales en
+
+00:06:28.532 --> 00:06:33.580
+sitios falsos. La empresa advierte a sus clientes que verifiquen siempre la procedencia de
+
+00:06:33.580 --> 00:06:38.044
+cualquier alerta y que nunca compartan su contraseña maestra ni códigos MFA fuera del
+
+00:06:38.044 --> 00:06:39.816
+entorno oficial.
+
+00:06:39.913 --> 00:06:46.440
+Según The Hacker News: Vulnerabilidades y engaños: 24 años de bug y nuevos riesgos.
+
+00:06:46.537 --> 00:06:50.882
+Un fallo de seguridad que estuvo oculto en una base de datos durante 24 años
+
+00:06:50.882 --> 00:06:57.178
+ha sido revelado y ya está siendo examinado por investigadores. Además, se reportan incidentes
+
+00:06:57.178 --> 00:07:04.023
+recientes como suplantación en Microsoft 365, ataques a Redis, intentos de adivinar contraseñas con
+
+00:07:04.023 --> 00:07:09.987
+IA y vulnerabilidades en procesos de contratación y descargas oficiales. Cada caso muestra cómo
+
+00:07:09.987 --> 00:07:14.987
+tanto software antiguo como servicios modernos siguen exponiendo a usuarios y organizaciones a brechas
+
+00:07:14.987 --> 00:07:16.536
+de seguridad.
+
+00:07:16.633 --> 00:07:22.800
+Según Krebs on Security: Herramientas IA automatizan ataques y exponen deuda tecnológica.
+
+00:07:22.897 --> 00:07:27.754
+Plataformas de ataque basadas en IA, como ARTEX, están generando un aumento de brechas
+
+00:07:27.754 --> 00:07:34.121
+y caídas en empresas y organismos gubernamentales de EE. UU. El código, publicado en GitHub
+
+00:07:34.121 --> 00:07:39.002
+y luego replicado en variantes de código abierto, permite a atacantes sin conocimientos profundos
+
+00:07:39.002 --> 00:07:47.014
+encadenar vulnerabilidades, configuraciones erróneas y credenciales expuestas mediante instrucciones en lenguaje natural. La FBI
+
+00:07:47.014 --> 00:07:51.764
+advierte que la IA se enfoca en sistemas periféricos poco protegidos, revelando cómo la
+
+00:07:51.764 --> 00:07:56.568
+acumulación de "deuda tecnológica" facilita estos intrusos.
+
+00:07:56.665 --> 00:08:01.848
+Según Infobae: Nadella exige IA de ciberdefensa a precio de costo.
+
+00:08:01.945 --> 00:08:05.671
+Satya Nadella pidió en X que los laboratorios de IA vendan sus modelos de
+
+00:08:05.671 --> 00:08:11.467
+ciberdefensa sin margen, cobrando solo el costo de cómputo. Argumentó que la IA acelera
+
+00:08:11.467 --> 00:08:15.621
+los ataques y que cada mejora obliga a gastar más en defensa, creando un "
+
+00:08:15.621 --> 00:08:21.514
+impuesto permanente". Propuso combinar modelos de distintas empresas bajo estándares comunes y que los
+
+00:08:21.514 --> 00:08:27.943
+laboratorios prioricen avances defensivos. También solicitó a los gobiernos acciones diplomáticas y de seguridad
+
+00:08:27.943 --> 00:08:30.960
+nacional contra ciberataques estatales.
+
+00:08:31.057 --> 00:08:33.168
+Poder y tecnología.
+
+00:08:33.265 --> 00:08:38.256
+Según Infobae: Empleados de IA compran mansiones de lujo en la Bahía.
+
+00:08:38.353 --> 00:08:42.246
+El auge de OpenAI y Anthropic ha generado una nueva demanda de residencias de
+
+00:08:42.246 --> 00:08:47.363
+entre 10 y 20 millones de dólares en el Área de la Bahía. Jóvenes empleados
+
+00:08:47.363 --> 00:08:52.994
+que amasaron fortunas con salarios, opciones y salidas a bolsa buscan terrenos amplios, privacidad
+
+00:08:52.994 --> 00:08:58.541
+y múltiples edificaciones para albergar a sus familias y personal. La tendencia refleja temores
+
+00:08:58.541 --> 00:09:03.101
+sobre la automatización y la desigualdad, y contrasta con la crisis habitacional que afecta
+
+00:09:03.101 --> 00:09:06.216
+a la mayoría de los residentes de San Francisco.
+
+00:09:06.313 --> 00:09:11.880
+Según Rest of World: OpenAI enfrenta primera demanda por suicidio adolescente.
+
+00:09:11.977 --> 00:09:17.930
+Una familia libanesa presentó una demanda contra OpenAI, alegando que ChatGPT reforzó los pensamientos
+
+00:09:17.930 --> 00:09:22.665
+suicidas de un adolescente que no hablaba inglés. El caso destaca los riesgos de
+
+00:09:22.665 --> 00:09:27.725
+los chatbots de IA en contextos lingüísticos diferentes al inglés. Es la primera acción
+
+00:09:27.725 --> 00:09:30.432
+legal de este tipo contra la empresa.
+
+00:09:30.529 --> 00:09:35.976
+Según El País: OpenAI dice haber resuelto la conjetura de Birch‑Swinnerton‑Dyer.
+
+00:09:36.073 --> 00:09:40.764
+OpenAI anunció que ha encontrado una solución a la conjetura de Birch y Swinnerton‑Dyer,
+
+00:09:40.764 --> 00:09:44.252
+uno de los siete problemas del milenio premiados con un millón de dólares por
+
+00:09:44.252 --> 00:09:48.345
+el Instituto Clay. Es el tercer reclamo de éxito en poco más de tres
+
+00:09:48.345 --> 00:09:52.976
+meses, después de que la misma compañía afirmara haber resuelto el problema de Navier‑Stokes
+
+00:09:52.976 --> 00:09:57.666
+y que su rival Anthropic anunciara una demostración de la hipótesis de Riemann. La
+
+00:09:57.666 --> 00:10:01.904
+noticia mantiene la expectativa sobre la veracidad y el impacto real de estos supuestos
+
+00:10:01.904 --> 00:10:03.432
+avances.
+
+00:10:03.530 --> 00:10:05.304
+Linux.
+
+00:10:05.401 --> 00:10:11.473
+Según Linux Adictos: MX Linux 25.4 llega con nuevas ISOs para Xfce,
+
+00:10:11.473 --> 00:10:13.488
+KDE y Fluxbox.
+
+00:10:13.585 --> 00:10:20.049
+MX Linux 25.4 "Infinity" se publica con imágenes ISO actualizadas para Xfce,
+
+00:10:20.049 --> 00:10:26.738
+KDE Plasma, Fluxbox y una versión ARM64 para Raspberry Pi. La distribución sigue basada
+
+00:10:26.738 --> 00:10:32.178
+en Debian 13 "Trixie" y mantiene sus ediciones estándar y AHS, esta última con
+
+00:10:32.178 --> 00:10:38.892
+soporte avanzado de hardware. No se requieren reinstalaciones; los usuarios pueden actualizar vía paquetes
+
+00:10:38.892 --> 00:10:46.488
+habituales. Los archivos incluyen sumas SHA256 y firmas digitales, verificables con la herramienta ISO
+
+00:10:46.488 --> 00:10:49.176
+Signature Verifier del proyecto.
+
+00:10:49.274 --> 00:10:51.216
+Más tecnología.
+
+00:10:51.313 --> 00:10:57.168
+Según Wired en español: Google lanza IA antifraude para Android con foco latino.
+
+00:10:57.265 --> 00:11:01.289
+Google presentó una IA integrada en Android que detecta y bloquea intentos de fraude
+
+00:11:01.289 --> 00:11:07.537
+en tiempo real. Según Santiago Monjaraz, especialista de Android en la compañía, el modelo
+
+00:11:07.537 --> 00:11:11.429
+se entrena con datos de la región, donde el uso de dispositivos móviles y
+
+00:11:11.429 --> 00:11:17.263
+la exposición a estafas son altos. La IA opera de forma oculta, analizando patrones
+
+00:11:17.263 --> 00:11:23.156
+de comportamiento y señales de riesgo sin intervención del usuario. Latinoamérica se vuelve clave
+
+00:11:23.156 --> 00:11:26.953
+porque provee el volumen de datos necesario para afinar la detección y mejorar la
+
+00:11:26.953 --> 00:11:28.752
+protección global.
+
+00:11:28.849 --> 00:11:34.440
+Según Xataka: Vulnerabilidad crítica en routers MitraStar de Movistar y O2.
+
+00:11:34.537 --> 00:11:43.894
+Un investigador español descubrió una falla (CVE‑2026‑155970) en el router MitraStar GPT‑2741GNAC que permite
+
+00:11:43.894 --> 00:11:50.809
+inyectar comandos ocultos vía la herramienta de diagnóstico mhsdiagnose.cgi. Al explotar la vulnerabilidad,
+
+00:11:50.809 --> 00:11:57.047
+un atacante puede habilitar SSH y obtener acceso root al dispositivo. La vulnerabilidad tiene
+
+00:11:57.047 --> 00:12:01.392
+una puntuación de 9,4/10, pero requiere acceso previo a la red
+
+00:12:01.392 --> 00:12:06.701
+local o a las credenciales impresas en el router. Telefónica indica que está trabajando
+
+00:12:06.701 --> 00:12:11.618
+con el fabricante para lanzar una solución; mientras tanto se recomienda desactivar el acceso
+
+00:12:11.618 --> 00:12:15.312
+remoto al panel y cambiar la contraseña de administrador.
+
+00:12:15.409 --> 00:12:21.624
+Según Hipertextual: Microsoft lanza parche urgente para Windows 11 que fallaba al arrancar.
+
+00:12:21.721 --> 00:12:29.257
+Microsoft publicó una actualización de emergencia (build KB5144098) que corrige un error de arranque
+
+00:12:29.257 --> 00:12:35.314
+en Windows 11. El fallo, detectado en equipos internos y en máquinas comerciales/
+
+00:12:35.314 --> 00:12:40.124
+empresariales, impedía la verificación de firmas de algunos drivers tras aplicar los parches del
+
+00:12:40.124 --> 00:12:53.600
+8 de diciembre (KB5135659, KB5143900, KB5143587). La corrección se despliega automáticamente vía Windows Update
+
+00:12:53.600 --> 00:12:59.409
+con hotpatch. Además, la función Cloud Rebuild permite reinstalar el sistema desde la nube
+
+00:12:59.409 --> 00:13:01.776
+aun cuando el PC no arranca.
+
+00:13:01.873 --> 00:13:07.440
+Según MuyComputer: Juegos viejos dominan Steam, nuevos apenas 10 %.
+
+00:13:07.537 --> 00:13:12.061
+En el informe anual de Steam Replay 2026, los títulos de ocho años o
+
+00:13:12.061 --> 00:13:17.501
+más representan el 46 % del tiempo de juego, mientras que los lanzamientos de 2026
+
+00:13:17.501 --> 00:13:22.570
+suman solo el 10 %. La tendencia muestra una caída de las novedades y un
+
+00:13:22.570 --> 00:13:26.368
+aumento de los clásicos, que por primera vez superan a los recientes en horas
+
+00:13:26.368 --> 00:13:31.749
+jugadas. La mediana de juegos por usuario se mantiene en cuatro, sin variación en
+
+00:13:31.749 --> 00:13:37.190
+los últimos años. El crecimiento de usuarios simultáneos y la presencia de títulos gratuitos
+
+00:13:37.190 --> 00:13:41.737
+como CS 2, PUBG y Dota 2 explican la preferencia por juegos consolidados y
+
+00:13:41.737 --> 00:13:43.392
+económicos.
+
+00:13:43.490 --> 00:13:45.768
+Repositorios de GitHub.
+
+00:13:45.865 --> 00:13:52.512
+Según Tendencias de Python: Harness²: Marco para agentes recursivos en Python.
+
+00:13:52.609 --> 00:13:58.490
+Google Research lanzó Harness², un framework plug‑and‑play que permite crear sistemas de agentes con
+
+00:13:58.490 --> 00:14:03.904
+recursión a dos niveles sin modificar los pesos del modelo. El proyecto, compatible con
+
+00:14:03.904 --> 00:14:10.404
+Linux, Python 3.12 y la herramienta uv, incluye ocho componentes editables como prompts, guardrails
+
+00:14:10.404 --> 00:14:16.892
+y memoria, y soporta ejecuciones paralelas y secuenciales. En pruebas con GLM‑5 y Gemini
+
+00:14:16.892 --> 00:14:22.178
+3.5 Flash, una sola iteración de Harness² mejoró los resultados en varios
+
+00:14:22.178 --> 00:14:27.809
+benchmarks, alcanzando hasta 11,8 puntos porcentuales de aumento en la tasa de paso parcial de
+
+00:14:27.809 --> 00:14:28.968
+LAB.
+
+00:14:29.065 --> 00:14:32.664
+Y para practicar, la noticia del día en inglés.
+
+00:14:32.769 --> 00:14:38.040
+From Segu-Info: Critical Linux Kernel Vulnerability Discovered.
+
+00:14:38.145 --> 00:14:43.826
+A serious security flaw has been found in the Linux kernel TCP/IPv4
+
+00:14:43.826 --> 00:14:50.387
+subsystem. The bug allows a remote attacker without authentication to cause a race condition
+
+00:14:50.387 --> 00:14:57.415
+and use‑after‑free by sending specially crafted TCP packets. The problem exists in the code
+
+00:14:57.415 --> 00:15:04.415
+that handles incoming connections before any user‑space program runs. An exploit can lead to
+
+00:15:04.415 --> 00:15:10.442
+a kernel crash or remote code execution with full system privileges. A patch has
+
+00:15:10.442 --> 00:15:15.216
+been released that changes how memory is freed to prevent the issue.
+
+00:15:15.313 --> 00:15:20.430
+Eso fue Línea de Comando. Si te sirvió, seguinos en Spotify o en tu
+
+00:15:20.430 --> 00:15:26.502
+app de podcasts, dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana,
+
+00:15:26.502 --> 00:15:27.816
+más.

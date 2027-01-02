@@ -1,0 +1,195 @@
+{
+ "piezas": [
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "Predicciones de IA 2027 de Microsoft",
+   "titulo_original": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\"",
+   "enlace": "https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena",
+   "resumen": "Mustafa Suleyman, CEO de Microsoft AI, presentó 15 previsiones para 2027, entre ellas avances médicos y científicos, pero también graves incidentes. Señala la necesidad de regulación y advierte que los modelos abiertos podrían quedar rezagados por la tendencia a la destilación. Propone una mayor colaboración con China en seguridad de IA y sugiere un impuesto a los tokens para financiar una renta básica universal.",
+   "analisis": "Suleyman suelta 15 predicciones para 2027 y las llama “la llegada de una inteligencia alienígena”. El discurso suena familiar: avances médicos y científicos por un lado, incidentes graves por el otro. El punto técnico es que los laboratorios “están retirando la escalera”, es decir, dejarán de publicar pesos abiertos y se enfocarán en la destilación, entrenando modelos sobre versiones más avanzadas de sus propios sistemas. Para los desarrolladores eso significa menos código reutilizable, menos benchmarking comunitario y una barrera de entrada que favorece a los gigantes con recursos de cómputo. En materia de seguridad, la misma estrategia aumenta la dependencia de proveedores cerrados y deja menos espacio para auditorías independientes. Si los pesos abiertos desaparecen, la capacidad de detectar sesgos o vulnerabilidades recae en manos de quien controla la infraestructura, lo que amplifica el riesgo de exploits no descubiertos. Políticamente, Suleyman no oculta que la regulación será necesaria, pero él y otros líderes (Altman, Amodei) son parte del juego: pueden definir normas que les beneficien. La propuesta de colaborar con China en un canal de incidentes de IA muestra una realidad belicosa – “humanidad contra la IA” – sin que ninguna de las potencias quiera frenar su carrera."
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "Avión de carga sin piloto valida 507 km en China",
+   "titulo_original": "El avión de carga sin piloto HH-200 completa en China un vuelo de validación de 507 kilómetros con 1,5 toneladas",
+   "enlace": "https://wwwhatsnew.com/2026/12/31/hh-200-avion-carga-sin-piloto-avic-vuelo-507-km-1-5-toneladas/",
+   "resumen": "El HH-200, desarrollado por AVIC, completó el 28 de diciembre un vuelo de validación de 507,2 km transportando 1,5 toneladas entre Otog Banner y Jingbian. El avión, de propulsión diésel y con capacidad para variantes energéticas, operó de forma autónoma, con correcciones puntuales desde tierra y modos de prevención de riesgos. La prueba incluyó carga de carne y luego frutas, y se evaluaron costos operativos, aunque los resultados no fueron publicados.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "SpaceX usó Claude para entrenar a Grok y perdió acceso",
+   "titulo_original": "SpaceX entrenó a Grok con respuestas de Claude hasta que le pillaron. Elon Musk responde: \"No nos cortaron ellos, los corté yo\"",
+   "enlace": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
+   "resumen": "Ingenieros de SpaceX emplearon el modelo Claude de Anthropic como profesor para destilar conocimientos a su propio modelo Grok durante más de un año, recopilando hasta 100.000 ejemplos. Anthropic prohibió la práctica por competencia y cortó el acceso, lo que obligó a SpaceX a detener varios proyectos. Elon Musk afirmó que la interrupción fue una decisión propia y que la empresa firmó un acuerdo a largo plazo con Anthropic, mientras que la cuestión plantea riesgos legales y geopolíticos en la carrera de IA.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "Alibaba lanza Qwen‑Image‑3.5 con edición de 100 ciclos",
+   "titulo_original": "Alibaba lanza Qwen-Image-3.5 y asegura que puede editar una imagen más de 100 veces sin estropearla",
+   "enlace": "https://wwwhatsnew.com/2026/12/31/alibaba-qwen-image-3-5-promete-100-ediciones-sin-degradar/",
+   "resumen": "Alibaba presentó Qwen‑Image‑3.5, un modelo de generación y edición de imágenes que, según la empresa, mantiene la calidad tras más de cien ediciones encadenadas, aunque no ha publicado pruebas que lo demuestren. El servicio solo está disponible en la nube de Alibaba Cloud y cuesta 0,012 USD por imagen de 1 K más 0,008 USD por cada envío, lo que implica alrededor de 2 USD para una cadena de cien retoques. El ajuste que protege la imagen está desactivado por defecto y el modelo no se puede descargar, siguiendo la política de Alibaba de limitar el acceso a sus modelos más avanzados.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Segu-Info",
+   "titulo": "EE.UU. exige migrar curvas elípticas a criptografía poscuántica",
+   "titulo_original": "Confirmado: ¡las curvas elípticas deben migrarse! Sí, la de Bitcoin también",
+   "enlace": "http://blog.segu-info.com.ar/2026/12/confirmado-las-curvas-elipticas-deben.html",
+   "resumen": "El gobierno de EE.UU., a través de ODNI, ONCD, NSA, CISA y NIST, confirmó que los últimos hallazgos matemáticos ponen en riesgo la criptografía basada en curvas elípticas y otros algoritmos tradicionales. Recomiendan acelerar la migración a los estándares de criptografía poscuántica (PQC) del NIST, priorizando sistemas sensibles y activos de alto valor. DSA, grupos Diffie‑Hellman obsoletos y la criptografía basada en emparejamientos son los más vulnerables y requieren mitigación inmediata. La guía de la NSA y las directrices del NIST y CISA deben seguirse para la transición.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Infobae",
+   "titulo": "Hackeo a AU10TIX expone datos de clientes de CommSec",
+   "titulo_original": "Robaron pasaportes y selfies de clientes del bróker en línea más grande de Australia en un hackeo a una empresa que verifica identidades",
+   "enlace": "https://www.infobae.com/tecno/2026/12/31/robaron-pasaportes-y-selfies-de-clientes-del-broker-en-linea-mas-grande-de-australia-en-un-hackeo-a-una-empresa-que-verifica-identidades/",
+   "resumen": "Un atacante accedió a la plataforma de AU10TIX, el proveedor externo que verifica identidades para CommSec, y robó pasaportes, licencias y selfies de un número no especificado de usuarios. AU10TIX detectó la intrusión el 25 de noviembre y la corrigió en horas, notificando a los afectados a finales de diciembre. El banco asegura que sus sistemas no fueron comprometidos y ofrece un año de monitoreo gratuito contra fraudes de identidad. Casos similares se habían reportado antes en Coinbase, Saxo Bank y Payoneer.",
+   "analisis": "AU10TIX, el proveedor que chequea fotos de pasaportes y licencias para abrir cuentas de inversión, quedó expuesto cuando un atacante usó enlaces que el propio servicio genera y explotó una vulnerabilidad para “pilla” registros de otras organizaciones. La brecha no llegó al banco, pero sí a los datos de identificación de un número indeterminado de clientes de CommSec, y antes ya había tocado a Coinbase, Saxo Bank y Payoneer. Para los devs la moraleja es clara: una API que permite generar enlaces para validar una cara no puede ser un pozo sin control de acceso. Cada “link” es una llave que, si no está bien aislada, abre la puerta a todo el almacén. No basta con lanzar rápido y “parchar después”; la arquitectura de confianza debe estar definida desde el primer commit. En cuanto a la amenaza, un pasaporte y una selfie son la receta perfecta para suplantación de identidad, abrir cuentas fraudulentas o incluso pasar filtros KYC de criptomonedas. El banco ofreció 12 meses de monitoreo de fraude, pero la verdadera defensa recae en la rapidez con que el proveedor cerró la falla y notificó a las autoridades. Y el Estado, que delega la verificación a terceros, ¿está preparado para exigir auditorías continuas o seguirá delegando la seguridad a quien le pague menos?"
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Kaspersky",
+   "titulo": "Cifrado E2EE y homomórfico para chats con IA",
+   "titulo_original": "Cifrado de extremo a extremo y cifrado homomórfico para chats con IA | Blog oficial de Kaspersky",
+   "enlace": "https://www.kaspersky.es/blog/homomorphic-encryption-for-ai-chatbots/32758/",
+   "resumen": "Kaspersky advierte que compartir datos sensibles con chatbots genera una falsa sensación de privacidad, ya que los desarrolladores y, a veces, humanos pueden acceder a las conversaciones. Señala que, aunque algunos servicios permiten excluir datos del entrenamiento, la información suele pasar por múltiples proveedores y puede ser solicitada por autoridades o vulnerada por spyware. Propone aplicar cifrado de extremo a extremo, que protege datos en el dispositivo del remitente y solo los descifra el destinatario, como ya ocurre en varias apps de mensajería.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "BleepingComputer",
+   "titulo": "Anthropic desmiente ataques fallidos tras brecha en Google AI",
+   "titulo_original": "Anthropic confirms failed cyberattacks amid Google AI breach",
+   "enlace": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+   "resumen": "Anthropic confirmó que recibió intentos de ciberataque que no lograron penetrar sus sistemas, coincididos con la filtración de código de los modelos Gemini de Google. La empresa subrayó que los ataques fueron infructuosos y que no se detectó robo de información propia. El incidente ocurre en medio de una ola de vulnerabilidades que afecta a los principales proveedores de IA.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "The Hacker News",
+   "titulo": "ZeroTier revela brecha por vulnerabilidad cero‑day",
+   "titulo_original": "ZeroTier Discloses Breach Linked to Suspected Zero-Day, Urges Users to Recreate Networks",
+   "enlace": "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+   "resumen": "ZeroTier informó que entre el 18 y 22 de diciembre de 2026 su plataforma Legacy Central fue vulnerada mediante una supuesta vulnerabilidad cero‑day. Los atacantes accedieron a la red interna, bases de datos, datos de facturación limitados y, posiblemente, a repositorios de código. La compañía pidió a los usuarios recrear sus redes para mitigar el riesgo.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "CISA",
+   "titulo": "CISA agrega ocho vulnerabilidades explotadas al catálogo",
+   "titulo_original": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+   "enlace": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+   "resumen": "CISA incluyó ocho nuevas vulnerabilidades en su catálogo KEV tras confirmar su explotación activa. Entre ellas se encuentran fallas de inyección de comandos en VMware vCenter, varias vulnerabilidades de autenticación y control de acceso en Trellix HX Console y PaperCut NG/MF. El documento BOD 26‑04 obliga a las agencias federales a remediar rápidamente los riesgos altos y a verificar si los atacantes ya comprometieron los sistemas antes de aplicar parches. CISA invita a todas las organizaciones a seguir un enfoque basado en riesgo y a proponer nuevas vulnerabilidades para el catálogo.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Infobae",
+   "titulo": "Anthropic evita robo de código similar al de Google",
+   "titulo_original": "Anthropic frustró intentos de hackeo similares al robo de código de Gemini 4 en Google",
+   "enlace": "https://www.infobae.com/tecno/2026/12/31/anthropic-frustro-intentos-de-hackeo-similares-al-robo-de-codigo-de-gemini-4-en-google/",
+   "resumen": "Anthropic detectó y bloqueó intentos de acceso a sus sistemas que se asemejan al robo de código de los modelos Gemini 4 de Google. La empresa no encontró evidencia de sustracción de código fuente, datos de clientes, empleados o de los pesos de sus modelos. No se confirmó si el mismo atacante estuvo detrás de ambos incidentes y la fecha exacta de los intentos sigue sin precisarse. Reuters informó que Google también reportó intentos contra otras compañías de IA, sin nombrarlas.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "The Record",
+   "titulo": "Francia desconecta sitios estatales por hackeo sin precedentes",
+   "titulo_original": "France pulls the plug on state websites amid ‘unprecedented’ hacks",
+   "enlace": "https://therecord.media/france-cyberattacks-website-offline",
+   "resumen": "El gobierno francés cerró su portal tributario y suspendió la tramitación de licencias de conducir tras detectar una intrusión informática. El primer ministro, Sébastien Lecornu, advirtió que una oleada de ciberataques sin precedentes está afectando los servicios públicos. Las autoridades buscan contener el incidente mientras evalúan el alcance del daño.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "El País",
+   "titulo": "Anthropic detiene intento de ciberataque tras robo de código en Google",
+   "titulo_original": "Anthropic frena una tentativa de ciberataque apenas días después del robo de código que sufrió la IA de Google",
+   "enlace": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html",
+   "resumen": "Anthropic informó que logró bloquear una tentativa de intrusión en sus sistemas, según el CEO Dario Amodei en X. El ataque se produce en medio de una oleada global de incidentes vinculados al auge de la IA. Días antes, Google había anunciado el robo de código de su modelo de IA durante la Navidad. Amodei pidió reforzar la seguridad de la infraestructura para contener la amenaza.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "elDiario.es",
+   "titulo": "Meta y Wang: IA, empleo y dominio corporativo",
+   "titulo_original": "El jefe de IA de Meta llama \"retrasados\" a los humanos y vaticina que los gigantes tecnológicos dominarán la economía",
+   "enlace": "https://www.eldiario.es/tecnologia/jefe-ia-meta-llama-retrasados-humanos-vaticina-grandes-tecnologicos-dominaran-economia_1_13765844.html",
+   "resumen": "El jefe de IA de Meta, Alexandr Wang, calificó a los humanos de \"retrasados\" y pronosticó que la IA desplazaría a millones de trabajadores y que las grandes tecnológicas dominarían la economía. Wang, quien fue contratado tras la compra de Scale AI por 14.000 millones de euros, admitió que su decisión se basó en el miedo al poder que podrían alcanzar las corporaciones. A pesar de la visión pesimista, Wang también sugiere que la redistribución de la riqueza generada por la IA podría crear una abundancia similar a la de Noruega, aunque el modelo capitalista actual se consideraría obsoleto.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "Rest of World",
+   "titulo": "IA para acelerar alertas de deslizamientos glaciales",
+   "titulo_original": "When glaciers collapse, minutes matter. Can AI improve disaster warnings?",
+   "enlace": "https://restofworld.org/2026/ai-glacier-disaster-warning-himalayas/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "resumen": "Los colapsos de glaciares requieren respuestas en minutos, y la IA podría acortar los tiempos de aviso. Investigadores están probando modelos que analizan datos de sensores y satélites para detectar inestabilidades antes de que se produzca el desprendimiento. La iniciativa busca complementar los sistemas de alerta actuales, que a menudo llegan tarde, y mejorar la coordinación de evacuaciones en zonas vulnerables. El proyecto aún está en fase piloto y depende de la disponibilidad de datos en tiempo real.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "elDiario.es",
+   "titulo": "España propone Móra la Nova para la gigafactoría de IA",
+   "titulo_original": "España propone que Móra la Nova acoja la gigafactoría de IA europea y deja en el aire la sede compartida con Madrid",
+   "enlace": "https://www.eldiario.es/tecnologia/espana-propone-mora-nova-acoja-gigafactoria-ia-europea-deja-aire-sede-compartida-madrid_1_13765893.html",
+   "resumen": "El consorcio público‑privado que impulsa la candidatura española a una gigafactoría de inteligencia artificial de la UE ha presentado a Móra la Nova (Tarragona) como sede principal, dejando abierta la posibilidad de ampliar el proyecto en la Comunidad de Madrid. La iniciativa, respaldada por el Gobierno, la Generalitat y empresas como ACS, Santander y Telefónica, cuenta con una inversión de 719 millones de euros autorizada por el Consejo de Ministros. La decisión final dependerá de la validación de los socios y de la selección europea en el lote 2 del proceso.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Python",
+   "fuente": "Real Python",
+   "titulo": "Integrar LLMs locales con Ollama y Python",
+   "titulo_original": "How to Integrate Local LLMs With Ollama and Python",
+   "enlace": "https://realpython.com/ollama-python/",
+   "resumen": "Ollama permite ejecutar modelos de lenguaje grandes en la máquina local, reduciendo costos y mejorando la privacidad. El tutorial muestra cómo instalar la plataforma, descargar modelos y usar la librería Python para generar texto, conversar y llamar funciones. Con Ollama en ejecución, el código Python puede acceder a los modelos sin conexión, facilitando la creación de aplicaciones AI offline.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "MuyLinux",
+   "titulo": "EndeavourOS Triton lanza KDE en Wayland y añade COSMIC y Sway",
+   "titulo_original": "EndeavourOS «Triton» adopta Wayland en vivo y añade COSMIC y Sway a su oferta",
+   "enlace": "https://www.muylinux.com/2026/12/31/endeavouros-triton/",
+   "resumen": "La nueva ISO de EndeavourOS Triton incorpora KDE Plasma sobre Wayland, mejorando el escalado en pantallas HiDPI y máquinas virtuales, aunque la distribución del teclado sigue sin cambiarse automáticamente. El instalador ahora ofrece COSMIC y Sway, sustituyendo a i3, y habilita el arranque automático con controladores NVIDIA para arquitecturas Turing y posteriores, mientras que los controladores libres Nouveau son la opción predeterminada. Se retiran i3, MATE y LXDE del instalador, y se elimina el driver Intel xf86‑video‑intel; se añaden Hardinfo2 y correcciones en particionado y detección de NVMe.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "MuyComputer",
+   "titulo": "NeuralScreen 3.0 lleva DLSS 5 al escritorio con 6x",
+   "titulo_original": "DLSS 5 se desata en Windows con NeuralScreen 3.0",
+   "enlace": "https://www.muycomputer.com/2026/12/31/dlss-5-se-desata-en-windows-con-neuralscreen-3-0/",
+   "resumen": "El proyecto independiente NeuralScreen 3.0 combina el renderizado neuronal de DLSS 5 con la generación de fotogramas múltiple de DLSS 4.5, alcanzando multiplicadores de hasta 6× en tarjetas RTX 50. La versión 3.0.3 reduce los artefactos visibles de 10,6 % a 0,1 % y, en modo Lite Boost, eleva los FPS de 45,7 a 72,6 en un escritorio 4K con una RTX 5070 Ti. La herramienta, gratuita y no oficial, funciona principalmente en RTX 50, con limitaciones de latencia, artefactos y compatibilidad de pantalla completa.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Xataka",
+   "titulo": "El norte español tiene la energía que la IA necesita",
+   "titulo_original": "La IA está cambiando el mapa energético de España: el norte tiene lo que Madrid necesita para alimentar sus centros de datos",
+   "enlace": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos",
+   "resumen": "Un estudio de TESELA muestra que, aunque la mayor parte de la inversión en IA se concentra en Madrid y Aragón, esas regiones carecen de capacidad eléctrica libre suficiente para grandes centros de datos. Galicia y Asturias reúnen al menos 100 MW disponibles, clima templado y bajo estrés hídrico, condiciones ideales para alimentar instalaciones de IA. En Madrid ninguno de los 91 nudos analizados tiene margen, y en Aragón solo dos de 54 ofrecen capacidad limitada. El mapa energético podría obligar a replantear la expansión de los polos de IA en el país.",
+   "analisis": "Los datos de TESELA confirman que el norte de España tiene la infraestructura eléctrica que la IA necesita, mientras que la capital y Aragón están saturados. Para quien diseña un centro de datos, la regla sigue siendo la misma: sin 100 MW libres la expansión se vuelve un mito, y la falta de capacidad implica que la energía tendrá que comprarse a precios de mercado, erosionando márgenes. La ausencia de margen también es un riesgo de seguridad operativa: una sobrecarga o un corte en la red puede paralizar entrenamientos de modelos y abrir la puerta a ataques de denegación de servicio que, en un entorno de IA, pueden traducirse en pérdida de datos críticos o manipulación de resultados. En el tablero del poder, la paradoja es clara: las grandes tecnológicas invierten donde ya hay ecosistemas de fibra y capital, aunque la energía sea más cara, mientras que el norte, con su clima templado y bajo estrés hídrico, queda relegado a “potencial”. La pregunta que queda es: ¿seguirá el Estado impulsando la infraestructura eléctrica del norte o seguirá premiando la inercia de los hubs tradicionales, dejando que la geografía digital se consolide en un mapa de oportunidades desiguales?"
+  }
+ ],
+ "ingles": {
+  "fuente": "Xataka",
+  "titulo": "AI Training Conflict and Legal Issues",
+  "resumen": "A tech company used the answers of another AI model to train its own system. This method is called distillation, where a smaller model learns from a larger one. The original AI provider complained and cut off access, causing the training project to stop. The dispute raised legal and geopolitical concerns about competition and data use.",
+  "enlace": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
+  "titulo_original": "SpaceX entrenó a Grok con respuestas de Claude hasta que le pillaron. Elon Musk responde: \"No nos cortaron ellos, los corté yo\""
+ },
+ "modelos": [
+  "Groq openai/gpt-oss-120b",
+  "Groq openai/gpt-oss-20b"
+ ]
+}

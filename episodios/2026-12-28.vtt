@@ -1,0 +1,616 @@
+WEBVTT
+
+00:00:00.098 --> 00:00:07.047
+Hola, ¿qué tal? Esto es Línea de Comando: tecnología, ciberdefensa y poder. Hoy es
+
+00:00:07.047 --> 00:00:13.656
+lunes 28 de diciembre. Vienen 20 noticias y el análisis de las 3 que más pesan.
+
+00:00:13.753 --> 00:00:17.670
+Los resúmenes y el análisis están hechos con inteligencia artificial a partir de las
+
+00:00:17.670 --> 00:00:22.656
+noticias, con la mirada de Javier Velazquez. Las fuentes están en las notas del
+
+00:00:22.656 --> 00:00:24.168
+episodio.
+
+00:00:24.266 --> 00:00:26.592
+Inteligencia artificial.
+
+00:00:26.689 --> 00:00:31.056
+Según Xataka: Nadella cuestiona el impacto real de la IA.
+
+00:00:31.153 --> 00:00:36.677
+Satya Nadella, CEO de Microsoft, reflexionó en X sobre si la inteligencia artificial mejorará
+
+00:00:36.677 --> 00:00:41.117
+la vida de las personas, comparándola con el Renacimiento y señalando que los avances
+
+00:00:41.117 --> 00:00:46.615
+técnicos no garantizan bienestar social. Recalcó que el progreso debe medirse más allá de
+
+00:00:46.615 --> 00:00:51.710
+benchmarks y que la proliferación de ciberataques se ha facilitado por la IA. También
+
+00:00:51.710 --> 00:00:55.234
+recordó la petición de Brad Smith a los gobiernos de regular los modelos más
+
+00:00:55.234 --> 00:00:59.952
+avanzados, mientras Microsoft sigue integrando IA en sus productos.
+
+00:01:00.049 --> 00:01:04.968
+Según The Verge: Trump rechaza firmar ley de control de IA a China.
+
+00:01:05.065 --> 00:01:09.660
+El presidente Donald Trump declaró que no firmará el Export Controls Modernization Act de
+
+00:01:09.660 --> 00:01:14.446
+2026, que prohíbe la venta de los chips Blackwell de Nvidia a China, pero
+
+00:01:14.446 --> 00:01:18.813
+permitirá que la norma entre en vigor. En un post de Truth Social calificó
+
+00:01:18.813 --> 00:01:23.979
+la medida como equivocada y dañina para la relación bilateral. El Congreso aprobó la
+
+00:01:23.979 --> 00:01:28.003
+ley por unanimidad, motivado por temores de contrabando de chips de IA y una
+
+00:01:28.003 --> 00:01:31.776
+supuesta relación del CEO de Nvidia con una espía china.
+
+00:01:31.873 --> 00:01:38.136
+Según OpenAI: OpenAI lanza ChatGPT para Finanzas con GPT‑6.3 Astra.
+
+00:01:38.233 --> 00:01:43.781
+OpenAI presentó una versión de ChatGPT orientada a servicios financieros, impulsada por el modelo
+
+00:01:43.781 --> 00:01:51.636
+GPT‑6.3 Astra. La herramienta promete razonamiento financiero más sólido, búsquedas especializadas, funciones de
+
+00:01:51.636 --> 00:01:56.766
+filtrado de empresas y acceso a un mayor volumen de datos financieros. Se anuncia
+
+00:01:56.766 --> 00:02:02.472
+como una mejora para profesionales del sector que necesiten análisis y consultas más precisas.
+
+00:02:02.569 --> 00:02:05.352
+Análisis desde la Línea de Comando.
+
+00:02:05.449 --> 00:02:10.318
+OpenAI acaba de lanzar la versión de ChatGPT pensada para el sector financiero, con
+
+00:02:10.318 --> 00:02:17.232
+el modelo GPT‑6.3 Astra. La promesa es clara: razonamiento financiero más sólido, búsquedas
+
+00:02:17.232 --> 00:02:22.744
+mejoradas, herramientas de criba de compañías y acceso a más datos de mercado. Para
+
+00:02:22.744 --> 00:02:27.292
+los desarrolladores que ya integran IA en sus pipelines, el cambio implica una capa
+
+00:02:27.292 --> 00:02:32.685
+de “inteligencia” que ya incluye filtros y métricas financieras, lo que reduce la necesidad
+
+00:02:32.685 --> 00:02:37.590
+de programar algoritmos propios de scoring o de extracción de datos. El precio es
+
+00:02:37.590 --> 00:02:41.911
+que la dependencia del modelo se vuelve aún mayor y la “caja negra” crece:
+
+00:02:41.911 --> 00:02:46.637
+sin acceso al código subyacente, cualquier error de sesgo o de cálculo quedará oculto
+
+00:02:46.637 --> 00:02:52.292
+bajo la capa de marketing. En materia de seguridad, la exposición de datos financieros
+
+00:02:52.292 --> 00:02:57.173
+es un blanco clásico. Un modelo que consume y devuelve información de empresas y
+
+00:02:57.173 --> 00:03:02.185
+mercados puede ser usado para mapear vulnerabilidades de inversión o para generar phishing dirigido
+
+00:03:02.185 --> 00:03:07.244
+a analistas. Si la API no está debidamente autenticada o si se permite el “
+
+00:03:07.244 --> 00:03:12.066
+prompt injection”, el riesgo de manipular resultados y engañar a decisiones de trading aumenta
+
+00:03:12.066 --> 00:03:18.288
+considerablemente. Y en el juego del poder, la cuestión es quién controla esa IA.
+
+00:03:18.385 --> 00:03:23.952
+Según Google DeepMind: DeepMind incorpora análisis criptográfico a Gemini.
+
+00:03:24.049 --> 00:03:29.323
+Google DeepMind anunció que el modelo Gemini contará con mecanismos de criptoanálisis dedicados para
+
+00:03:29.323 --> 00:03:35.035
+proteger sus operaciones. La medida busca detectar y mitigar vulnerabilidades en los algoritmos de
+
+00:03:35.035 --> 00:03:40.678
+cifrado que el modelo emplea o genera. Con ello, DeepMind pretende reforzar la integridad
+
+00:03:40.678 --> 00:03:45.975
+de los datos y reducir riesgos de explotación por atacantes. El anuncio subraya la
+
+00:03:45.975 --> 00:03:50.400
+creciente atención a la seguridad criptográfica en sistemas de IA.
+
+00:03:50.497 --> 00:03:55.392
+Según Xataka: Meta habilita correos internos para el agente Muse.
+
+00:03:55.489 --> 00:03:59.275
+Meta ha puesto a disposición de los usuarios de Muse, el agente de IA
+
+00:03:59.275 --> 00:04:05.903
+integrado en WhatsApp, direcciones de correo electrónico propias. Estas cuentas sirven exclusivamente para que
+
+00:04:05.903 --> 00:04:10.296
+la IA se comunique con otros servicios, evitando que revele la dirección personal del
+
+00:04:10.296 --> 00:04:15.534
+usuario. El registro es limitado, el nombre elegido es definitivo y no se puede
+
+00:04:15.534 --> 00:04:20.772
+modificar. El proceso está disponible tanto para la app independiente de Muse como para
+
+00:04:20.772 --> 00:04:23.184
+su versión dentro de WhatsApp.
+
+00:04:23.281 --> 00:04:28.248
+Según The Verge: Usuarios buscan IA para gestionar su bandeja de entrada.
+
+00:04:28.345 --> 00:04:32.917
+Varios usuarios expresan su frustración con el manejo manual del correo electrónico y ven
+
+00:04:32.917 --> 00:04:38.000
+en los agentes de inteligencia artificial una solución para filtrar, destacar y organizar mensajes
+
+00:04:38.000 --> 00:04:44.164
+sin intervención directa. La autora relata que, tras probar varios agentes este verano, estos
+
+00:04:44.164 --> 00:04:49.021
+le avisaron de correos importantes que de otro modo habría pasado por alto. Otros
+
+00:04:49.021 --> 00:04:54.240
+columnistas, como Joanna Stern, también están probando la misma tecnología.
+
+00:04:54.338 --> 00:04:56.208
+Ciberdefensa.
+
+00:04:56.305 --> 00:05:01.560
+Según Segu-Info: 52 días de intrusión silenciosa en Segu-Info.
+
+00:05:01.657 --> 00:05:07.729
+Durante 52 días, un atacante mantuvo acceso persistente al portal web de soporte de Segu-Info,
+
+00:05:07.729 --> 00:05:12.014
+escaló a la red interna, accedió a bases de datos y automatizó la extracción
+
+00:05:12.014 --> 00:05:19.143
+de datos sensibles. El ataque combinó técnicas simples, infraestructura desechable y automatización con IA,
+
+00:05:19.143 --> 00:05:24.869
+sin usar exploits zero‑day ni ransomware. La cadena de vulnerabilidades mostró fallas comunes en
+
+00:05:24.869 --> 00:05:30.202
+segmentación, control de logs y defensa en profundidad, evidenciando la necesidad de revisar hoy
+
+00:05:30.202 --> 00:05:33.720
+la detección y aislamiento de servicios expuestos.
+
+00:05:33.817 --> 00:05:36.600
+Análisis desde la Línea de Comando.
+
+00:05:36.697 --> 00:05:40.780
+Una brecha que duró 52 días sin que nadie la viera muestra que la velocidad
+
+00:05:40.780 --> 00:05:44.221
+de detección sigue siendo el talón de Aquiles de la mayoría de los proveedores
+
+00:05:44.221 --> 00:05:49.171
+de servicios. El atacante entró por el portal de soporte, dejó una webshell en
+
+00:05:49.171 --> 00:05:53.969
+IIS y, usando un túnel HTTP, se coló a la red interna, tocó bases
+
+00:05:53.969 --> 00:05:58.230
+de datos y servicios críticos, y luego automatizó la extracción de datos con IA
+
+00:05:58.230 --> 00:06:03.028
+y cientos de proxies residenciales. La cadena de fallas no fue un exploit de
+
+00:06:03.028 --> 00:06:08.790
+día cero, sino la suma de controles ausentes: falta de segmentación, logs sin correlación
+
+00:06:08.790 --> 00:06:14.338
+y ausencia de monitorización de comportamiento. Para el equipo de desarrollo, la lección es
+
+00:06:14.338 --> 00:06:19.290
+que lanzar “rápido y asegurar después” ya no funciona; la seguridad tiene que estar
+
+00:06:19.290 --> 00:06:23.778
+en el pipeline desde el primer commit. Para la empresa, el daño es más
+
+00:06:23.778 --> 00:06:27.647
+que una pérdida de datos: es la erosión de confianza y la exposición a
+
+00:06:27.647 --> 00:06:32.671
+sanciones regulatorias que hoy pesan en la región. Y para el Estado, la pregunta
+
+00:06:32.671 --> 00:06:37.088
+incómoda es quién vigila a los proveedores que manejan información sensible cuando ni ellos
+
+00:06:37.088 --> 00:06:42.326
+mismos detectan la intrusión. ¿Cuántos días estarías dispuesto a esperar antes de descubrir que
+
+00:06:42.326 --> 00:06:45.888
+tu propio portal es la puerta trasera de un atacante?
+
+00:06:45.985 --> 00:06:52.008
+Según INCIBE: ActiveMQ Classic vulnerable a ejecución remota vía WebSocket.
+
+00:06:52.105 --> 00:07:01.284
+Una vulnerabilidad crítica (CVE‑2026‑149118) permite a un atacante remoto sin autenticación ejecutar código arbitrario
+
+00:07:01.284 --> 00:07:06.986
+en Apache ActiveMQ Classic si el servidor tiene habilitado un conector WebSocket (WS o
+
+00:07:06.986 --> 00:07:13.388
+WSS). El problema radica en que, al negociar el subprotocolo, el broker no filtra
+
+00:07:13.388 --> 00:07:18.317
+las clases de transporte que el cliente puede solicitar, cargando configuraciones controladas por el
+
+00:07:18.317 --> 00:07:24.662
+atacante antes de validar credenciales. Apache recomienda actualizar a la versión corregida y, mientras
+
+00:07:24.662 --> 00:07:30.912
+tanto, desactivar los conectores WebSocket no necesarios y limitar su acceso a redes confiables.
+
+00:07:31.009 --> 00:07:35.952
+Según BleepingComputer: Mistral AI informa brecha en sandboxes Vibe.
+
+00:07:36.049 --> 00:07:40.537
+Mistral AI, la startup de IA con sede en París, comunicó a sus clientes
+
+00:07:40.537 --> 00:07:45.690
+que en noviembre se produjo una intrusión en sus entornos Vibe sandbox. Los atacantes
+
+00:07:45.690 --> 00:07:49.809
+lograron acceder a dichos entornos y la compañía solicita a los usuarios que roten
+
+00:07:49.809 --> 00:07:54.440
+sus credenciales de inmediato. No se detallan más datos sobre el alcance o la
+
+00:07:54.440 --> 00:07:56.712
+información comprometida.
+
+00:07:56.809 --> 00:08:02.424
+Según The Record: Ciberataque bloquea acceso a cientos de revistas científicas.
+
+00:08:02.521 --> 00:08:06.438
+Springer Nature informó que un ciberataque ha interrumpido el acceso a cientos de sus
+
+00:08:06.438 --> 00:08:12.590
+revistas académicas, que albergan más del 13 % de los artículos científicos a nivel mundial.
+
+00:08:12.590 --> 00:08:17.007
+La compañía aseguró que, hasta el momento, no hay evidencia de que los contenidos
+
+00:08:17.007 --> 00:08:22.935
+de investigación hayan sido comprometidos o alterados. El incidente afecta a usuarios que dependen
+
+00:08:22.935 --> 00:08:26.136
+de esas fuentes para sus trabajos y estudios.
+
+00:08:26.233 --> 00:08:31.464
+Según The Hacker News: Resumen de vulnerabilidades y brechas de la semana.
+
+00:08:31.561 --> 00:08:37.728
+Esta edición recoge varios incidentes: un 0‑day en iPhone, la herramienta Halo2Shell, modelos de
+
+00:08:37.728 --> 00:08:43.202
+IA sin censura, una filtración en la W3C y el hack a Coinbase. En
+
+00:08:43.202 --> 00:08:47.833
+varios casos, los atacantes aprovecharon fallas en herramientas de análisis de código o de
+
+00:08:47.833 --> 00:08:52.880
+monitoreo de builds para acceder a correos internos o bases de datos de clientes.
+
+00:08:52.880 --> 00:08:56.666
+La nota sugiere que la cadena de suministro de software sigue siendo un punto
+
+00:08:56.666 --> 00:08:58.368
+débil crítico.
+
+00:08:58.465 --> 00:09:00.576
+Poder y tecnología.
+
+00:09:00.673 --> 00:09:05.496
+Según Infobae: India obliga a vincular SIM a cuentas de mensajería.
+
+00:09:05.593 --> 00:09:11.165
+A partir del 1 de enero de 2027, India exigirá que nuevas cuentas de WhatsApp, Telegram
+
+00:09:11.165 --> 00:09:14.760
+y otras apps de mensajería estén vinculadas a la tarjeta SIM del número con
+
+00:09:14.760 --> 00:09:20.162
+el que se registraron. El control será automático y, si falla, la aplicación pedirá
+
+00:09:20.162 --> 00:09:26.472
+al usuario que confirme la SIM. Las cuentas existentes al 31 de diciembre de 2026 pasarán
+
+00:09:26.472 --> 00:09:32.126
+por el mismo proceso; de persistir el incumplimiento, se podrán cerrar sesiones gradualmente, sin
+
+00:09:32.126 --> 00:09:38.305
+eliminar la cuenta. La medida, anunciada por el PIB, busca facilitar la identificación de
+
+00:09:38.305 --> 00:09:44.376
+usuarios y la investigación de delitos, siguiendo normas de ciberseguridad del 2024.
+
+00:09:44.473 --> 00:09:48.640
+Según Rest of World: El auge de centros de IA en China genera deuda
+
+00:09:48.640 --> 00:09:50.664
+y equipos ociosos.
+
+00:09:50.761 --> 00:09:55.642
+Empresas chinas, muchas fuera del sector tecnológico, se lanzan al negocio de la IA
+
+00:09:55.642 --> 00:10:02.128
+construyendo centros de datos masivos. El impulso ha dejado contratos de hardware cancelados, clusters
+
+00:10:02.128 --> 00:10:07.961
+de cómputo infrautilizados y una creciente carga de deuda corporativa. El exceso de capacidad
+
+00:10:07.961 --> 00:10:11.880
+y la presión financiera amenazan la rentabilidad del sector.
+
+00:10:11.977 --> 00:10:16.800
+Según El País: Crawford advierte sobre IA que genera IA propia.
+
+00:10:16.897 --> 00:10:23.028
+Kate Crawford, académica australiana, alerta que la inteligencia artificial está empezando a crear nuevas
+
+00:10:23.028 --> 00:10:27.883
+IA, lo que amplía el debate más allá de sesgos y vigilancia. Señala que
+
+00:10:27.883 --> 00:10:32.788
+el problema incluye la extracción de materias primas y energía para la infraestructura digital,
+
+00:10:32.788 --> 00:10:36.728
+así como la forma en que estos sistemas clasifican a las personas y reconfiguran
+
+00:10:36.728 --> 00:10:42.145
+relaciones de poder. Su análisis plantea riesgos sistémicos en la cadena de producción y
+
+00:10:42.145 --> 00:10:43.848
+uso de la IA.
+
+00:10:43.945 --> 00:10:49.440
+Según elDiario.es: Ciberataque a la DGT paraliza matriculaciones.
+
+00:10:49.537 --> 00:10:54.240
+Un ciberataque detectado el 21 de diciembre dejó fuera de servicio la sede electrónica
+
+00:10:54.240 --> 00:11:00.154
+y la app miDGT, suspendiendo los trámites de matriculación y transferencia de vehículos. La
+
+00:11:00.154 --> 00:11:06.392
+DGT, bajo recomendación del CCN y el COCS, amplió plazos administrativos, pero los concesionarios
+
+00:11:06.392 --> 00:11:11.868
+siguen sin poder entregar los coches vendidos. La interrupción se extiende durante las fiestas
+
+00:11:11.868 --> 00:11:15.928
+y no hay fecha estimada de recuperación, afectando a miles de compradores en el
+
+00:11:15.928 --> 00:11:17.832
+pico de fin de año.
+
+00:11:17.929 --> 00:11:19.704
+Programación.
+
+00:11:19.801 --> 00:11:25.320
+Según GitHub Blog: GitHub simplifica su arquitectura DNS interna.
+
+00:11:25.417 --> 00:11:31.798
+GitHub reemplazó su complejo esquema DNS, que involucraba varios sistemas como Unbound, NSD y
+
+00:11:31.798 --> 00:11:39.415
+PowerDNS, por una solución unificada basada en PowerDNS llamada Excelsior. La nueva arquitectura permite
+
+00:11:39.415 --> 00:11:44.843
+que cada host sirva consultas con datos locales, reduciendo dependencias y facilitando la detección
+
+00:11:44.843 --> 00:11:50.665
+de fallas. Antes de migrar al entorno de producción, se compararon respuestas y rendimiento
+
+00:11:50.665 --> 00:11:55.462
+con tráfico real para validar el cambio. El objetivo es mejorar la resiliencia y
+
+00:11:55.462 --> 00:12:00.120
+la operatividad del DNS interno frente al crecimiento de la infraestructura.
+
+00:12:00.218 --> 00:12:02.160
+Más tecnología.
+
+00:12:02.257 --> 00:12:07.608
+Según Ars Technica: AI revoluciona la seguridad y revela graves fallas.
+
+00:12:07.705 --> 00:12:13.086
+En 2026 la inteligencia artificial dominó los titulares de seguridad: se hackearon sistemas de
+
+00:12:13.086 --> 00:12:19.453
+IA, se usó para descubrir vulnerabilidades imposibles y para lanzar ataques a velocidad inédita.
+
+00:12:19.453 --> 00:12:26.310
+La exageración mediática alcanzó niveles ridículos. El asistente agente de Meta, Muse, se convirtió
+
+00:12:26.310 --> 00:12:30.667
+en ejemplo de fracaso crítico, cuando tras la promesa de privacidad del CEO, el
+
+00:12:30.667 --> 00:12:35.679
+investigador Patrick Wardle halló una vulnerabilidad de día cero que permite a aplicaciones instaladas
+
+00:12:35.679 --> 00:12:39.384
+y comandos de terminal tomar el control total del agente.
+
+00:12:39.481 --> 00:12:42.264
+Análisis desde la Línea de Comando.
+
+00:12:42.361 --> 00:12:45.992
+2026 quedó marcado como el año en que la IA dejó de ser una
+
+00:12:45.992 --> 00:12:50.502
+herramienta y se convirtió en el propio vector de ataque. No fue un “bug”
+
+00:12:50.502 --> 00:12:55.490
+aislado; la IA estuvo al frente de vulnerabilidades que antes eran imposibles de descubrir
+
+00:12:55.490 --> 00:13:00.097
+y de ataques que se ejecutaron a velocidad que ni los humanos alcanzan. El
+
+00:13:00.097 --> 00:13:05.835
+caso de Muse, el asistente “privilegiado” de Meta, ilustra el giro: el propio CEO
+
+00:13:05.835 --> 00:13:09.585
+lo vendió como el epítome de privacidad y seguridad, y en cuestión de días
+
+00:13:09.585 --> 00:13:13.406
+el investigador Patrick Wardle sacó a la luz una zero‑day que permite a cualquier
+
+00:13:13.406 --> 00:13:18.906
+aplicación o comando de terminal tomar el control total del agente. Para los desarrolladores
+
+00:13:18.906 --> 00:13:23.121
+el mensaje es claro: lanzar un modelo sin un proceso de revisión y hardening
+
+00:13:23.121 --> 00:13:27.144
+es como publicar la llave maestra en la portada de la web. Para los
+
+00:13:27.144 --> 00:13:32.252
+usuarios, la amenaza es tangible: el asistente que debería proteger sus datos ahora puede
+
+00:13:32.252 --> 00:13:38.192
+abrir la puerta a cualquier software malicioso. Y para los poderes regulatorios y corporativos,
+
+00:13:38.192 --> 00:13:44.204
+la incógnita persiste: ¿cuántas de esas IA “privilegiadas” siguen operando sin una auditoría real,
+
+00:13:44.204 --> 00:13:49.525
+mientras el discurso de “seguridad por diseño” se queda en marketing? El futuro de
+
+00:13:49.525 --> 00:13:53.442
+la ciberdefensa ya no será solo código, sino quién controla la IA que lo
+
+00:13:53.442 --> 00:13:54.816
+escribe.
+
+00:13:54.913 --> 00:14:00.648
+Según Infobae: AmcaStealer roba contraseñas de Chrome y se hace pasar por Microsoft.
+
+00:14:00.745 --> 00:14:05.805
+El malware AmcaStealer, detectado el 4 de diciembre, evade el cifrado de contraseñas de
+
+00:14:05.805 --> 00:14:11.005
+Chrome al obtener privilegios de sistema o inyectar código en el navegador. Se disfraza
+
+00:14:11.005 --> 00:14:16.493
+como WindowsSystemService.exe, usa una firma digital falsa de Microsoft y crea una exclusión
+
+00:14:16.493 --> 00:14:23.505
+en Defender. Afecta a Chrome, Edge, Brave, Firefox y roba datos de tarjetas, criptomonedas,
+
+00:14:23.505 --> 00:14:28.659
+sesiones de apps y credenciales de varios servicios. El informe de ThreatMon no indica
+
+00:14:28.659 --> 00:14:31.968
+cómo llega a los usuarios ni cuántas víctimas hay.
+
+00:14:32.065 --> 00:14:37.200
+Según Xataka: EEUU aprueba ley de chips sin la firma de Trump.
+
+00:14:37.297 --> 00:14:42.107
+El Congreso de Estados Unidos aprobó la Export Controls Modernization Act, una medida que
+
+00:14:42.107 --> 00:14:46.571
+endurece los controles sobre la exportación de chips y equipos de fabricación, sin que
+
+00:14:46.571 --> 00:14:52.652
+el presidente Trump la firme. La ley, que afecta a China, Rusia, Irán, Corea
+
+00:14:52.652 --> 00:14:56.700
+del Norte y Cuba, sigue la línea de bloqueos previos a GPU de Nvidia
+
+00:14:56.700 --> 00:15:01.747
+y al chip H20. El objetivo es frenar la transferencia de tecnología avanzada a
+
+00:15:01.747 --> 00:15:06.319
+China, aunque la medida ha generado tensiones geopolíticas y se percibe como un posible
+
+00:15:06.319 --> 00:15:08.880
+detonante de conflictos mayores.
+
+00:15:08.977 --> 00:15:13.680
+Según Infobae: Meta gasta más de 100 millones al año en licencias de noticias para
+
+00:15:13.680 --> 00:15:14.856
+IA.
+
+00:15:14.953 --> 00:15:19.620
+Según una demanda de Entrepreneur Media, Meta destina más de 100 millones de dólares al
+
+00:15:19.620 --> 00:15:25.320
+año para licenciar contenidos noticiosos que incorpora en sus productos de inteligencia artificial. El
+
+00:15:25.320 --> 00:15:30.367
+testimonio interno indica pagos de 11,2 millones por acceso a noticias recientes y una opción
+
+00:15:30.367 --> 00:15:38.320
+de 4,39 millones para usar archivos históricos, elevando el acuerdo a 15,6 millones. Otros contratos rondarían
+
+00:15:38.320 --> 00:15:43.641
+los 10 millones anuales, mientras que la compañía estima costos de 800 millones para licenciar entre
+
+00:15:43.641 --> 00:15:49.808
+1,3 y 1,4 millones de libros. Meta niega infringir derechos de autor y alega uso
+
+00:15:49.808 --> 00:15:51.312
+legítimo.
+
+00:15:51.409 --> 00:15:55.008
+Y para practicar, la noticia del día en inglés.
+
+00:15:55.113 --> 00:16:00.240
+From The Verge: President Rejects Signing AI Export Bill.
+
+00:16:00.345 --> 00:16:04.303
+The president says he will not sign a new law that limits the export
+
+00:16:04.303 --> 00:16:08.484
+of advanced AI chips to another country, but he will let the law take
+
+00:16:08.484 --> 00:16:14.115
+effect. He calls the law misguided and says it could damage the relationship with
+
+00:16:14.115 --> 00:16:19.337
+that country. The legislature passed the bill to stop the sale of the most
+
+00:16:19.337 --> 00:16:26.256
+advanced chips to that country. The new rules aim to protect national security.
+
+00:16:26.353 --> 00:16:31.470
+Eso fue Línea de Comando. Si te sirvió, seguinos en Spotify o en tu
+
+00:16:31.470 --> 00:16:37.542
+app de podcasts, dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana,
+
+00:16:37.542 --> 00:16:38.856
+más.

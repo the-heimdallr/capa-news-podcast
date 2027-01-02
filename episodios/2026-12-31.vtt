@@ -1,0 +1,619 @@
+WEBVTT
+
+00:00:00.098 --> 00:00:07.035
+Hola, ¿qué tal? Esto es Línea de Comando: tecnología, ciberdefensa y poder. Hoy es
+
+00:00:07.035 --> 00:00:13.632
+jueves 31 de diciembre. Vienen 20 noticias y el análisis de las 3 que más pesan.
+
+00:00:13.729 --> 00:00:17.646
+Los resúmenes y el análisis están hechos con inteligencia artificial a partir de las
+
+00:00:17.646 --> 00:00:22.632
+noticias, con la mirada de Javier Velazquez. Las fuentes están en las notas del
+
+00:00:22.632 --> 00:00:24.144
+episodio.
+
+00:00:24.242 --> 00:00:26.568
+Inteligencia artificial.
+
+00:00:26.665 --> 00:00:31.344
+Según Xataka: Predicciones de IA 2027 de Microsoft.
+
+00:00:31.441 --> 00:00:38.894
+Mustafa Suleyman, CEO de Microsoft AI, presentó 15 previsiones para 2027, entre ellas avances médicos
+
+00:00:38.894 --> 00:00:45.224
+y científicos, pero también graves incidentes. Señala la necesidad de regulación y advierte que
+
+00:00:45.224 --> 00:00:50.534
+los modelos abiertos podrían quedar rezagados por la tendencia a la destilación. Propone una
+
+00:00:50.534 --> 00:00:54.224
+mayor colaboración con China en seguridad de IA y sugiere un impuesto a los
+
+00:00:54.224 --> 00:00:57.816
+tokens para financiar una renta básica universal.
+
+00:00:57.913 --> 00:01:00.696
+Análisis desde la Línea de Comando.
+
+00:01:00.793 --> 00:01:07.779
+Suleyman suelta 15 predicciones para 2027 y las llama “la llegada de una inteligencia alienígena”.
+
+00:01:07.779 --> 00:01:13.124
+El discurso suena familiar: avances médicos y científicos por un lado, incidentes graves por
+
+00:01:13.124 --> 00:01:18.624
+el otro. El punto técnico es que los laboratorios “están retirando la escalera”, es
+
+00:01:18.624 --> 00:01:24.005
+decir, dejarán de publicar pesos abiertos y se enfocarán en la destilación, entrenando modelos
+
+00:01:24.005 --> 00:01:29.946
+sobre versiones más avanzadas de sus propios sistemas. Para los desarrolladores eso significa menos
+
+00:01:29.946 --> 00:01:34.803
+código reutilizable, menos benchmarking comunitario y una barrera de entrada que favorece a los
+
+00:01:34.803 --> 00:01:40.481
+gigantes con recursos de cómputo. En materia de seguridad, la misma estrategia aumenta la
+
+00:01:40.481 --> 00:01:46.612
+dependencia de proveedores cerrados y deja menos espacio para auditorías independientes. Si los pesos
+
+00:01:46.612 --> 00:01:51.648
+abiertos desaparecen, la capacidad de detectar sesgos o vulnerabilidades recae en manos de quien
+
+00:01:51.648 --> 00:01:58.684
+controla la infraestructura, lo que amplifica el riesgo de exploits no descubiertos. Políticamente, Suleyman
+
+00:01:58.684 --> 00:02:04.434
+no oculta que la regulación será necesaria, pero él y otros líderes (Altman, Amodei)
+
+00:02:04.434 --> 00:02:09.981
+son parte del juego: pueden definir normas que les beneficien. La propuesta de colaborar
+
+00:02:09.981 --> 00:02:14.065
+con China en un canal de incidentes de IA muestra una realidad belicosa – “humanidad
+
+00:02:14.065 --> 00:02:18.528
+contra la IA” – sin que ninguna de las potencias quiera frenar su carrera.
+
+00:02:18.625 --> 00:02:24.672
+Según WWWhat's new: Avión de carga sin piloto valida 507 km en China.
+
+00:02:24.769 --> 00:02:30.995
+El HH-200, desarrollado por AVIC, completó el 28 de diciembre un vuelo de validación
+
+00:02:30.995 --> 00:02:39.064
+de 507,2 km transportando 1,5 toneladas entre Otog Banner y Jingbian. El avión, de propulsión diésel
+
+00:02:39.064 --> 00:02:44.672
+y con capacidad para variantes energéticas, operó de forma autónoma, con correcciones puntuales desde
+
+00:02:44.672 --> 00:02:49.207
+tierra y modos de prevención de riesgos. La prueba incluyó carga de carne y
+
+00:02:49.207 --> 00:02:55.464
+luego frutas, y se evaluaron costos operativos, aunque los resultados no fueron publicados.
+
+00:02:55.561 --> 00:03:00.888
+Según Xataka: SpaceX usó Claude para entrenar a Grok y perdió acceso.
+
+00:03:00.985 --> 00:03:06.330
+Ingenieros de SpaceX emplearon el modelo Claude de Anthropic como profesor para destilar conocimientos
+
+00:03:06.330 --> 00:03:12.316
+a su propio modelo Grok durante más de un año, recopilando hasta 100.000 ejemplos. Anthropic
+
+00:03:12.316 --> 00:03:16.566
+prohibió la práctica por competencia y cortó el acceso, lo que obligó a SpaceX
+
+00:03:16.566 --> 00:03:22.007
+a detener varios proyectos. Elon Musk afirmó que la interrupción fue una decisión propia
+
+00:03:22.007 --> 00:03:25.673
+y que la empresa firmó un acuerdo a largo plazo con Anthropic, mientras que
+
+00:03:25.673 --> 00:03:30.120
+la cuestión plantea riesgos legales y geopolíticos en la carrera de IA.
+
+00:03:30.217 --> 00:03:36.552
+Según WWWhat's new: Alibaba lanza Qwen‑Image‑3.5 con edición de 100 ciclos.
+
+00:03:36.649 --> 00:03:42.244
+Alibaba presentó Qwen‑Image‑3.5, un modelo de generación y edición de imágenes que,
+
+00:03:42.244 --> 00:03:47.054
+según la empresa, mantiene la calidad tras más de cien ediciones encadenadas, aunque no
+
+00:03:47.054 --> 00:03:51.873
+ha publicado pruebas que lo demuestren. El servicio solo está disponible en la nube
+
+00:03:51.873 --> 00:03:58.313
+de Alibaba Cloud y cuesta 0,012 USD por imagen de 1 K más 0,008 USD por cada
+
+00:03:58.313 --> 00:04:03.885
+envío, lo que implica alrededor de 2 USD para una cadena de cien retoques. El
+
+00:04:03.885 --> 00:04:07.718
+ajuste que protege la imagen está desactivado por defecto y el modelo no se
+
+00:04:07.718 --> 00:04:12.016
+puede descargar, siguiendo la política de Alibaba de limitar el acceso a sus modelos
+
+00:04:12.016 --> 00:04:13.872
+más avanzados.
+
+00:04:13.970 --> 00:04:15.840
+Ciberdefensa.
+
+00:04:15.937 --> 00:04:22.224
+Según Segu-Info: EE.UU. exige migrar curvas elípticas a criptografía poscuántica.
+
+00:04:22.321 --> 00:04:28.464
+El gobierno de EE.UU., a través de ODNI, ONCD, NSA, CISA y NIST, confirmó
+
+00:04:28.464 --> 00:04:33.381
+que los últimos hallazgos matemáticos ponen en riesgo la criptografía basada en curvas elípticas
+
+00:04:33.381 --> 00:04:40.331
+y otros algoritmos tradicionales. Recomiendan acelerar la migración a los estándares de criptografía poscuántica (
+
+00:04:40.331 --> 00:04:47.319
+PQC) del NIST, priorizando sistemas sensibles y activos de alto valor. DSA, grupos Diffie‑Hellman
+
+00:04:47.319 --> 00:04:52.462
+obsoletos y la criptografía basada en emparejamientos son los más vulnerables y requieren mitigación
+
+00:04:52.462 --> 00:04:57.057
+inmediata. La guía de la NSA y las directrices del NIST y CISA deben
+
+00:04:57.057 --> 00:04:59.376
+seguirse para la transición.
+
+00:04:59.473 --> 00:05:05.064
+Según Infobae: Hackeo a AU10TIX expone datos de clientes de CommSec.
+
+00:05:05.161 --> 00:05:10.697
+Un atacante accedió a la plataforma de AU10TIX, el proveedor externo que verifica identidades
+
+00:05:10.697 --> 00:05:15.673
+para CommSec, y robó pasaportes, licencias y selfies de un número no especificado de
+
+00:05:15.673 --> 00:05:21.825
+usuarios. AU10TIX detectó la intrusión el 25 de noviembre y la corrigió en horas,
+
+00:05:21.825 --> 00:05:26.885
+notificando a los afectados a finales de diciembre. El banco asegura que sus sistemas
+
+00:05:26.885 --> 00:05:32.230
+no fueron comprometidos y ofrece un año de monitoreo gratuito contra fraudes de identidad.
+
+00:05:32.230 --> 00:05:37.560
+Casos similares se habían reportado antes en Coinbase, Saxo Bank y Payoneer.
+
+00:05:37.657 --> 00:05:40.440
+Análisis desde la Línea de Comando.
+
+00:05:40.537 --> 00:05:45.359
+AU10TIX, el proveedor que chequea fotos de pasaportes y licencias para abrir cuentas de
+
+00:05:45.359 --> 00:05:50.228
+inversión, quedó expuesto cuando un atacante usó enlaces que el propio servicio genera y
+
+00:05:50.228 --> 00:05:56.487
+explotó una vulnerabilidad para “pilla” registros de otras organizaciones. La brecha no llegó al
+
+00:05:56.487 --> 00:06:00.559
+banco, pero sí a los datos de identificación de un número indeterminado de clientes
+
+00:06:00.559 --> 00:06:06.023
+de CommSec, y antes ya había tocado a Coinbase, Saxo Bank y Payoneer. Para
+
+00:06:06.023 --> 00:06:10.249
+los devs la moraleja es clara: una API que permite generar enlaces para validar
+
+00:06:10.249 --> 00:06:14.916
+una cara no puede ser un pozo sin control de acceso. Cada “link” es
+
+00:06:14.916 --> 00:06:18.701
+una llave que, si no está bien aislada, abre la puerta a todo el
+
+00:06:18.701 --> 00:06:24.725
+almacén. No basta con lanzar rápido y “parchar después”; la arquitectura de confianza debe
+
+00:06:24.725 --> 00:06:29.451
+estar definida desde el primer commit. En cuanto a la amenaza, un pasaporte y
+
+00:06:29.451 --> 00:06:34.451
+una selfie son la receta perfecta para suplantación de identidad, abrir cuentas fraudulentas o
+
+00:06:34.451 --> 00:06:41.225
+incluso pasar filtros KYC de criptomonedas. El banco ofreció 12 meses de monitoreo de fraude,
+
+00:06:41.225 --> 00:06:44.690
+pero la verdadera defensa recae en la rapidez con que el proveedor cerró la
+
+00:06:44.690 --> 00:06:49.987
+falla y notificó a las autoridades. Y el Estado, que delega la verificación a
+
+00:06:49.987 --> 00:06:55.297
+terceros, ¿está preparado para exigir auditorías continuas o seguirá delegando la seguridad a quien
+
+00:06:55.297 --> 00:06:57.072
+le pague menos?
+
+00:06:57.169 --> 00:07:02.184
+Según Kaspersky: Cifrado E2EE y homomórfico para chats con IA.
+
+00:07:02.281 --> 00:07:07.722
+Kaspersky advierte que compartir datos sensibles con chatbots genera una falsa sensación de privacidad,
+
+00:07:07.722 --> 00:07:13.743
+ya que los desarrolladores y, a veces, humanos pueden acceder a las conversaciones. Señala
+
+00:07:13.743 --> 00:07:19.124
+que, aunque algunos servicios permiten excluir datos del entrenamiento, la información suele pasar por
+
+00:07:19.124 --> 00:07:25.267
+múltiples proveedores y puede ser solicitada por autoridades o vulnerada por spyware. Propone aplicar
+
+00:07:25.267 --> 00:07:29.695
+cifrado de extremo a extremo, que protege datos en el dispositivo del remitente y
+
+00:07:29.695 --> 00:07:34.776
+solo los descifra el destinatario, como ya ocurre en varias apps de mensajería.
+
+00:07:34.873 --> 00:07:40.368
+Según BleepingComputer: Anthropic desmiente ataques fallidos tras brecha en Google AI.
+
+00:07:40.465 --> 00:07:45.775
+Anthropic confirmó que recibió intentos de ciberataque que no lograron penetrar sus sistemas, coincididos
+
+00:07:45.775 --> 00:07:50.487
+con la filtración de código de los modelos Gemini de Google. La empresa subrayó
+
+00:07:50.487 --> 00:07:55.391
+que los ataques fueron infructuosos y que no se detectó robo de información propia.
+
+00:07:55.391 --> 00:07:59.046
+El incidente ocurre en medio de una ola de vulnerabilidades que afecta a los
+
+00:07:59.046 --> 00:08:01.440
+principales proveedores de IA.
+
+00:08:01.537 --> 00:08:06.840
+Según The Hacker News: ZeroTier revela brecha por vulnerabilidad cero‑day.
+
+00:08:06.937 --> 00:08:12.425
+ZeroTier informó que entre el 18 y 22 de diciembre de 2026 su plataforma Legacy Central
+
+00:08:12.425 --> 00:08:18.911
+fue vulnerada mediante una supuesta vulnerabilidad cero‑day. Los atacantes accedieron a la red interna,
+
+00:08:18.911 --> 00:08:25.387
+bases de datos, datos de facturación limitados y, posiblemente, a repositorios de código. La
+
+00:08:25.387 --> 00:08:29.760
+compañía pidió a los usuarios recrear sus redes para mitigar el riesgo.
+
+00:08:29.857 --> 00:08:35.160
+Según CISA: CISA agrega ocho vulnerabilidades explotadas al catálogo.
+
+00:08:35.257 --> 00:08:41.576
+CISA incluyó ocho nuevas vulnerabilidades en su catálogo KEV tras confirmar su explotación activa.
+
+00:08:41.576 --> 00:08:46.898
+Entre ellas se encuentran fallas de inyección de comandos en VMware vCenter, varias vulnerabilidades
+
+00:08:46.898 --> 00:08:52.017
+de autenticación y control de acceso en Trellix HX Console y PaperCut NG/
+
+00:08:52.017 --> 00:08:58.160
+MF. El documento BOD 26‑04 obliga a las agencias federales a remediar rápidamente los
+
+00:08:58.160 --> 00:09:02.124
+riesgos altos y a verificar si los atacantes ya comprometieron los sistemas antes de
+
+00:09:02.124 --> 00:09:07.493
+aplicar parches. CISA invita a todas las organizaciones a seguir un enfoque basado en
+
+00:09:07.493 --> 00:09:11.496
+riesgo y a proponer nuevas vulnerabilidades para el catálogo.
+
+00:09:11.593 --> 00:09:16.464
+Según Infobae: Anthropic evita robo de código similar al de Google.
+
+00:09:16.561 --> 00:09:20.442
+Anthropic detectó y bloqueó intentos de acceso a sus sistemas que se asemejan al
+
+00:09:20.442 --> 00:09:25.059
+robo de código de los modelos Gemini 4 de Google. La empresa no encontró
+
+00:09:25.059 --> 00:09:29.928
+evidencia de sustracción de código fuente, datos de clientes, empleados o de los pesos
+
+00:09:29.928 --> 00:09:34.487
+de sus modelos. No se confirmó si el mismo atacante estuvo detrás de ambos
+
+00:09:34.487 --> 00:09:39.856
+incidentes y la fecha exacta de los intentos sigue sin precisarse. Reuters informó que
+
+00:09:39.856 --> 00:09:44.952
+Google también reportó intentos contra otras compañías de IA, sin nombrarlas.
+
+00:09:45.049 --> 00:09:50.640
+Según The Record: Francia desconecta sitios estatales por hackeo sin precedentes.
+
+00:09:50.737 --> 00:09:54.963
+El gobierno francés cerró su portal tributario y suspendió la tramitación de licencias de
+
+00:09:54.963 --> 00:10:01.782
+conducir tras detectar una intrusión informática. El primer ministro, Sébastien Lecornu, advirtió que una
+
+00:10:01.782 --> 00:10:08.116
+oleada de ciberataques sin precedentes está afectando los servicios públicos. Las autoridades buscan contener
+
+00:10:08.116 --> 00:10:11.568
+el incidente mientras evalúan el alcance del daño.
+
+00:10:11.665 --> 00:10:13.776
+Poder y tecnología.
+
+00:10:13.873 --> 00:10:19.464
+Según El País: Anthropic detiene intento de ciberataque tras robo de código en Google.
+
+00:10:19.561 --> 00:10:24.180
+Anthropic informó que logró bloquear una tentativa de intrusión en sus sistemas, según el
+
+00:10:24.180 --> 00:10:28.761
+CEO Dario Amodei en X. El ataque se produce en medio de una oleada
+
+00:10:28.761 --> 00:10:34.428
+global de incidentes vinculados al auge de la IA. Días antes, Google había anunciado
+
+00:10:34.428 --> 00:10:38.892
+el robo de código de su modelo de IA durante la Navidad. Amodei pidió
+
+00:10:38.892 --> 00:10:43.032
+reforzar la seguridad de la infraestructura para contener la amenaza.
+
+00:10:43.129 --> 00:10:48.912
+Según elDiario.es: Meta y Wang: IA, empleo y dominio corporativo.
+
+00:10:49.009 --> 00:10:54.283
+El jefe de IA de Meta, Alexandr Wang, calificó a los humanos de "retrasados"
+
+00:10:54.283 --> 00:10:58.021
+y pronosticó que la IA desplazaría a millones de trabajadores y que las grandes
+
+00:10:58.021 --> 00:11:03.745
+tecnológicas dominarían la economía. Wang, quien fue contratado tras la compra de Scale AI
+
+00:11:03.745 --> 00:11:08.031
+por 14.000 millones de euros, admitió que su decisión se basó en el miedo al
+
+00:11:08.031 --> 00:11:13.709
+poder que podrían alcanzar las corporaciones. A pesar de la visión pesimista, Wang también
+
+00:11:13.709 --> 00:11:17.459
+sugiere que la redistribución de la riqueza generada por la IA podría crear una
+
+00:11:17.459 --> 00:11:23.424
+abundancia similar a la de Noruega, aunque el modelo capitalista actual se consideraría obsoleto.
+
+00:11:23.521 --> 00:11:28.752
+Según Rest of World: IA para acelerar alertas de deslizamientos glaciales.
+
+00:11:28.849 --> 00:11:33.325
+Los colapsos de glaciares requieren respuestas en minutos, y la IA podría acortar los
+
+00:11:33.325 --> 00:11:39.037
+tiempos de aviso. Investigadores están probando modelos que analizan datos de sensores y satélites
+
+00:11:39.037 --> 00:11:45.156
+para detectar inestabilidades antes de que se produzca el desprendimiento. La iniciativa busca complementar
+
+00:11:45.156 --> 00:11:49.728
+los sistemas de alerta actuales, que a menudo llegan tarde, y mejorar la coordinación
+
+00:11:49.728 --> 00:11:54.942
+de evacuaciones en zonas vulnerables. El proyecto aún está en fase piloto y depende
+
+00:11:54.942 --> 00:11:58.056
+de la disponibilidad de datos en tiempo real.
+
+00:11:58.153 --> 00:12:03.864
+Según elDiario.es: España propone Móra la Nova para la gigafactoría de IA.
+
+00:12:03.961 --> 00:12:09.425
+El consorcio público‑privado que impulsa la candidatura española a una gigafactoría de inteligencia artificial
+
+00:12:09.425 --> 00:12:14.056
+de la UE ha presentado a Móra la Nova (Tarragona) como sede principal, dejando
+
+00:12:14.056 --> 00:12:19.340
+abierta la posibilidad de ampliar el proyecto en la Comunidad de Madrid. La iniciativa,
+
+00:12:19.340 --> 00:12:25.471
+respaldada por el Gobierno, la Generalitat y empresas como ACS, Santander y Telefónica, cuenta
+
+00:12:25.471 --> 00:12:31.280
+con una inversión de 719 millones de euros autorizada por el Consejo de Ministros. La
+
+00:12:31.280 --> 00:12:35.114
+decisión final dependerá de la validación de los socios y de la selección europea
+
+00:12:35.114 --> 00:12:37.344
+en el lote 2 del proceso.
+
+00:12:37.441 --> 00:12:39.216
+Python.
+
+00:12:39.313 --> 00:12:44.808
+Según Real Python: Integrar LLMs locales con Ollama y Python.
+
+00:12:44.905 --> 00:12:50.048
+Ollama permite ejecutar modelos de lenguaje grandes en la máquina local, reduciendo costos y
+
+00:12:50.048 --> 00:12:56.105
+mejorando la privacidad. El tutorial muestra cómo instalar la plataforma, descargar modelos y usar
+
+00:12:56.105 --> 00:13:02.486
+la librería Python para generar texto, conversar y llamar funciones. Con Ollama en ejecución,
+
+00:13:02.486 --> 00:13:07.034
+el código Python puede acceder a los modelos sin conexión, facilitando la creación de
+
+00:13:07.034 --> 00:13:09.240
+aplicaciones AI offline.
+
+00:13:09.338 --> 00:13:11.112
+Linux.
+
+00:13:11.209 --> 00:13:17.424
+Según MuyLinux: EndeavourOS Triton lanza KDE en Wayland y añade COSMIC y Sway.
+
+00:13:17.521 --> 00:13:22.831
+La nueva ISO de EndeavourOS Triton incorpora KDE Plasma sobre Wayland, mejorando el escalado
+
+00:13:22.831 --> 00:13:28.069
+en pantallas HiDPI y máquinas virtuales, aunque la distribución del teclado sigue sin cambiarse
+
+00:13:28.069 --> 00:13:34.531
+automáticamente. El instalador ahora ofrece COSMIC y Sway, sustituyendo a i3, y habilita el
+
+00:13:34.531 --> 00:13:40.352
+arranque automático con controladores NVIDIA para arquitecturas Turing y posteriores, mientras que los controladores
+
+00:13:40.352 --> 00:13:46.924
+libres Nouveau son la opción predeterminada. Se retiran i3, MATE y LXDE del instalador,
+
+00:13:46.924 --> 00:13:53.388
+y se elimina el driver Intel xf86‑video‑intel; se añaden Hardinfo2 y correcciones en particionado
+
+00:13:53.388 --> 00:13:55.632
+y detección de NVMe.
+
+00:13:55.730 --> 00:13:57.672
+Más tecnología.
+
+00:13:57.769 --> 00:14:04.680
+Según MuyComputer: NeuralScreen 3.0 lleva DLSS 5 al escritorio con 6x.
+
+00:14:04.777 --> 00:14:10.396
+El proyecto independiente NeuralScreen 3.0 combina el renderizado neuronal de DLSS 5
+
+00:14:10.396 --> 00:14:16.182
+con la generación de fotogramas múltiple de DLSS 4.5, alcanzando multiplicadores de
+
+00:14:16.182 --> 00:14:23.108
+hasta 6× en tarjetas RTX 50. La versión 3.0.3 reduce los artefactos visibles de
+
+00:14:23.108 --> 00:14:32.263
+10,6 % a 0,1 % y, en modo Lite Boost, eleva los FPS de 45,7 a 72,6 en un escritorio
+
+00:14:32.263 --> 00:14:39.418
+4K con una RTX 5070 Ti. La herramienta, gratuita y no oficial, funciona principalmente
+
+00:14:39.418 --> 00:14:46.200
+en RTX 50, con limitaciones de latencia, artefactos y compatibilidad de pantalla completa.
+
+00:14:46.297 --> 00:14:51.168
+Según Xataka: El norte español tiene la energía que la IA necesita.
+
+00:14:51.265 --> 00:14:55.039
+Un estudio de TESELA muestra que, aunque la mayor parte de la inversión en
+
+00:14:55.039 --> 00:14:59.813
+IA se concentra en Madrid y Aragón, esas regiones carecen de capacidad eléctrica libre
+
+00:14:59.813 --> 00:15:06.501
+suficiente para grandes centros de datos. Galicia y Asturias reúnen al menos 100 MW disponibles,
+
+00:15:06.501 --> 00:15:12.644
+clima templado y bajo estrés hídrico, condiciones ideales para alimentar instalaciones de IA. En
+
+00:15:12.644 --> 00:15:17.406
+Madrid ninguno de los 91 nudos analizados tiene margen, y en Aragón solo dos de
+
+00:15:17.406 --> 00:15:23.822
+54 ofrecen capacidad limitada. El mapa energético podría obligar a replantear la expansión de
+
+00:15:23.822 --> 00:15:26.112
+los polos de IA en el país.
+
+00:15:26.209 --> 00:15:28.992
+Análisis desde la Línea de Comando.
+
+00:15:29.089 --> 00:15:33.030
+Los datos de TESELA confirman que el norte de España tiene la infraestructura eléctrica
+
+00:15:33.030 --> 00:15:38.039
+que la IA necesita, mientras que la capital y Aragón están saturados. Para quien
+
+00:15:38.039 --> 00:15:43.087
+diseña un centro de datos, la regla sigue siendo la misma: sin 100 MW libres
+
+00:15:43.087 --> 00:15:46.825
+la expansión se vuelve un mito, y la falta de capacidad implica que la
+
+00:15:46.825 --> 00:15:52.789
+energía tendrá que comprarse a precios de mercado, erosionando márgenes. La ausencia de margen
+
+00:15:52.789 --> 00:15:56.813
+también es un riesgo de seguridad operativa: una sobrecarga o un corte en la
+
+00:15:56.813 --> 00:16:00.944
+red puede paralizar entrenamientos de modelos y abrir la puerta a ataques de denegación
+
+00:16:00.944 --> 00:16:05.230
+de servicio que, en un entorno de IA, pueden traducirse en pérdida de datos
+
+00:16:05.230 --> 00:16:11.194
+críticos o manipulación de resultados. En el tablero del poder, la paradoja es clara:
+
+00:16:11.194 --> 00:16:15.503
+las grandes tecnológicas invierten donde ya hay ecosistemas de fibra y capital, aunque la
+
+00:16:15.503 --> 00:16:19.753
+energía sea más cara, mientras que el norte, con su clima templado y bajo
+
+00:16:19.753 --> 00:16:25.884
+estrés hídrico, queda relegado a “potencial”. La pregunta que queda es: ¿seguirá el Estado
+
+00:16:25.884 --> 00:16:30.134
+impulsando la infraestructura eléctrica del norte o seguirá premiando la inercia de los hubs
+
+00:16:30.134 --> 00:16:36.288
+tradicionales, dejando que la geografía digital se consolide en un mapa de oportunidades desiguales?
+
+00:16:36.385 --> 00:16:39.984
+Y para practicar, la noticia del día en inglés.
+
+00:16:40.089 --> 00:16:44.952
+From Xataka: AI Training Conflict and Legal Issues.
+
+00:16:45.057 --> 00:16:49.293
+A tech company used the answers of another AI model to train its own
+
+00:16:49.293 --> 00:16:55.479
+system. This method is called distillation, where a smaller model learns from a larger
+
+00:16:55.479 --> 00:17:02.368
+one. The original AI provider complained and cut off access, causing the training project
+
+00:17:02.368 --> 00:17:10.272
+to stop. The dispute raised legal and geopolitical concerns about competition and data use.
+
+00:17:10.369 --> 00:17:15.486
+Eso fue Línea de Comando. Si te sirvió, seguinos en Spotify o en tu
+
+00:17:15.486 --> 00:17:21.558
+app de podcasts, dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana,
+
+00:17:21.558 --> 00:17:22.872
+más.

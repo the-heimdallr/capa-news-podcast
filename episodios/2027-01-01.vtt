@@ -1,0 +1,619 @@
+WEBVTT
+
+00:00:00.098 --> 00:00:07.023
+Hola, ¿qué tal? Esto es Línea de Comando: tecnología, ciberdefensa y poder. Hoy es
+
+00:00:07.023 --> 00:00:13.152
+viernes 1 de enero. Vienen 20 noticias y el análisis de las 3 que más pesan.
+
+00:00:13.249 --> 00:00:17.166
+Los resúmenes y el análisis están hechos con inteligencia artificial a partir de las
+
+00:00:17.166 --> 00:00:22.152
+noticias, con la mirada de Javier Velazquez. Las fuentes están en las notas del
+
+00:00:22.152 --> 00:00:23.664
+episodio.
+
+00:00:23.762 --> 00:00:26.088
+Inteligencia artificial.
+
+00:00:26.185 --> 00:00:30.816
+Según Xataka: China presenta borrador de ley integral para IA.
+
+00:00:30.913 --> 00:00:34.937
+China ha puesto sobre la mesa un proyecto de ley de 81 artículos dividido en
+
+00:00:34.937 --> 00:00:41.506
+seis capítulos que busca regular el desarrollo, control y cooperación internacional en inteligencia artificial.
+
+00:00:41.506 --> 00:00:45.530
+El texto combina estímulos a la innovación con mecanismos de evaluación de impacto y
+
+00:00:45.530 --> 00:00:52.613
+clasificación de riesgos, alineándose con enfoques europeos. Ya existen normas específicas sobre generación de
+
+00:00:52.613 --> 00:00:57.696
+contenidos y etiquetado, pero este borrador pretende crear un marco general y proyectar influencia
+
+00:00:57.696 --> 00:01:00.432
+en futuras normas internacionales.
+
+00:01:00.529 --> 00:01:03.312
+Análisis desde la Línea de Comando.
+
+00:01:03.409 --> 00:01:07.159
+China acaba de poner sobre la mesa su primer borrador de ley de IA:
+
+00:01:07.159 --> 00:01:12.635
+81 artículos repartidos en seis capítulos que pretenden, a la vez, impulsar la innovación y
+
+00:01:12.635 --> 00:01:18.121
+ponerle una soga al crecimiento descontrolado. El texto clasifica la IA por categorías y
+
+00:01:18.121 --> 00:01:23.288
+niveles, siguiendo la receta europea, y obliga a los sistemas “clave” a someterse a
+
+00:01:23.288 --> 00:01:28.645
+requisitos de seguridad más duros. Para los desarrolladores eso se traduce en una hoja
+
+00:01:28.645 --> 00:01:35.062
+de ruta de cumplimiento: auditorías, pruebas de riesgo y, probablemente, más documentación para demostrar
+
+00:01:35.062 --> 00:01:39.907
+que el algoritmo no viola los principios éticos que el propio borrador menciona. En
+
+00:01:39.907 --> 00:01:44.764
+el terreno de la seguridad, la norma introduce responsabilidad legal por incumplir obligaciones de
+
+00:01:44.764 --> 00:01:49.145
+protección, lo que implica que un fallo de modelo –por ejemplo, un sesgo que
+
+00:01:49.145 --> 00:01:55.859
+cause discriminación o una vulnerabilidad explotable– podría convertirse en una causa penal. La vigilancia
+
+00:01:55.859 --> 00:02:00.645
+estatal se vuelve un “mecanismo nacional de coordinación”, lo que sugiere que la inspección
+
+00:02:00.645 --> 00:02:06.335
+no será opcional sino una cadena de control continuo. Políticamente, el proyecto no solo
+
+00:02:06.335 --> 00:02:10.502
+busca domesticar la IA dentro de la frontera, sino también exportar un marco de
+
+00:02:10.502 --> 00:02:12.888
+reglas a nivel internacional.
+
+00:02:12.985 --> 00:02:18.144
+Según WWWhat's new: Premios literarios bajo sospecha de IA en Australia.
+
+00:02:18.241 --> 00:02:24.027
+Un escritor australiano, ganador de varios premios en 2026, ha sido acusado por revistas
+
+00:02:24.027 --> 00:02:29.977
+literarias de haber usado inteligencia artificial para crear sus relatos y poemas. Las publicaciones
+
+00:02:29.977 --> 00:02:34.096
+retiraron los textos tras pasar los escritos por detectores de IA, que los marcaron
+
+00:02:34.096 --> 00:02:39.905
+como artificiales, aunque admiten que sus pruebas son improvisadas y no científicas. El autor
+
+00:02:39.905 --> 00:02:45.834
+niega las acusaciones, atribuyéndolas a falsos positivos de herramientas como Grammarly, y reclama acoso
+
+00:02:45.834 --> 00:02:52.429
+en línea. La revista, sin reglas claras sobre IA, ahora exigirá declaraciones de originalidad
+
+00:02:52.429 --> 00:02:54.480
+a sus colaboradores.
+
+00:02:54.577 --> 00:03:00.264
+Según Hugging Face: Hugging Face lanza Agentic Resource Discovery y Banyan.
+
+00:03:00.361 --> 00:03:05.218
+Hugging Face presentó Agentic Resource Discovery 1.0, una herramienta que permite a
+
+00:03:05.218 --> 00:03:10.192
+los agentes de IA localizar y acceder a recursos de datos abiertos. Junto a
+
+00:03:10.192 --> 00:03:15.371
+ello, lanzó Banyan, una plataforma que facilita la conexión de esos agentes con fuentes
+
+00:03:15.371 --> 00:03:21.454
+de datos públicas y privadas. Ambas soluciones buscan simplificar la integración de información externa
+
+00:03:21.454 --> 00:03:26.097
+en flujos de trabajo automatizados, ampliando el alcance de los modelos de lenguaje sin
+
+00:03:26.097 --> 00:03:28.464
+requerir programación manual.
+
+00:03:28.561 --> 00:03:33.720
+Según Xataka: NSA exige migrar criptografía vulnerable ahora.
+
+00:03:33.817 --> 00:03:38.531
+La NSA y aliados exigen que se migren de inmediato los algoritmos DSA, ciertos
+
+00:03:38.531 --> 00:03:45.865
+grupos Diffie‑Hellman y curvas elípticas P‑256 y Ed25519 a soluciones poscuánticas o alternativas aprobadas
+
+00:03:45.865 --> 00:03:50.315
+por el NIST. La medida responde a hallazgos de IA que revelaron debilidades en
+
+00:03:50.315 --> 00:03:55.660
+la criptografía de clave pública, base de la identidad y la seguridad de internet.
+
+00:03:55.660 --> 00:04:00.934
+Los usuarios deben mantener sus sistemas actualizados; las empresas deben inventariar y priorizar la
+
+00:04:00.934 --> 00:04:03.912
+sustitución de los activos más críticos.
+
+00:04:04.009 --> 00:04:09.240
+Según WWWhat's new: Robot humanoide aprende a encestar una bola en 24h.
+
+00:04:09.337 --> 00:04:14.361
+Vesoma, startup de Múnich, afirma que su robot G1 de Unitree aprendió a balancear
+
+00:04:14.361 --> 00:04:18.730
+una bola atada a una cuerda y encestarla en un vaso sin demostraciones humanas,
+
+00:04:18.730 --> 00:04:25.347
+usando aprendizaje por refuerzo. En menos de 24 horas alcanzó 100 % de aciertos, y con
+
+00:04:25.347 --> 00:04:30.025
+un planificador redujo el entrenamiento a menos de 10 horas, logrando la tarea tanto de
+
+00:04:30.025 --> 00:04:35.442
+pie como caminando. La empresa también muestra otras habilidades aprendidas en robot real y
+
+00:04:35.442 --> 00:04:39.537
+en simulación, aunque no publica tasas de éxito en hardware para la tarea más
+
+00:04:39.537 --> 00:04:40.992
+compleja.
+
+00:04:41.089 --> 00:04:46.512
+Según Wired: Lo que los pacientes deben saber sobre los escribas médicos de IA.
+
+00:04:46.609 --> 00:04:51.288
+Los futuros consultorios incluirán sistemas de IA que registran y transcriben la conversación entre
+
+00:04:51.288 --> 00:04:57.142
+médico y paciente. La tecnología promete reducir la carga administrativa y mejorar la precisión
+
+00:04:57.142 --> 00:05:02.619
+del historial clínico, pero también plantea riesgos de privacidad, errores de interpretación y posibles
+
+00:05:02.619 --> 00:05:08.047
+sesgos en la captura de datos. Los pacientes tendrán derechos sobre el acceso, corrección
+
+00:05:08.047 --> 00:05:11.916
+y uso de sus datos, y deben exigir claridad sobre cómo se almacena y
+
+00:05:11.916 --> 00:05:15.384
+protege la información generada por estos sistemas.
+
+00:05:15.482 --> 00:05:17.352
+Ciberdefensa.
+
+00:05:17.449 --> 00:05:23.160
+Según Segu-Info: Colisiones simultáneas MD5 y SHA‑1 en segundos.
+
+00:05:23.257 --> 00:05:28.043
+El investigador Kevin P. Dyer logró generar dos PDFs diferentes que colisionan al mismo
+
+00:05:28.043 --> 00:05:33.293
+tiempo en los algoritmos MD5 y SHA‑1, usando menos de 20 s en 16 núcleos de
+
+00:05:33.293 --> 00:05:38.719
+un Xeon sin GPU. Partió de una colisión SHA‑1 conocida y aplicó una técnica
+
+00:05:38.719 --> 00:05:45.112
+de "Identical‑Suffix Collision" con SAT solver para alinear las diferencias de MD5. El método
+
+00:05:45.112 --> 00:05:52.148
+reduce la complejidad a una única colisión SHA‑1 y ~2³² operaciones de compresión MD5,
+
+00:05:52.148 --> 00:05:55.944
+y el código está disponible bajo licencia MIT en GitHub.
+
+00:05:56.041 --> 00:05:58.824
+Análisis desde la Línea de Comando.
+
+00:05:58.921 --> 00:06:03.552
+Kevin P. Dyer acaba de demostrar que no basta con “añadir SHA‑1 a MD5”
+
+00:06:03.552 --> 00:06:08.990
+para volver a estar seguros. En menos de veinte segundos, con 16 núcleos de un
+
+00:06:08.990 --> 00:06:16.204
+Xeon, logró dos PDFs diferentes que comparten idéntico hash tanto en MD5 (128 bits) como
+
+00:06:16.204 --> 00:06:22.609
+en SHA‑1 (160 bits). La clave no fue una GPU milagrosa, sino una colisión
+
+00:06:22.609 --> 00:06:27.907
+SHA‑1 ya conocida y una técnica de “Identical‑Suffix Collision” que cancela las diferencias que
+
+00:06:27.907 --> 00:06:35.145
+normalmente romperían la colisión de MD5. El truco usa criptoanálisis diferencial, tablas precalculadas y
+
+00:06:35.145 --> 00:06:40.002
+un SAT solver llamado Kissat, todo empaquetado en C++17 y disponible bajo MIT
+
+00:06:40.002 --> 00:06:46.490
+en GitHub. Para los desarrolladores que todavía ponen “MD5+SHA‑1” como defensa contra
+
+00:06:46.490 --> 00:06:51.562
+la manipulación, la lección es clara: la combinación no es una caja fuerte, es
+
+00:06:51.562 --> 00:06:56.216
+una puerta trasera que ahora se abre en segundos. Los sistemas que dependen de
+
+00:06:56.216 --> 00:07:02.240
+esas funciones –firmas de documentos, integridad de archivos, algunos protocolos legados– quedan expuestos a
+
+00:07:02.240 --> 00:07:08.883
+falsificaciones a medida, sin necesidad de hardware especializado. El Estado, que sigue usando hashes
+
+00:07:08.883 --> 00:07:13.419
+obsoletos en procesos de certificación y en la cadena de suministro de software, tiene
+
+00:07:13.419 --> 00:07:18.228
+que preguntar: ¿cuántas verificaciones siguen confiando en algoritmos rotos porque el presupuesto o la
+
+00:07:18.228 --> 00:07:24.347
+inercia los protege? Y, sobre todo, ¿cuántas políticas de seguridad siguen creyendo que “más
+
+00:07:24.347 --> 00:07:27.288
+capas” equivale a “más seguridad”?
+
+00:07:27.385 --> 00:07:32.520
+Según Infobae: Ciberataque deja inoperativos sistemas de Circle Health.
+
+00:07:32.617 --> 00:07:37.558
+El mayor grupo de hospitales privados del Reino Unido, Circle Health, detectó un ciberataque
+
+00:07:37.558 --> 00:07:43.496
+el 26 de diciembre y apagó parte de su infraestructura informática para contenerlo. Pacientes
+
+00:07:43.496 --> 00:07:48.293
+y médicos quedaron sin teléfono ni acceso remoto a agendas y historiales clínicos, aunque
+
+00:07:48.293 --> 00:07:53.543
+los hospitales siguen operativos. La banda Wasp se atribuyó el ataque y amenazó con
+
+00:07:53.543 --> 00:07:57.329
+publicar datos el 10 de enero, pero la autoría y el robo de información
+
+00:07:57.329 --> 00:08:03.889
+no están confirmados. Circle colabora con expertos y autoridades, incluida la ICO, y mantiene
+
+00:08:03.889 --> 00:08:08.016
+abiertas las citas, avisando a los pacientes de cambios.
+
+00:08:08.113 --> 00:08:15.360
+Según BleepingComputer: Exploit iOS “d0wnp0ur” roba cookies de sesión.
+
+00:08:15.457 --> 00:08:22.410
+Un kit de explotación llamado d0wnp0ur, dirigido a iOS 27, se está sirviendo desde
+
+00:08:22.410 --> 00:08:28.610
+sitios web comprometidos. El código busca vulnerabilidades en iPhones para extraer cookies de sesión
+
+00:08:28.610 --> 00:08:32.621
+y tomar el control de cuentas en línea. La amenaza se basa en la
+
+00:08:32.621 --> 00:08:36.990
+inyección de scripts que se ejecutan en el navegador del dispositivo, sin requerir que
+
+00:08:36.990 --> 00:08:42.407
+el usuario instale nada. Los atacantes pueden usar esas credenciales para acceder a servicios
+
+00:08:42.407 --> 00:08:44.928
+sin necesidad de contraseñas.
+
+00:08:45.025 --> 00:08:49.894
+Según The Hacker News: Pentesting autónomo con IA: la prueba de exploit supera el
+
+00:08:49.894 --> 00:08:52.320
+conteo de vulnerabilidades.
+
+00:08:52.417 --> 00:08:56.786
+Los laboratorios de IA de última generación están transformando la detección de fallas y
+
+00:08:56.786 --> 00:09:01.974
+el trabajo diario de los defensores. Ante la velocidad de actualizaciones de aplicaciones e
+
+00:09:01.974 --> 00:09:08.915
+infraestructuras, las pruebas de penetración tradicionales ya no alcanzan. Por eso, las organizaciones están
+
+00:09:08.915 --> 00:09:15.129
+incorporando pentesting autónomo impulsado por IA. La tendencia destaca que demostrar un exploit funcional
+
+00:09:15.129 --> 00:09:18.744
+vale más que simplemente enumerar vulnerabilidades.
+
+00:09:18.841 --> 00:09:24.384
+Según Dark Reading: Los sistemas Quote-to-Cash fallan en seguridad de IA agente.
+
+00:09:24.481 --> 00:09:29.064
+El artículo advierte que los entornos de facturación y gestión de ventas, conocidos como
+
+00:09:29.064 --> 00:09:33.672
+Quote-to-Cash, no son adecuados para entrenar o probar la seguridad de IA con capacidades
+
+00:09:33.672 --> 00:09:38.776
+de autonomía. Señala que la complejidad y la falta de controles específicos hacen que
+
+00:09:38.776 --> 00:09:44.622
+estos sistemas expongan vulnerabilidades que pueden ser explotadas por agentes de IA mal diseñados.
+
+00:09:44.622 --> 00:09:49.538
+Recomienda replantear la arquitectura y aplicar medidas de defensa específicas antes de confiar en
+
+00:09:49.538 --> 00:09:52.200
+estos entornos para pruebas de IA.
+
+00:09:52.297 --> 00:09:58.128
+Según CISA: CISA incorpora nueva vulnerabilidad explotada al catálogo KEV.
+
+00:09:58.225 --> 00:10:03.499
+CISA añadió una vulnerabilidad con evidencia de explotación activa a su catálogo Known Exploited
+
+00:10:03.499 --> 00:10:11.080
+Vulnerabilities (KEV). La Directiva Operativa Vinculante 26-04 obliga a las agencias federales civiles a
+
+00:10:11.080 --> 00:10:16.270
+priorizar la corrección rápida de vulnerabilidades de alto riesgo listadas en el catálogo, especialmente
+
+00:10:16.270 --> 00:10:21.699
+en activos expuestos que permiten control total tras la explotación. La norma también exige
+
+00:10:21.699 --> 00:10:27.449
+verificar compromisos previos a la aplicación de parches. CISA invita a otras organizaciones a
+
+00:10:27.449 --> 00:10:32.330
+seguir este enfoque basado en riesgo y a proponer nuevas vulnerabilidades mediante su formulario
+
+00:10:32.330 --> 00:10:33.960
+de nominación.
+
+00:10:34.057 --> 00:10:39.984
+Según Infobae: Deepfakes y voces clonadas: riesgos en los mensajes de Año Nuevo.
+
+00:10:40.081 --> 00:10:44.153
+En las fiestas de Año Nuevo aumentan los intercambios por WhatsApp, lo que permite
+
+00:10:44.153 --> 00:10:49.793
+a ciberdelincuentes difundir audios con voces clonadas y videos manipulados por IA. Con muestras
+
+00:10:49.793 --> 00:10:54.341
+breves de audio extraídas de redes, pueden imitar a familiares para solicitar dinero o
+
+00:10:54.341 --> 00:11:00.710
+datos. Se recomienda verificar el contexto, desconfiar de urgencias y confirmar por otro canal,
+
+00:11:00.710 --> 00:11:06.829
+evitando usar números o enlaces del mensaje sospechoso. Los deepfakes pueden presentar irregularidades en
+
+00:11:06.829 --> 00:11:11.976
+labios, parpadeos y sombras, aunque a veces son difíciles de detectar.
+
+00:11:12.073 --> 00:11:17.976
+Según BleepingComputer: Virginia declara emergencia por ciberataques impulsados por IA.
+
+00:11:18.073 --> 00:11:23.526
+La gobernadora de Virginia, Abigail Spanberger, anunció el jueves un estado de emergencia ante
+
+00:11:23.526 --> 00:11:30.380
+el aumento de amenazas cibernéticas. Los ataques, dirigidos a agencias estatales, utilizan herramientas de
+
+00:11:30.380 --> 00:11:36.571
+inteligencia artificial para automatizar y escalar sus acciones. La medida busca habilitar recursos y
+
+00:11:36.571 --> 00:11:40.845
+coordinación para responder a la ola de incidentes que afecta la infraestructura pública del
+
+00:11:40.845 --> 00:11:42.216
+estado.
+
+00:11:42.313 --> 00:11:47.712
+Según The Record: La Federación española de fútbol sufre ataque cibernético.
+
+00:11:47.809 --> 00:11:52.404
+La Federación española de fútbol informó que su plataforma digital para registrar jugadores y
+
+00:11:52.404 --> 00:11:57.759
+emitir licencias fue vulnerada por un ciberataque. El incidente coincidió con la apertura de
+
+00:11:57.759 --> 00:12:02.069
+la ventana de fichajes de invierno, generando incertidumbre en los procesos de alta y
+
+00:12:02.069 --> 00:12:06.902
+baja de futbolistas. No se detallaron los daños ni el alcance del acceso no
+
+00:12:06.902 --> 00:12:12.336
+autorizado, y la entidad está trabajando para restablecer la operatividad del sistema.
+
+00:12:12.433 --> 00:12:14.544
+Poder y tecnología.
+
+00:12:14.641 --> 00:12:21.408
+Según Infobae: Sobornos y secadores: chips de Nvidia a China por $2.500 M.
+
+00:12:21.505 --> 00:12:26.338
+Una demanda de accionistas contra Super Micro alega que empleados recibieron sobornos en efectivo
+
+00:12:26.338 --> 00:12:30.350
+para aprobar inspecciones y permitir que servidores con chips de IA de Nvidia fueran
+
+00:12:30.350 --> 00:12:35.122
+desviados a China. El esquema incluía reempaquetado en Taiwán o Japón y el uso
+
+00:12:35.122 --> 00:12:40.479
+de secadores de pelo para cambiar etiquetas. Tres ejecutivos de Super Micro enfrentan cargos
+
+00:12:40.479 --> 00:12:44.979
+federales por violar la Ley de Reforma de Controles de Exportación, con posible pena
+
+00:12:44.979 --> 00:12:51.192
+de hasta 20 años. La empresa niega que China supere el 1 % de sus ventas.
+
+00:12:51.289 --> 00:12:56.904
+Según El País: Baterías de móviles: eficiencia vs consumo creciente.
+
+00:12:57.001 --> 00:13:01.192
+Los procesadores y pantallas de los smartphones son cada vez más eficientes, pero la
+
+00:13:01.192 --> 00:13:06.868
+autonomía no mejora. La razón es que el software y las aplicaciones añaden funcionalidades
+
+00:13:06.868 --> 00:13:14.427
+que demandan más energía, como IA, sincronización constante y notificaciones. Además, los usuarios tienden
+
+00:13:14.427 --> 00:13:19.784
+a usar más el dispositivo, aprovechando esas nuevas capacidades, lo que anula las ganancias
+
+00:13:19.784 --> 00:13:24.142
+de eficiencia. El resultado es la necesidad de cargar el móvil a diario a
+
+00:13:24.142 --> 00:13:26.688
+pesar de los avances técnicos.
+
+00:13:26.785 --> 00:13:32.016
+Según elDiario.es: Google sufre intrusión en entorno de pruebas de IA.
+
+00:13:32.113 --> 00:13:35.899
+Google informó que un atacante accedió a un entorno aislado de pruebas en la
+
+00:13:35.899 --> 00:13:40.399
+nube los días 24 y 25 de diciembre, robando el código de los modelos
+
+00:13:40.399 --> 00:13:46.885
+Gemini 4 Hydrogen y Gemini 4 Carbon. La brecha se originó por credenciales comprometidas de
+
+00:13:46.885 --> 00:13:51.873
+un empleado. La compañía asegura que no hubo manipulación de los modelos ni acceso
+
+00:13:51.873 --> 00:13:57.611
+a datos de clientes, y que los servicios continúan operando normalmente. Está colaborando con
+
+00:13:57.611 --> 00:14:00.840
+autoridades para identificar al responsable.
+
+00:14:00.938 --> 00:14:02.880
+Más tecnología.
+
+00:14:02.977 --> 00:14:08.640
+Según Infobae: IA: Auditores externos bajo el Acuerdo de la Casa Blanca.
+
+00:14:08.737 --> 00:14:15.416
+OpenAI, Meta, Anthropic, Google, Nvidia y otras compañías de IA han contratado firmas independientes
+
+00:14:15.416 --> 00:14:19.940
+para auditar la seguridad de sus modelos, cumpliendo con el acuerdo voluntario impulsado por
+
+00:14:19.940 --> 00:14:27.044
+la Casa Blanca. El pacto, firmado en 2026, exige cuatro capas de supervisión, incluida
+
+00:14:27.044 --> 00:14:31.247
+la creación de equipos internos y comités de directorio, pero no tiene fuerza de
+
+00:14:31.247 --> 00:14:36.723
+ley ni sanciones. Hasta ahora no se reveló qué auditorías fueron seleccionadas y Amazon
+
+00:14:36.723 --> 00:14:39.360
+y Microsoft se sumaron después.
+
+00:14:39.457 --> 00:14:42.240
+Análisis desde la Línea de Comando.
+
+00:14:42.337 --> 00:14:45.635
+Los gigantes de IA ahora pagan a terceros para que les den una segunda
+
+00:14:45.635 --> 00:14:49.540
+mirada a sus modelos, una jugada que suena más a “cumplir con la lista
+
+00:14:49.540 --> 00:14:54.585
+de la Casa Blanca” que a una convicción de seguridad. La auditoría externa rompe
+
+00:14:54.585 --> 00:14:58.323
+con la costumbre de confiar en los propios laboratorios, pero el truco está en
+
+00:14:58.323 --> 00:15:02.061
+quién las contrata y quién las aprueba: la misma industria elige las firmas y
+
+00:15:02.061 --> 00:15:07.954
+define los criterios, mientras el acuerdo no lleva sanciones ni obliga a publicar resultados.
+
+00:15:07.954 --> 00:15:12.192
+Para los ingenieros, el mensaje es claro: el código ya no será la única
+
+00:15:12.192 --> 00:15:16.216
+puerta de entrada; la documentación y los procesos tendrán que pasar el filtro de
+
+00:15:16.216 --> 00:15:20.454
+un auditor que, en teoría, no está bajo presión de lanzar productos antes que
+
+00:15:20.454 --> 00:15:26.406
+la competencia. En la práctica, la amenaza sigue siendo la misma: vulnerabilidades que no
+
+00:15:26.406 --> 00:15:30.609
+aparecen en los informes internos pueden quedar sin resolver, y sin una regla de
+
+00:15:30.609 --> 00:15:36.763
+juego obligatoria, la “seguridad” sigue siendo un parche de marketing. ¿Qué tan lejos estamos
+
+00:15:36.763 --> 00:15:41.016
+de una supervisión que no dependa del buen humor de los propios CEOs?
+
+00:15:41.113 --> 00:15:45.912
+Según Infobae: Google lanza asistente familiar IA llamado CC.
+
+00:15:46.009 --> 00:15:51.176
+Google desarrolló CC, un agente de IA que centraliza correos, calendarios y tareas de
+
+00:15:51.176 --> 00:15:56.221
+hasta seis miembros de una familia. Parte de Gemini, el prototipo surgió de la
+
+00:15:56.221 --> 00:16:00.673
+necesidad personal de un empleado y se expandió dentro de Google Labs, llegando al
+
+00:16:00.673 --> 00:16:08.792
+público en diciembre de 2025 como "Daily Brief". El sistema organiza eventos, completa formularios, genera listas
+
+00:16:08.792 --> 00:16:14.448
+de compras y menús, y aprende de las interacciones familiares para mejorar sus respuestas.
+
+00:16:14.545 --> 00:16:18.144
+Y para practicar, la noticia del día en inglés.
+
+00:16:18.249 --> 00:16:23.160
+From Xataka: Urgent Update Needed for Internet Encryption.
+
+00:16:23.265 --> 00:16:29.673
+A security agency announced that some internet encryption methods are now weak. They ask
+
+00:16:29.673 --> 00:16:35.979
+for a fast move to new quantum‑resistant encryption. The most critical old methods include
+
+00:16:35.979 --> 00:16:43.826
+a digital signature system, old key‑exchange settings, and certain elliptic‑curve techniques. Users should keep
+
+00:16:43.826 --> 00:16:49.660
+all software and devices updated. Companies need to check where these old methods are
+
+00:16:49.660 --> 00:16:52.872
+used and plan to replace them soon.
+
+00:16:52.969 --> 00:16:58.086
+Eso fue Línea de Comando. Si te sirvió, seguinos en Spotify o en tu
+
+00:16:58.086 --> 00:17:04.158
+app de podcasts, dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana,
+
+00:17:04.158 --> 00:17:05.472
+más.

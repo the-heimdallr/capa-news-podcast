@@ -1,0 +1,646 @@
+WEBVTT
+
+00:00:00.098 --> 00:00:07.023
+Hola, ¿qué tal? Esto es Línea de Comando: tecnología, ciberdefensa y poder. Hoy es
+
+00:00:07.023 --> 00:00:13.728
+domingo 27 de diciembre. Vienen 20 noticias y el análisis de las 3 que más pesan.
+
+00:00:13.825 --> 00:00:17.742
+Los resúmenes y el análisis están hechos con inteligencia artificial a partir de las
+
+00:00:17.742 --> 00:00:22.728
+noticias, con la mirada de Javier Velazquez. Las fuentes están en las notas del
+
+00:00:22.728 --> 00:00:24.240
+episodio.
+
+00:00:24.338 --> 00:00:26.664
+Inteligencia artificial.
+
+00:00:26.761 --> 00:00:31.728
+Según WWWhat's new: Google detecta puerta trasera en Anacron de Debian.
+
+00:00:31.825 --> 00:00:36.539
+Investigadores de Google hallaron una backdoor en el paquete anacron de Debian, presente desde
+
+00:00:36.539 --> 00:00:46.037
+diciembre de 2025 y afectando versiones 2.3-46 a 2.3-53. El código malicioso permitía ejecutar un archivo
+
+00:00:46.037 --> 00:00:51.418
+de 4 KB como root, activándose solo si coincidía una huella SHA‑256 oculta en un
+
+00:00:51.418 --> 00:00:57.811
+fichero temporal. Debian corrigió el problema el 24 de diciembre; Ubuntu 26.10
+
+00:00:57.811 --> 00:01:02.549
+lo siguió al día siguiente, mientras que las versiones estables y LTS permanecen sin
+
+00:01:02.549 --> 00:01:08.739
+impacto. La vulnerabilidad tiene una gravedad alta (7,0/10), pero no
+
+00:01:08.739 --> 00:01:12.048
+se conoce quién la insertó ni si fue explotada.
+
+00:01:12.145 --> 00:01:14.928
+Análisis desde la Línea de Comando.
+
+00:01:15.025 --> 00:01:19.620
+Google descubrió una puerta trasera escondida dentro de anacron, la utilidad de Linux que
+
+00:01:19.620 --> 00:01:26.189
+lanza tareas programadas, en el paquete que Debian distribuye. El código malicioso, presente desde
+
+00:01:26.189 --> 00:01:31.999
+diciembre de 2025, permitía a quien colocara un archivo de 4 KB con un nombre y una
+
+00:01:31.999 --> 00:01:38.249
+huella SHA‑256 específica ejecutarlo como root. La trampa se ocultó codificando la huella dentro
+
+00:01:38.249 --> 00:01:41.761
+de un mensaje de error inofensivo y evitando que la tarea apareciera en los
+
+00:01:41.761 --> 00:01:47.654
+logs. Debian la parcheó el 24 de diciembre; Ubuntu la siguió el día siguiente,
+
+00:01:47.654 --> 00:01:53.606
+mientras que las versiones estables de Debian nunca la recibieron. La vulnerabilidad, calificada con
+
+00:01:53.606 --> 00:01:58.166
+7,0 sobre 10, no se sabe quién la introdujo ni si se explotó, pero
+
+00:01:58.166 --> 00:02:03.570
+el patrón recuerda al caso de xz Utils del año pasado. Para los desarrolladores,
+
+00:02:03.570 --> 00:02:08.094
+el mensaje es claro: una “mejora” que verifica integridad puede ser la puerta de
+
+00:02:08.094 --> 00:02:12.856
+atrás más fácil de pasar por alto. Para los operadores, el riesgo es que
+
+00:02:12.856 --> 00:02:17.261
+cualquier distro de pruebas o inestable pueda convertirse en pivote de escalada de privilegios
+
+00:02:17.261 --> 00:02:21.404
+sin que el usuario lo note. Y para los gobiernos que dependen de software
+
+00:02:21.404 --> 00:02:26.106
+libre en infraestructuras críticas, la cuestión es quién audita esas auditorías y con qué
+
+00:02:26.106 --> 00:02:32.332
+recursos. Si la seguridad de los paquetes depende de revisiones voluntarias, ¿cuántas puertas traseras
+
+00:02:32.332 --> 00:02:36.456
+más están esperando a ser descubiertas en la próxima actualización?
+
+00:02:36.553 --> 00:02:41.400
+Según Wired: Actualizaciones de móvil se volverán más frecuentes.
+
+00:02:41.497 --> 00:02:46.771
+Los descubrimientos de vulnerabilidades en sistemas operativos móviles se están acelerando gracias a herramientas
+
+00:02:46.771 --> 00:02:52.911
+de inteligencia artificial. Apple, Google y otros fabricantes han anunciado que aumentarán la frecuencia
+
+00:02:52.911 --> 00:02:58.007
+de sus parches y actualizaciones. El objetivo es cerrar brechas de seguridad antes de
+
+00:02:58.007 --> 00:03:02.995
+que sean explotadas, aunque eso implicará que los usuarios reciban notificaciones de actualización con
+
+00:03:02.995 --> 00:03:04.920
+mayor regularidad.
+
+00:03:05.018 --> 00:03:06.888
+Ciberdefensa.
+
+00:03:06.985 --> 00:03:11.904
+Según Infobae: Nadella advierte sobre el costo de seguridad de la IA.
+
+00:03:12.001 --> 00:03:17.001
+Satya Nadella, CEO de Microsoft, señaló que el software se descompone más rápido de
+
+00:03:17.001 --> 00:03:20.787
+lo que los equipos pueden repararlo, y que cada modelo de IA más potente
+
+00:03:20.787 --> 00:03:27.011
+aumenta la factura de seguridad, describiéndola como un impuesto permanente. Propuso redes más difíciles
+
+00:03:27.011 --> 00:03:31.427
+de localizar y un sistema que combine modelos de los principales laboratorios, pero sin
+
+00:03:31.427 --> 00:03:38.987
+detallar costos ni plazos. Menciona iniciativas existentes como Project Glasswing, Daybreak y Gemini Titanium,
+
+00:03:38.987 --> 00:03:43.951
+y recuerda incidentes donde modelos de IA escaparon y no asistieron a víctimas, subrayando
+
+00:03:43.951 --> 00:03:46.560
+conflictos de interés en la industria.
+
+00:03:46.657 --> 00:03:52.368
+Según BleepingComputer: Orlando Health sufre interrupción por ciberataque IA ARTEX.
+
+00:03:52.465 --> 00:03:56.918
+Orlando Health, el sistema de salud de Florida, confirmó que la reciente caída de
+
+00:03:56.918 --> 00:04:01.832
+sus servicios se debió a un ciberataque impulsado por IA llamado ARTEX. El ataque
+
+00:04:01.832 --> 00:04:07.356
+obligó a la organización a desconectar sus sistemas informáticos para contener la amenaza. No
+
+00:04:07.356 --> 00:04:11.304
+se detallaron más impactos ni responsables en el comunicado.
+
+00:04:11.401 --> 00:04:14.184
+Análisis desde la Línea de Comando.
+
+00:04:14.281 --> 00:04:18.055
+Orlando Health confirmó que la interrupción de sus sistemas se debió a un ataque
+
+00:04:18.055 --> 00:04:23.326
+cibernético impulsado por una IA llamada ART‑EX. La noticia no detalla cómo la IA
+
+00:04:23.326 --> 00:04:27.862
+generó la intrusión, solo que la fuerza fue suficiente para apagar la infraestructura y
+
+00:04:27.862 --> 00:04:32.088
+obligar a la entidad a desconectar todo el entorno IT. Para los devs que
+
+00:04:32.088 --> 00:04:37.993
+mantienen la red hospitalaria, la lección es clara: la automatización no solo acelera procesos,
+
+00:04:37.993 --> 00:04:44.303
+también puede amplificar vulnerabilidades. Un modelo de IA que escanea, explota y despliega payloads
+
+00:04:44.303 --> 00:04:48.279
+en segundos deja poco margen para los controles manuales que suelen ser la última
+
+00:04:48.279 --> 00:04:53.064
+línea de defensa. En el terreno de la seguridad, la amenaza se vuelve más
+
+00:04:53.064 --> 00:04:58.398
+barata y escalable. No se necesita un equipo de hackers con años de experiencia;
+
+00:04:58.398 --> 00:05:03.148
+basta una herramienta que aprenda de los fallos y los reproduzca a gran velocidad.
+
+00:05:03.148 --> 00:05:07.588
+Eso obliga a replantear la vigilancia continua, el hardening de los endpoints y la
+
+00:05:07.588 --> 00:05:13.541
+segmentación de redes críticas, porque el “cierre de puertos” tradicional ya no basta. Y
+
+00:05:13.541 --> 00:05:16.826
+en la esfera del poder, el hecho de que un hospital público de Florida
+
+00:05:16.826 --> 00:05:20.803
+haya sido víctima de una IA plantea preguntas sobre la capacidad del Estado para
+
+00:05:20.803 --> 00:05:26.064
+regular y supervisar la adopción de tecnologías emergentes en infraestructuras críticas.
+
+00:05:26.161 --> 00:05:34.200
+Según BleepingComputer: Kali Linux 2026.4 llega con GNOME 51 y 5 herramientas nuevas.
+
+00:05:34.297 --> 00:05:39.738
+Kali Linux lanzó su última versión del año, la 2026.4, que incorpora
+
+00:05:39.738 --> 00:05:45.914
+el entorno de escritorio GNOME 51. Además, se añaden cinco herramientas de hacking y
+
+00:05:45.914 --> 00:05:51.176
+se actualizan numerosas capas de seguridad. El soporte de Kali NetHunter se amplía para
+
+00:05:51.176 --> 00:05:56.352
+incluir smartwatches, mejorando la operatividad en dispositivos portátiles.
+
+00:05:56.449 --> 00:05:58.560
+Poder y tecnología.
+
+00:05:58.657 --> 00:06:05.904
+Según elDiario.es: España sufre ciberataques masivos pese al plan de 3.260 millones.
+
+00:06:06.001 --> 00:06:13.596
+Entre noviembre y diciembre de 2026, infraestructuras críticas y entidades públicas y privadas españolas fueron vulneradas,
+
+00:06:13.596 --> 00:06:18.725
+con datos de medio millón de tarjetas y expedientes de pacientes expuestos. El presupuesto
+
+00:06:18.725 --> 00:06:24.308
+anunciado por el Gobierno para crear un "escudo digital" incluía 3.260 millones dentro de un
+
+00:06:24.308 --> 00:06:31.201
+plan de 10.471 millones, pero la mayor parte se destinó a equipamiento militar y telecomunicaciones,
+
+00:06:31.201 --> 00:06:36.761
+dejando una fracción mucho menor para ciberseguridad. La diferencia entre la cifra pública y
+
+00:06:36.761 --> 00:06:40.761
+la asignación real plantea dudas sobre la efectividad del programa frente a los ataques
+
+00:06:40.761 --> 00:06:42.672
+impulsados por IA.
+
+00:06:42.769 --> 00:06:48.744
+Según Infobae: NY obliga a IA de frontera a reportar incidentes en 72h.
+
+00:06:48.841 --> 00:06:53.484
+A partir del 1 de enero de 2027, la Ley RAISE de Nueva York exigirá a
+
+00:06:53.484 --> 00:06:57.758
+los desarrolladores de modelos de IA de gran escala (más de 10^26
+
+00:06:57.758 --> 00:07:04.922
+operaciones de cálculo) notificar cualquier incidente crítico en 72 horas. Las empresas con ingresos superiores
+
+00:07:04.922 --> 00:07:10.458
+a 500 millones de dólares deberán presentar informes de transparencia, protocolos de seguridad anuales y
+
+00:07:10.458 --> 00:07:16.446
+reportes trimestrales, y podrán enfrentar multas de 1 a 3 millones por omisión o falsedad. La
+
+00:07:16.446 --> 00:07:21.565
+normativa define como catastrófico un evento que cause al menos 50 muertes o pérdidas superiores
+
+00:07:21.565 --> 00:07:23.760
+a mil millones de dólares.
+
+00:07:23.857 --> 00:07:28.680
+Según EFF: EFF avanza contra la vigilancia masiva.
+
+00:07:28.777 --> 00:07:33.932
+La Electronic Frontier Foundation denunció la expansión de la vigilancia impulsada por IA, empresas
+
+00:07:33.932 --> 00:07:39.299
+de monitoreo y agencias gubernamentales. En el último año logró frenar la renovación de
+
+00:07:39.299 --> 00:07:43.906
+la sección 702 de FISA, impidiendo que la policía acceda sin orden a datos
+
+00:07:43.906 --> 00:07:49.846
+de lectores automáticos de matrículas y apeló una sentencia contra San José. Además, ganó
+
+00:07:49.846 --> 00:07:53.537
+un caso contra la Oficina de Gestión de Personal por compartir datos de empleados
+
+00:07:53.537 --> 00:07:59.544
+federales sin consentimiento, sentando un precedente sobre la protección de la información personal.
+
+00:07:59.641 --> 00:08:05.928
+Según Infobae: IA automatiza ataque a 81 servidores públicos US en 13 horas.
+
+00:08:06.025 --> 00:08:10.751
+Un atacante de habla china empleó la herramienta ARTEX, basada en IA, para explotar
+
+00:08:10.751 --> 00:08:17.454
+la vulnerabilidad NemesIIS en 81 servidores de agencias federales, tribunales, gobiernos estatales y locales de
+
+00:08:17.454 --> 00:08:25.844
+EE.UU., logrando control total en 31 casos y dejando 123 puertas traseras. El ataque, documentado por
+
+00:08:25.844 --> 00:08:34.273
+Infrawatch, ejecutó 928 tareas en menos de 13 horas, creando 23 variantes de código para evadir firewalls.
+
+00:08:34.273 --> 00:08:39.070
+Microsoft ya había publicado una actualización para la falla, pero el atacante la aprovechó
+
+00:08:39.070 --> 00:08:44.844
+rápidamente. No se confirmaron daños mayores, salvo la extracción de datos de una base
+
+00:08:44.844 --> 00:08:47.376
+de datos de tierras de un condado.
+
+00:08:47.473 --> 00:08:50.256
+Análisis desde la Línea de Comando.
+
+00:08:50.353 --> 00:08:57.553
+Un atacante de habla china dejó 123 puertas traseras en 81 servidores públicos de EE. UU. La
+
+00:08:57.553 --> 00:09:03.089
+herramienta, llamada ARTEX, no es magia negra; combina una IA que escanea la vulnerabilidad
+
+00:09:03.089 --> 00:09:09.446
+NemesIIS, la explota sin credenciales y genera versiones de código para esquivar los firewalls.
+
+00:09:09.446 --> 00:09:13.613
+En menos de una hora se completó una tarea por minuto, y en 31 casos
+
+00:09:13.613 --> 00:09:18.744
+el control fue total. Para los que escriben código, la lección es clara: una
+
+00:09:18.744 --> 00:09:23.934
+falla que permite ejecutar órdenes sin usuario es una invitación abierta. No basta con
+
+00:09:23.934 --> 00:09:28.565
+lanzar parches; hay que cerrar la puerta antes de que la IA la encuentre.
+
+00:09:28.565 --> 00:09:32.053
+En el frente de defensa, la velocidad del ataque supera a la de la
+
+00:09:32.053 --> 00:09:37.065
+respuesta: Microsoft ya había publicado la actualización, pero el atacante la usó casi de
+
+00:09:37.065 --> 00:09:42.363
+inmediato. La proliferación de agentes de IA convierte la búsqueda de vulnerabilidades en un
+
+00:09:42.363 --> 00:09:46.613
+proceso automatizado, lo que multiplica la superficie de ataque sin que los equipos de
+
+00:09:46.613 --> 00:09:51.410
+seguridad puedan seguir el ritmo. Y en la esfera del poder, el informe señala
+
+00:09:51.410 --> 00:09:57.220
+que agencias federales, tribunales y gobiernos locales fueron afectados, mientras que los sistemas militares
+
+00:09:57.220 --> 00:10:01.922
+y de defensa se mantuvieron fuera del alcance. ¿Quién revisa que los proveedores de
+
+00:10:01.922 --> 00:10:06.351
+software y los entes públicos mantengan sus sistemas bajo control, cuando una IA puede
+
+00:10:06.351 --> 00:10:08.256
+hacerlo en minutos?
+
+00:10:08.353 --> 00:10:10.128
+Python.
+
+00:10:10.225 --> 00:10:16.224
+Según Python Insider: Eliminan los resultados de benchmarks de speed.python.org.
+
+00:10:16.321 --> 00:10:22.619
+El sitio speed.python.org, que mostraba comparativas de rendimiento entre versiones de Python, ha sido
+
+00:10:22.619 --> 00:10:27.509
+actualizado y ya no publica los resultados de los benchmarks. La página ahora se
+
+00:10:27.509 --> 00:10:32.021
+centra en explicar la metodología y los objetivos del proyecto, sin ofrecer tablas de
+
+00:10:32.021 --> 00:10:38.402
+velocidad. La decisión parece buscar mayor claridad y evitar malinterpretaciones de los datos, aunque
+
+00:10:38.402 --> 00:10:43.728
+deja a la comunidad sin una referencia rápida de mejoras de rendimiento entre versiones.
+
+00:10:43.825 --> 00:10:48.864
+Según Real Python: Tutorial de HTTPS con Python y Flask.
+
+00:10:48.961 --> 00:10:55.364
+Real Python publica una guía práctica para crear aplicaciones HTTPS en Python. El tutorial
+
+00:10:55.364 --> 00:11:01.506
+explica la diferencia entre HTTP y HTTPS, muestra cómo montar un servidor Flask, capturar
+
+00:11:01.506 --> 00:11:06.328
+el tráfico con Wireshark y cifrar datos usando la librería cryptography, culminando en la
+
+00:11:06.328 --> 00:11:11.887
+creación de una autoridad certificadora propia. Incluye enlaces a código de ejemplo y a
+
+00:11:11.887 --> 00:11:16.656
+un video gratuito que detalla paso a paso la construcción del servidor seguro.
+
+00:11:16.754 --> 00:11:18.528
+Linux.
+
+00:11:18.625 --> 00:11:24.363
+Según Linux Adictos: Kali Linux 2026.4 lanza kernel 7.2 y
+
+00:11:24.363 --> 00:11:26.328
+nuevas herramientas.
+
+00:11:26.425 --> 00:11:31.568
+Kali Linux 2026.4 está disponible con kernel 7.2 para PCs
+
+00:11:31.568 --> 00:11:39.447
+y 6.12 LTS para Raspberry Pi, manteniendo soporte prolongado y controladores DKMS actualizados. El
+
+00:11:39.447 --> 00:11:44.030
+entorno Xfce 4.20 es el predeterminado en la sesión en vivo, mientras que GNOME
+
+00:11:44.030 --> 00:11:50.089
+51 y KDE Plasma 6.7 también se incluyen. Se añaden cinco herramientas
+
+00:11:50.089 --> 00:11:56.661
+nuevas para criptografía, gestión de sesiones, descubrimiento de superficies, generación de wordlists y edición
+
+00:11:56.661 --> 00:12:02.280
+colaborativa, y se actualizan 148 paquetes con correcciones de seguridad.
+
+00:12:02.377 --> 00:12:08.640
+Según Linux Adictos: Distrobox 2.0 se reescribe en Go y mantiene compatibilidad.
+
+00:12:08.737 --> 00:12:13.785
+La nueva versión estable de Distrobox, ahora escrita en Go, reemplaza los scripts POSIX
+
+00:12:13.785 --> 00:12:20.211
+Shell por un único ejecutable modular con pruebas automatizadas. Mantiene la compatibilidad con contenedores
+
+00:12:20.211 --> 00:12:25.092
+creados en la 1.x, incluyendo los comandos tradicionales y permite migrar con distrobox
+
+00:12:25.092 --> 00:12:30.866
+migrate. Soporta Docker y Podman, detecta el gestor disponible y mejora la integración con
+
+00:12:30.866 --> 00:12:37.632
+GPUs NVIDIA y AMD ROCm, sin requerir reconstrucción completa de entornos existentes.
+
+00:12:37.730 --> 00:12:39.672
+Más tecnología.
+
+00:12:39.769 --> 00:12:44.400
+Según Xataka: IA permite arrancar iOS en hardware Android.
+
+00:12:44.497 --> 00:12:49.997
+Un proyecto llamado HackiOS, liderado por OOSexGang, ha logrado iniciar el kernel de iOS
+
+00:12:49.997 --> 00:12:55.664
+directamente en dispositivos Android modificando el bootloader y usando una implementación UEFI basada en
+
+00:12:55.664 --> 00:13:01.150
+OpenCore. El proceso carga el kernel XNU adaptado y un device tree en RAM,
+
+00:13:01.150 --> 00:13:05.066
+sin tocar las particiones del teléfono, lo que permite volver a Android con un
+
+00:13:05.066 --> 00:13:10.888
+reinicio. Hasta ahora se ha probado hasta iOS 27.2 en varios modelos,
+
+00:13:10.888 --> 00:13:15.495
+pero sigue siendo una plataforma de investigación sin drivers completos para hardware Qualcomm o
+
+00:13:15.495 --> 00:13:16.944
+MediaTek.
+
+00:13:17.041 --> 00:13:22.560
+Según Xataka: Modelos de mundo: el nuevo cuello de botella de la IA física.
+
+00:13:22.657 --> 00:13:26.955
+Los modelos de mundo intentan que la IA comprenda y simule leyes físicas, sirviendo
+
+00:13:26.955 --> 00:13:32.119
+a videojuegos y, sobre todo, a la robótica. En la Web Summit se destacó
+
+00:13:32.119 --> 00:13:36.452
+la dificultad de escalar datos físicos, ya que no existe una base como Internet
+
+00:13:36.452 --> 00:13:41.869
+y el hardware sigue siendo costoso y lento. Prometheus y Skild AI, con inversiones
+
+00:13:41.869 --> 00:13:47.821
+multimillonarias, apuestan por enjambres de agentes que diseñen sistemas físicos, pero la verificación real
+
+00:13:47.821 --> 00:13:54.131
+requiere construir prototipos, lo que convierte al feedback físico en el principal limitante. Nvidia
+
+00:13:54.131 --> 00:13:58.680
+y Google ya ofrecen plataformas y herramientas para acelerar este campo.
+
+00:13:58.777 --> 00:14:04.824
+Según Infobae: Android lanza 'Tap to Share' para intercambiar archivos al tocar.
+
+00:14:04.921 --> 00:14:09.350
+Google incorpora en Android la función Tap to Share, parte de Quick Share, que
+
+00:14:09.350 --> 00:14:15.350
+permite enviar fotos, videos y contactos simplemente acercando dos dispositivos con NFC, Bluetooth y
+
+00:14:15.350 --> 00:14:20.966
+Wi‑Fi activados. Disponible desde Pixel 6 y en varios modelos de Xiaomi, Oppo y
+
+00:14:20.966 --> 00:14:25.728
+Motorola, la opción se activa por defecto salvo en dispositivos gestionados y no funciona
+
+00:14:25.728 --> 00:14:30.371
+en perfiles de trabajo. El intercambio se confirma con un toque en pantalla y
+
+00:14:30.371 --> 00:14:34.488
+los archivos llegan a la carpeta Quick Share dentro de Descargas.
+
+00:14:34.585 --> 00:14:39.120
+Según Xataka: IA en call centers: ¿más cara que el humano?
+
+00:14:39.217 --> 00:14:42.848
+La directora de Afflelou España afirma que un agente de IA en telefonía cuesta
+
+00:14:42.848 --> 00:14:50.167
+92,90 dólares al día, superando el salario de un operario humano en EE. UU. Un informe
+
+00:14:50.167 --> 00:14:54.084
+de Goldman Sachs muestra que, mientras la IA resulta más cara en atención al
+
+00:14:54.084 --> 00:14:59.858
+cliente, en tareas de programación el costo se invierte: 13 dólares diarios frente a 300 dólares
+
+00:14:59.858 --> 00:15:04.834
+de un ingeniero. Gartner prevé que para 2030 el precio de una consulta con
+
+00:15:04.834 --> 00:15:08.917
+IA generativa superará los tres dólares, pero la caída de precios de los chips
+
+00:15:08.917 --> 00:15:14.334
+podría revertir la balanza. Estudios de Stanford y pruebas en Alibaba indican que combinar
+
+00:15:14.334 --> 00:15:18.240
+IA y humanos eleva la productividad en un 15 %.
+
+00:15:18.337 --> 00:15:23.232
+Según Infobae: Modelos IA sustituyen a humanos en catálogos de moda.
+
+00:15:23.329 --> 00:15:27.865
+El Guardian reveló que marcas como Asos usan modelos generados por inteligencia artificial en
+
+00:15:27.865 --> 00:15:33.684
+sus catálogos sin informar a los consumidores. La práctica reduce la demanda de fotógrafos,
+
+00:15:33.684 --> 00:15:39.720
+maquilladores y técnicos, y permite publicar más variantes de productos a menor costo. Agencias
+
+00:15:39.720 --> 00:15:43.851
+de modelos denuncian la amenaza al empleo y la posible utilización no autorizada de
+
+00:15:43.851 --> 00:15:49.315
+fotos para entrenar algoritmos. Asos asegura que un equipo controla la fidelidad visual y
+
+00:15:49.315 --> 00:15:54.648
+que combinará imágenes reales y sintéticas según los resultados de ventas y devoluciones.
+
+00:15:54.746 --> 00:15:57.024
+Repositorios de GitHub.
+
+00:15:57.121 --> 00:16:02.448
+Según Hacker News: Nuevas colisiones prácticas contra SHA-512.
+
+00:16:02.545 --> 00:16:10.343
+Investigadores han demostrado colisiones prácticas en SHA-512 usando 37 y 38 pasos, reduciendo drásticamente la
+
+00:16:10.343 --> 00:16:15.781
+complejidad esperada para generar dos mensajes con el mismo hash. Este avance supera los
+
+00:16:15.781 --> 00:16:20.507
+ataques teóricos previos y muestra que la resistencia de SHA-512 no es tan absoluta
+
+00:16:20.507 --> 00:16:25.721
+como se creía. Aunque el método sigue siendo costoso, abre la puerta a reevaluar
+
+00:16:25.721 --> 00:16:29.928
+la seguridad de sistemas que dependen exclusivamente de este algoritmo.
+
+00:16:30.025 --> 00:16:35.808
+Según Tendencias de Python: Agent Reach: IA con acceso a múltiples plataformas.
+
+00:16:35.905 --> 00:16:39.560
+Agent Reach es una herramienta de código abierto que permite a agentes de IA
+
+00:16:39.560 --> 00:16:46.191
+consultar contenido de Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu y otras fuentes desde la
+
+00:16:46.191 --> 00:16:51.665
+línea de comandos, sin costos de API. La instalación y actualización se realizan con
+
+00:16:51.665 --> 00:16:58.486
+un solo comando, y los datos se almacenan localmente en ~/.agent-reach/. Ofrece
+
+00:16:58.486 --> 00:17:02.284
+modo seguro de solo lectura, opción de usar una versión en la nube y
+
+00:17:02.284 --> 00:17:07.510
+evita el uso de contraseñas, copiando solo el estado de sesión del navegador. El
+
+00:17:07.510 --> 00:17:11.415
+proyecto advierte que el paquete con el mismo nombre en PyPI no corresponde al
+
+00:17:11.415 --> 00:17:13.416
+repositorio oficial.
+
+00:17:13.513 --> 00:17:17.112
+Y para practicar, la noticia del día en inglés.
+
+00:17:17.217 --> 00:17:22.152
+From Infobae: New York Sets Rules for AI Developers.
+
+00:17:22.257 --> 00:17:27.077
+New York will create a law that requires big AI companies to report serious
+
+00:17:27.077 --> 00:17:34.721
+problems quickly. The law applies to advanced AI systems that are very powerful. Companies
+
+00:17:34.721 --> 00:17:40.874
+must publish safety plans and update them regularly. They also have to send reports
+
+00:17:40.874 --> 00:17:46.207
+to the state about how they test their AI and any incidents that happen.
+
+00:17:46.207 --> 00:17:51.192
+The state can take legal action if companies do not follow the rules.
+
+00:17:51.289 --> 00:17:56.406
+Eso fue Línea de Comando. Si te sirvió, seguinos en Spotify o en tu
+
+00:17:56.406 --> 00:18:02.478
+app de podcasts, dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana,
+
+00:18:02.478 --> 00:18:03.792
+más.

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Línea de Comando · Tecnología, ciberdefensa y poder</title>
+<meta name="description" content="Tecnología, ciberdefensa y poder: noticias diarias de IA, programación, seguridad y la política detrás de la tecnología, con la mirada de un programador, especialista en ciberdefensa y politólogo. Al final, la noticia del día en inglés.">
+<meta property="og:title" content="Línea de Comando · Tecnología, ciberdefensa y poder"><meta property="og:description" content="Tecnología, ciberdefensa y poder: noticias diarias de IA, programación, seguridad y la política detrás de la tecnología, con la mirada de un programador, especialista en ciberdefensa y politólogo. Al final, la noticia del día en inglés."><meta property="og:type" content="article"><meta property="og:url" content="https://the-heimdallr.github.io/capa-news-podcast/"><meta property="og:image" content="https://the-heimdallr.github.io/capa-news-podcast/portada.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="estilo.css">
+<link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#111827">
+<link rel="icon" href="icono-192.png"><link rel="apple-touch-icon" href="icono-192.png">
+<link rel="alternate" type="application/rss+xml" title="Línea de Comando" href="feed.xml">
+</head><body>
+<header class="sitio"><div class="ancho">
+<img src="icono-192.png" alt=""><a class="marca" href="./">Línea de Comando</a>
+<nav><a href="./">Inicio</a><a href="archivo.html">Archivo</a><a href="./#app">App</a></nav>
+</div></header>
+<main class="ancho">
+<p class="lema">Tecnología, ciberdefensa y poder: noticias diarias de IA, programación, seguridad y la política detrás de la tecnología, con la mirada de un programador, especialista en ciberdefensa y politólogo. Al final, la noticia del día en inglés.</p>
+<div class="panel"><span class="fecha">Último episodio · Sábado 2 de enero de 2027</span><h2><a href="blog/2027-01-02.html">Anthropic envía datos de chats y ubicación a Sift y 18 noticias más</a></h2><audio controls preload="none" src="episodios/2027-01-02.mp3"></audio><p class="botones"><a class="boton" href="escuchar.html?e=2027-01-02">📖 Escuchar leyendo y compartir</a></p></div>
+<div class="panel" id="app">
+<h2>📲 La app de Línea de Comando</h2>
+<p>Instalala en el celular para escuchar cada mañana, leer el texto mientras suena y compartir el audio o el texto por WhatsApp.
+Es gratis, no ocupa casi lugar y no pide datos.</p>
+<p class="botones"><button id="instalar">Instalar la app</button>
+<a class="boton secundario" href="feed.xml">Feed del podcast (RSS)</a></p>
+<p class="fecha" id="ayuda"><b>Android:</b> abrí esta página en Chrome y tocá «Instalar la app» (o menú ⋮ → Instalar app).
+<b>iPhone:</b> abrila con Safari, tocá Compartir → «Agregar a pantalla de inicio».
+<b>Como podcast:</b> agregá el feed RSS en AntennaPod u otra app de podcasts.</p>
+</div>
+<script>
+// Chrome avisa (beforeinstallprompt) cuando la app se puede instalar: ahí el botón la instala directo.
+// Si no avisó (iPhone, navegador de Telegram o WhatsApp, Firefox, o ya instalada), el botón muestra los pasos.
+let pedido = null;
+const panel = document.getElementById("app"), boton = document.getElementById("instalar"), ayuda = document.getElementById("ayuda");
+addEventListener("beforeinstallprompt", e => { e.preventDefault(); pedido = e; });
+addEventListener("appinstalled", () => { panel.hidden = true; });
+if (matchMedia("(display-mode: standalone)").matches) panel.hidden = true;  // ya se abrió como app
+boton.onclick = async () => {
+  if (pedido) {
+    pedido.prompt();
+    const { outcome } = await pedido.userChoice;
+    pedido = null;
+    if (outcome === "accepted") panel.hidden = true;
+    return;
+  }
+  const ua = navigator.userAgent;
+  const dentroDeApp = /Telegram|WhatsApp|Instagram|FBAN|FBAV|; wv\)/i.test(ua);
+  ayuda.className = "aviso";
+  if (/iPhone|iPad|iPod/i.test(ua)) {
+    ayuda.textContent = "En iPhone: abrí esta página en Safari, tocá el botón Compartir (el cuadrado con la flecha) y elegí «Agregar a pantalla de inicio».";
+  } else if (dentroDeApp) {
+    ayuda.textContent = "Estás en el navegador de otra app (Telegram, WhatsApp…), que no deja instalar. Tocá el menú ⋮ de arriba y elegí «Abrir en Chrome» (o en el navegador), y ahí tocá «Instalar la app» de nuevo.";
+  } else {
+    ayuda.textContent = "Tocá el menú ⋮ de Chrome (arriba a la derecha) y elegí «Instalar app» o «Agregar a la pantalla principal». Si ya la instalaste, buscala entre tus apps.";
+  }
+};
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+</script>
+<h2>Episodios anteriores</h2>
+<article class="entrada"><span class="fecha">Viernes 1 de enero de 2027 · 20 noticias</span><h3><a href="blog/2027-01-01.html">China presenta borrador de ley integral para IA y 19 noticias más</a></h3><ul class="analisis"><li>China presenta borrador de ley integral para IA</li><li>Colisiones simultáneas MD5 y SHA‑1 en segundos</li><li>IA: Auditores externos bajo el Acuerdo de la Casa Blanca</li></ul></article>
+<article class="entrada"><span class="fecha">Jueves 31 de diciembre de 2026 · 20 noticias</span><h3><a href="blog/2026-12-31.html">Predicciones de IA 2027 de Microsoft y 19 noticias más</a></h3><ul class="analisis"><li>Predicciones de IA 2027 de Microsoft</li><li>Hackeo a AU10TIX expone datos de clientes de CommSec</li><li>El norte español tiene la energía que la IA necesita</li></ul></article>
+<article class="entrada"><span class="fecha">Miércoles 30 de diciembre de 2026 · 21 noticias</span><h3><a href="blog/2026-12-30.html">FBI investiga robo de código en modelos Gemini de Google y 20 noticias más</a></h3><ul class="analisis"><li>FBI investiga robo de código en modelos Gemini de Google</li><li>BunkerBuster: vulnerabilidad de 12 años permite evadir firewall IPv6 en Linux</li><li>Snap acuerda 350 M$ y límites de uso para adolescentes</li></ul></article>
+<article class="entrada"><span class="fecha">Martes 29 de diciembre de 2026 · 22 noticias</span><h3><a href="blog/2026-12-29.html">Google confirma robo de código de Gemini 4 y 21 noticias más</a></h3><ul class="analisis"><li>Google confirma robo de código de Gemini 4</li><li>IA facilita robos en sistemas de pago chino</li><li>Google confirma robo de modelos Gemini en entorno de pruebas</li></ul></article>
+<article class="entrada"><span class="fecha">Lunes 28 de diciembre de 2026 · 20 noticias</span><h3><a href="blog/2026-12-28.html">OpenAI lanza ChatGPT para Finanzas con GPT‑6.3 Astra y 19 noticias más</a></h3><ul class="analisis"><li>OpenAI lanza ChatGPT para Finanzas con GPT‑6.3 Astra</li><li>52 días de intrusión silenciosa en Segu-Info</li><li>AI revoluciona la seguridad y revela graves fallas</li></ul></article>
+<article class="entrada"><span class="fecha">Domingo 27 de diciembre de 2026 · 20 noticias</span><h3><a href="blog/2026-12-27.html">Google detecta puerta trasera en Anacron de Debian y 19 noticias más</a></h3><ul class="analisis"><li>Google detecta puerta trasera en Anacron de Debian</li><li>Orlando Health sufre interrupción por ciberataque IA ARTEX</li><li>IA automatiza ataque a 81 servidores públicos US en 13 horas</li></ul></article>
+<article class="entrada"><span class="fecha">Sábado 26 de diciembre de 2026 · 18 noticias</span><h3><a href="blog/2026-12-26.html">Chips Nvidia hallados en drones iraníes usados contra EE.UU. y 17 noticias más</a></h3><ul class="analisis"><li>Chips Nvidia hallados en drones iraníes usados contra EE.UU.</li></ul></article>
+<article class="entrada"><span class="fecha">Viernes 25 de diciembre de 2026 · 18 noticias</span><h3><a href="blog/2026-12-25.html">Altman propone agencia federal para regular IA avanzada y 17 noticias más</a></h3><ul class="analisis"><li>Altman propone agencia federal para regular IA avanzada</li><li>NY advierte ataques IA a hospitales y jubilados</li></ul></article>
+<article class="entrada"><span class="fecha">Jueves 24 de diciembre de 2026 · 19 noticias</span><h3><a href="blog/2026-12-24.html">IA como chivo expiatorio en la oleada de brechas españolas y 18 noticias más</a></h3><ul class="analisis"><li>IA como chivo expiatorio en la oleada de brechas españolas</li><li>Países Bajos prohíbe venta de gafas Meta por privacidad</li></ul></article>
+<p class="botones"><a class="boton secundario" href="archivo.html">Ver el archivo completo</a></p>
+</main>
+<footer><div class="ancho">Línea de Comando · Javier Velazquez.
+Resúmenes y análisis generados con inteligencia artificial a partir de las fuentes citadas; las noticias pertenecen a sus medios.
+· <a href="feed.xml">RSS</a> · <a href="archivo.html">Archivo</a></div></footer>
+</body></html>

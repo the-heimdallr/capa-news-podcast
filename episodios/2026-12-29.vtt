@@ -1,0 +1,640 @@
+WEBVTT
+
+00:00:00.098 --> 00:00:07.059
+Hola, ¿qué tal? Esto es Línea de Comando: tecnología, ciberdefensa y poder. Hoy es
+
+00:00:07.059 --> 00:00:13.776
+martes 29 de diciembre. Vienen 22 noticias y el análisis de las 3 que más pesan.
+
+00:00:13.873 --> 00:00:17.790
+Los resúmenes y el análisis están hechos con inteligencia artificial a partir de las
+
+00:00:17.790 --> 00:00:22.776
+noticias, con la mirada de Javier Velazquez. Las fuentes están en las notas del
+
+00:00:22.776 --> 00:00:24.288
+episodio.
+
+00:00:24.386 --> 00:00:26.712
+Inteligencia artificial.
+
+00:00:26.809 --> 00:00:31.536
+Según Xataka: Google confirma robo de código de Gemini 4.
+
+00:00:31.633 --> 00:00:35.193
+Google admitió que un atacante accedió a su entorno de pruebas en la nube
+
+00:00:35.193 --> 00:00:39.597
+los días 24 y 25 de diciembre y sustrajo código de los modelos Gemini
+
+00:00:39.597 --> 00:00:45.571
+4 Hydrogen y Gemini 4 Carbon. La intrusión se debió a una vulnerabilidad vinculada a
+
+00:00:45.571 --> 00:00:50.083
+la credencial de un empleado; el acceso ya fue bloqueado y la compañía colabora
+
+00:00:50.083 --> 00:00:56.000
+con autoridades. Los modelos ya estaban en producción, no se detectó manipulación ni acceso
+
+00:00:56.000 --> 00:01:00.552
+a datos de clientes, y los servicios continúan operando con normalidad.
+
+00:01:00.649 --> 00:01:03.432
+Análisis desde la Línea de Comando.
+
+00:01:03.530 --> 00:01:06.982
+Google admitió que un atacante se coló en su entorno de pruebas en la
+
+00:01:06.982 --> 00:01:12.729
+nube y se llevó código de dos versiones de Gemini 4, “Hydrogen” y “Carbon”.
+
+00:01:12.729 --> 00:01:16.979
+La brecha se dio el 24 y 25 de diciembre y, según la empresa,
+
+00:01:16.979 --> 00:01:22.039
+se debió a la credencial de un empleado. El acceso fue aislado, cortado y
+
+00:01:22.039 --> 00:01:26.848
+no se hallaron indicios de manipulación del modelo ni de datos de clientes. Los
+
+00:01:26.848 --> 00:01:31.122
+modelos ya estaban en producción, así que el código sustraído no es un “código
+
+00:01:31.122 --> 00:01:36.241
+secreto” sino una versión que ya estaba disponible. El hecho deja en evidencia que
+
+00:01:36.241 --> 00:01:40.086
+la seguridad de los entornos de desarrollo sigue siendo la debilidad más fácil de
+
+00:01:40.086 --> 00:01:46.777
+explotar: una credencial comprometida abre la puerta sin necesidad de vulnerabilidades de software complejas.
+
+00:01:46.777 --> 00:01:51.598
+Para los ingenieros, la moraleja es clara: la gestión de identidades y accesos no
+
+00:01:51.598 --> 00:01:56.205
+puede ser una tarea de postre después del sprint. Desde la perspectiva del poder,
+
+00:01:56.205 --> 00:01:59.455
+el incidente refuerza la narrativa de que la IA es un terreno de guerra
+
+00:01:59.455 --> 00:02:05.527
+abierta, donde gigantes tecnológicos y startups como Mistral se lanzan ataques en serie. Cada
+
+00:02:05.527 --> 00:02:09.789
+robo alimenta la carrera de armas de datos y plantea la pregunta: ¿quién vigila
+
+00:02:09.789 --> 00:02:13.944
+que los guardianes de la IA no se conviertan en sus propios vulnerables?
+
+00:02:14.041 --> 00:02:18.744
+Según WWWhat's new: IA facilita robos en sistemas de pago chino.
+
+00:02:18.841 --> 00:02:23.555
+Hackers que emplearon herramientas de inteligencia artificial atacaron sistemas de pago que conectan a
+
+00:02:23.555 --> 00:02:30.065
+empresas chinas con sus bancos, según informó Caixin. Accedieron al software de gestión empresarial,
+
+00:02:30.065 --> 00:02:37.005
+alteraron código y ejecutaron transferencias no autorizadas, sin vulnerar directamente los bancos. Al menos
+
+00:02:37.005 --> 00:02:42.446
+una compañía perdió cerca de diez millones de yuanes. Los proveedores Kingdee y Yonyou
+
+00:02:42.446 --> 00:02:47.910
+emitieron alertas urgentes y recomiendan medidas de control adicional. El caso se enmarca en
+
+00:02:47.910 --> 00:02:52.632
+una ola global de ciberataques asistidos por IA contra el sector financiero.
+
+00:02:52.729 --> 00:02:55.512
+Análisis desde la Línea de Comando.
+
+00:02:55.609 --> 00:03:00.181
+Los atacantes no tocaron la infraestructura bancaria; se colaron por los sistemas de gestión
+
+00:03:00.181 --> 00:03:04.916
+que las empresas usan para mover dinero. Con una vulnerabilidad en el software de
+
+00:03:04.916 --> 00:03:10.702
+proveedores como Kingdee o Yonyou, alteraron el código y enviaron transferencias directas, sin pasar
+
+00:03:10.702 --> 00:03:15.059
+por la banca en línea. La jugada muestra que la cadena de confianza se
+
+00:03:15.059 --> 00:03:18.869
+rompe antes de llegar al banco: el punto débil está en la capa de “
+
+00:03:18.869 --> 00:03:24.321
+pago directo” que permite a una empresa ordenar, consultar y conciliar desde su ERP.
+
+00:03:24.321 --> 00:03:27.666
+Para la seguridad, el hecho de que la IA haya asistido al ataque no
+
+00:03:27.666 --> 00:03:31.940
+es un truco de ciencia ficción, es una herramienta que acelera la identificación y
+
+00:03:31.940 --> 00:03:36.928
+explotación de fallos. La campaña se suma a la oleada global que CrowdStrike ya
+
+00:03:36.928 --> 00:03:42.262
+había detectado, con un crecimiento de 91 % en intrusiones asistidas por IA entre julio
+
+00:03:42.262 --> 00:03:47.607
+y noviembre. El FBI ya avisa de ataques automatizados; la IA ya no es
+
+00:03:47.607 --> 00:03:53.428
+una ayuda opcional, es la nueva caja de herramientas del hacker. Políticamente, la respuesta
+
+00:03:53.428 --> 00:04:00.012
+de los proveedores –alertas urgentes y recomendaciones de aprobaciones extra‑bancarias– llega tarde. El Estado
+
+00:04:00.012 --> 00:04:04.809
+chino, que promueve la digitalización de pagos, se encuentra con que sus propias políticas
+
+00:04:04.809 --> 00:04:09.214
+de “conexión directa” crean un canal de fuga de fondos que ni los reguladores
+
+00:04:09.214 --> 00:04:11.952
+ni los bancos vigilan en tiempo real.
+
+00:04:12.049 --> 00:04:16.800
+Según The Verge: Sony usa datos de PlayStation para entrenar IA.
+
+00:04:16.897 --> 00:04:21.409
+Sony actualizó su política de privacidad para permitir el uso de información personal de
+
+00:04:21.409 --> 00:04:26.016
+las cuentas de PlayStation en el entrenamiento de modelos de inteligencia artificial y aprendizaje
+
+00:04:26.016 --> 00:04:32.740
+automático. La modificación entró en vigor el 29 de septiembre de 2026, pero los usuarios fueron
+
+00:04:32.740 --> 00:04:38.026
+notificados solo el 26 de diciembre. La notificación fue enviada por correo a los
+
+00:04:38.026 --> 00:04:42.552
+propietarios de PlayStation, incluido el editor de The Verge Tom Warren.
+
+00:04:42.649 --> 00:04:47.760
+Según Wired: IA directa al cerebro: la nueva frontera de los BCI.
+
+00:04:47.857 --> 00:04:52.583
+Wired informa que los defensores de la inteligencia artificial llevan años proponiendo la fusión
+
+00:04:52.583 --> 00:04:57.212
+entre la mente humana y la IA. Ahora enfocan sus esfuerzos en los interfaces
+
+00:04:57.212 --> 00:05:04.093
+cerebro‑computadora (BCI) para lograr esa integración. El artículo describe los avances técnicos y los
+
+00:05:04.093 --> 00:05:08.807
+proyectos que buscan conectar directamente los algoritmos de IA con la actividad neuronal, sin
+
+00:05:08.807 --> 00:05:10.968
+entrar en valoraciones.
+
+00:05:11.065 --> 00:05:15.672
+Según The Verge: Congreso Demócrata prepara agenda contra Big Tech.
+
+00:05:15.769 --> 00:05:19.948
+Los demócratas, tras ganar la mayoría en ambas cámaras en las elecciones de medio
+
+00:05:19.948 --> 00:05:26.457
+término 2026, buscan impulsar legislación para regular a las grandes tecnológicas y la IA.
+
+00:05:26.457 --> 00:05:31.683
+El discurso electoral se centró en la responsabilidad y la asequibilidad, vinculando la preocupación
+
+00:05:31.683 --> 00:05:35.041
+por los centros de datos de IA con el aumento de tarifas energéticas y
+
+00:05:35.041 --> 00:05:40.100
+la influencia de los multimillonarios del sector. Ahora tendrán la oportunidad de presentar sus
+
+00:05:40.100 --> 00:05:44.472
+propuestas al presidente Donald Trump, quien decidirá si las firma.
+
+00:05:44.570 --> 00:05:47.448
+Google, Microsoft y NVIDIA.
+
+00:05:47.545 --> 00:05:52.416
+Según Google Blog: Acceso no autorizado a entorno de pruebas de Google.
+
+00:05:52.513 --> 00:05:56.858
+Equipos de seguridad detectaron que un agente externo accedió sin permiso a un entorno
+
+00:05:56.858 --> 00:06:01.487
+de pruebas aislado de Google. La intrusión se produjo en una infraestructura que no
+
+00:06:01.487 --> 00:06:07.237
+estaba conectada a producción, pero que contenía datos de desarrollo. Hasta el momento, no
+
+00:06:07.237 --> 00:06:12.249
+se ha confirmado la magnitud del robo ni el tipo de información comprometida. Google
+
+00:06:12.249 --> 00:06:16.512
+está investigando el incidente y evaluando medidas de mitigación.
+
+00:06:16.610 --> 00:06:18.480
+Ciberdefensa.
+
+00:06:18.577 --> 00:06:24.072
+Según The Record: Google confirma robo de modelos Gemini en entorno de pruebas.
+
+00:06:24.169 --> 00:06:28.836
+Un atacante aprovechó una vulnerabilidad vinculada a credenciales de un empleado de Google para
+
+00:06:28.836 --> 00:06:33.491
+extraer copias de los modelos de IA Gemini 4 Hydrogen y Gemini 4 Carbon de
+
+00:06:33.491 --> 00:06:38.333
+un entorno de pruebas. La compañía informó que el acceso no autorizado se dio
+
+00:06:38.333 --> 00:06:42.762
+en la fase de testing y que los modelos fueron sustraídos. No se detallan
+
+00:06:42.762 --> 00:06:46.488
+más impactos ni medidas de mitigación en el comunicado.
+
+00:06:46.585 --> 00:06:49.368
+Análisis desde la Línea de Comando.
+
+00:06:49.466 --> 00:06:52.823
+Google admitió que un intruso se coló en el entorno de pruebas y se
+
+00:06:52.823 --> 00:06:58.120
+llevó copias de los modelos Gemini 4 Hydrogen y Gemini 4 Carbon usando una vulnerabilidad
+
+00:06:58.120 --> 00:07:02.951
+ligada a credenciales de un empleado. El hecho muestra que la cadena de confianza
+
+00:07:02.951 --> 00:07:06.653
+interna sigue siendo el punto más débil; no se trata de una brecha en
+
+00:07:06.653 --> 00:07:11.522
+el código del modelo, sino de un acceso privilegiado que permitió al atacante “bajar”
+
+00:07:11.522 --> 00:07:17.415
+artefactos que todavía están en fase de experimentación. Para los desarrolladores, la lección es
+
+00:07:17.415 --> 00:07:21.677
+clara: el control de credenciales y la segmentación de entornos de prueba no pueden
+
+00:07:21.677 --> 00:07:26.677
+quedar como un detalle de segunda. La exposición de modelos avanzados abre la puerta
+
+00:07:26.677 --> 00:07:31.368
+a usos no autorizados, desde la generación de contenidos manipulados hasta la extracción de
+
+00:07:31.368 --> 00:07:36.879
+datos de entrenamiento que podrían revelar información sensible. En el juego de poder, la
+
+00:07:36.879 --> 00:07:40.463
+pregunta que queda en el aire es quién vigila que las gigantes tecnológicas no
+
+00:07:40.463 --> 00:07:45.594
+conviertan sus laboratorios en fábricas de armas de IA sin una auditoría real. ¿Será
+
+00:07:45.594 --> 00:07:50.558
+suficiente reforzar contraseñas o necesitaremos un nuevo marco de gobernanza para los entornos de
+
+00:07:50.558 --> 00:07:51.816
+prueba?
+
+00:07:51.913 --> 00:07:57.768
+Según The Hacker News: BunkerBuster permite evadir firewall IPv6 en Linux.
+
+00:07:57.865 --> 00:08:03.139
+Investigadores de Ikotas Labs revelaron una vulnerabilidad en el kernel de Linux, identificada como
+
+00:08:03.139 --> 00:08:11.946
+CVE‑2026‑157642 y nombrada BunkerBuster. La falla permite que tráfico proveniente de Internet IPv6 alcance
+
+00:08:11.946 --> 00:08:17.637
+un servicio SSH que el propio firewall del servidor había bloqueado. El problema requiere
+
+00:08:17.637 --> 00:08:21.422
+un parche independiente al que se lanzó este mes para otro bypass de firewall
+
+00:08:21.422 --> 00:08:27.672
+IPv6. La demostración se detuvo antes de comprometer la sesión SSH.
+
+00:08:27.769 --> 00:08:33.528
+Según CISA: CISA incorpora tres vulnerabilidades explotadas al catálogo KEV.
+
+00:08:33.625 --> 00:08:38.697
+CISA añadió tres nuevas vulnerabilidades con evidencia de explotación activa a su catálogo Known
+
+00:08:38.697 --> 00:08:46.492
+Exploited Vulnerabilities (KEV). La Directiva Operativa Vinculante 26‑04 obliga a las agencias federales civiles
+
+00:08:46.492 --> 00:08:50.837
+a priorizar la remediación rápida de estos CVE en activos expuestos que permitan control
+
+00:08:50.837 --> 00:08:56.361
+total tras la explotación, y a verificar compromisos previos al parche. Aunque la norma
+
+00:08:56.361 --> 00:09:00.361
+es para el sector federal, CISA invita a todas las organizaciones a adoptar una
+
+00:09:00.361 --> 00:09:06.120
+gestión de vulnerabilidades basada en riesgo y a proponer nuevas vulnerabilidades para el catálogo.
+
+00:09:06.217 --> 00:09:11.784
+Según BleepingComputer: Google confirma robo de código de modelos Gemini 4.
+
+00:09:11.882 --> 00:09:15.906
+Google informó que un actor malicioso logró infiltrarse en un entorno de pruebas en
+
+00:09:15.906 --> 00:09:19.429
+la nube y sustrajo código de dos versiones de su modelo de IA Gemini
+
+00:09:19.429 --> 00:09:25.545
+4. La brecha se detectó internamente y se está investigando el alcance del acceso.
+
+00:09:25.545 --> 00:09:29.379
+No se han revelado detalles sobre la magnitud del daño ni si se comprometieron
+
+00:09:29.379 --> 00:09:34.534
+datos de usuarios. La empresa está reforzando sus controles de seguridad en entornos de
+
+00:09:34.534 --> 00:09:36.000
+desarrollo.
+
+00:09:36.097 --> 00:09:42.048
+Según The Record: Citrix revela brecha que expuso credenciales de gestión de dispositivos.
+
+00:09:42.145 --> 00:09:45.562
+Un atacante accedió a uno de los servicios en la nube de Citrix la
+
+00:09:45.562 --> 00:09:51.214
+noche de Navidad y sustrajo datos de clientes. La filtración incluye contraseñas y claves
+
+00:09:51.214 --> 00:09:57.120
+que las organizaciones usan para administrar teléfonos y laptops de sus empleados. Citrix confirmó
+
+00:09:57.120 --> 00:10:02.095
+el incidente y está investigando el alcance de la exposición. No se detallan aún
+
+00:10:02.095 --> 00:10:06.792
+los números de clientes afectados ni las medidas de mitigación específicas.
+
+00:10:06.889 --> 00:10:09.000
+Poder y tecnología.
+
+00:10:09.097 --> 00:10:14.784
+Según El País: Unidad de Ciberdelincuencia actúa contra abusos a menores en redes.
+
+00:10:14.881 --> 00:10:20.810
+Dieciséis agentes de la Unidad de Ciberdelincuencia, organizados en cuatro equipos, investigan denuncias y
+
+00:10:20.810 --> 00:10:27.295
+rastrean internet para proteger a menores. Según el subinspector Eduardo Casas, no descansan hasta
+
+00:10:27.295 --> 00:10:32.486
+que la víctima esté a salvo. Recibieron una alerta sobre una niña abusada, la
+
+00:10:32.486 --> 00:10:37.153
+localizaron al día siguiente y actuaron el domingo en un pueblo de Toledo. Sus
+
+00:10:37.153 --> 00:10:41.496
+operativos son confidenciales y rara vez se divulgan a la prensa.
+
+00:10:41.593 --> 00:10:47.184
+Según elDiario.es: AEPD advierte que la luz de las gafas Meta no basta.
+
+00:10:47.281 --> 00:10:51.019
+La Agencia Española de Protección de Datos recuerda que la luz indicadora de las
+
+00:10:51.019 --> 00:10:56.529
+gafas inteligentes de Meta y Ray‑Ban no constituye aviso suficiente para grabar a terceros.
+
+00:10:56.529 --> 00:11:02.267
+La normativa exige consentimiento explícito; la grabación solo está permitida para uso doméstico y
+
+00:11:02.267 --> 00:11:07.826
+sin difusión pública. Si se publica el material o se usa con fines profesionales,
+
+00:11:07.826 --> 00:11:13.493
+el responsable debe responder ante la AEPD, que puede imponer sanciones. La alerta sigue
+
+00:11:13.493 --> 00:11:17.760
+a la prohibición de venta en Países Bajos por vulnerar la privacidad.
+
+00:11:17.857 --> 00:11:24.168
+Según Infobae: Hack al proveedor de Samsung expone 1.625 datos personales.
+
+00:11:24.265 --> 00:11:28.706
+Un atacante accedió a la nube de Samsung Electronics mediante el repositorio de código
+
+00:11:28.706 --> 00:11:33.301
+de un proveedor de la división de semiconductores, robó un certificado digital y descargó
+
+00:11:33.301 --> 00:11:40.679
+información de 1.625 registros, entre ellos teléfonos móviles y datos de empleados y directivos. La
+
+00:11:40.679 --> 00:11:48.156
+filtración ocurrió del 6 al 8 de diciembre y fue notificada el 11 de diciembre. Samsung reemplazó el certificado,
+
+00:11:48.156 --> 00:11:53.072
+activó monitoreo de cuentas y bloqueó accesos externos, mientras la Comisión de Protección de
+
+00:11:53.072 --> 00:11:57.632
+la Información Personal abre una investigación para verificar el cumplimiento de la normativa de
+
+00:11:57.632 --> 00:11:59.832
+supervisión de terceros.
+
+00:11:59.929 --> 00:12:05.496
+Según EFF: EFF pide control público sobre la IA y sus riesgos.
+
+00:12:05.593 --> 00:12:10.165
+La Electronic Frontier Foundation advierte que el futuro de la inteligencia artificial depende de
+
+00:12:10.165 --> 00:12:14.984
+quién la gobierna, no de si es buena o mala. Señala usos positivos como
+
+00:12:14.984 --> 00:12:20.591
+la investigación científica, la accesibilidad y la rendición de cuentas policial, pero también alerta
+
+00:12:20.591 --> 00:12:27.793
+sobre vigilancia, sesgos y precios discriminatorios. Propone herramientas gratuitas, como una extensión que elimina
+
+00:12:27.793 --> 00:12:33.312
+resúmenes de IA en buscadores, y guías para proteger la privacidad al usar chatbots.
+
+00:12:33.409 --> 00:12:38.784
+Según Rest of World: Trabajadores brasileños recuperan control sobre la IA.
+
+00:12:38.881 --> 00:12:44.286
+En São Paulo, activistas agrarios se congregaron en una librería para presentar Iaraa, un
+
+00:12:44.286 --> 00:12:50.307
+chatbot desarrollado localmente cuyo nombre proviene de Inteligencia Artificial de la Reforma Agraria. La
+
+00:12:50.307 --> 00:12:54.176
+iniciativa busca devolver el poder de la IA a las comunidades que la usan,
+
+00:12:54.176 --> 00:13:00.379
+alejándose de plataformas corporativas. El proyecto muestra cómo grupos de base pueden crear herramientas
+
+00:13:00.379 --> 00:13:03.384
+propias para sus necesidades específicas.
+
+00:13:03.481 --> 00:13:05.256
+Programación.
+
+00:13:05.353 --> 00:13:11.928
+Según GitHub Blog: Bcrypt y un bug de 27 años en OpenBSD.
+
+00:13:12.025 --> 00:13:17.573
+Anthropic informó que su modelo Mythos detectó una vulnerabilidad crítica en OpenBSD, originada en
+
+00:13:17.573 --> 00:13:23.963
+un parche de 1998 de Niels Provos que introdujo ACK selectivos y reenviados. El
+
+00:13:23.963 --> 00:13:30.880
+fallo, sin haber sido parcheado, permite derribar máquinas con un solo paquete. Provos, creador
+
+00:13:30.880 --> 00:13:35.951
+de bcrypt y exlíder de seguridad en Stripe, recordó que el código antiguo rara
+
+00:13:35.951 --> 00:13:39.606
+vez es seguro y que la exposición de esta falla subraya la necesidad de
+
+00:13:39.606 --> 00:13:42.888
+revisiones continuas en proyectos de larga vida.
+
+00:13:42.985 --> 00:13:44.760
+Python.
+
+00:13:44.857 --> 00:13:50.784
+Según Real Python: Ruff, el linter de Python que promete velocidad y simplicidad.
+
+00:13:50.881 --> 00:13:54.119
+Ruff es un linter para Python que se destaca por su rapidez y una
+
+00:13:54.119 --> 00:14:00.331
+interfaz mínima, pensado como sustituto directo de herramientas como Flake8, isort y Black. Se
+
+00:14:00.331 --> 00:14:05.962
+instala fácilmente vía pip, Homebrew, conda o los repositorios de varias distribuciones Linux, y
+
+00:14:05.962 --> 00:14:11.831
+funciona sin configuraciones complejas. Aunque mejora la calidad del código al detectar errores y
+
+00:14:11.831 --> 00:14:17.424
+problemas de estilo, no reemplaza a depuradores ni pruebas unitarias para encontrar bugs.
+
+00:14:17.522 --> 00:14:19.296
+Linux.
+
+00:14:19.393 --> 00:14:24.560
+Según Linux Adictos: OpenSSH 10.7 acelera parches con IA y apunta a
+
+00:14:24.560 --> 00:14:26.136
+poscuántico.
+
+00:14:26.233 --> 00:14:34.388
+OpenSSH lanzó la versión 10.7, incorporando más correcciones en 2,5 meses que en todo 2025, gracias
+
+00:14:34.388 --> 00:14:38.981
+al uso de escáneres de IA como el OSS de Anthropic. El proyecto anunció
+
+00:14:38.981 --> 00:14:44.338
+publicar versiones con mayor frecuencia, aunque sin calendario fijo, para evitar la acumulación de
+
+00:14:44.338 --> 00:14:51.969
+vulnerabilidades. Además, la actualización introduce compatibilidad con firmas poscuánticas y prepara la desactivación por
+
+00:14:51.969 --> 00:14:55.944
+defecto de algoritmos y compresión considerados inseguros.
+
+00:14:56.041 --> 00:15:02.304
+Según Ubunlog: Dual‑Stack: IPv4 e IPv6 juntos sin interrupciones.
+
+00:15:02.401 --> 00:15:08.008
+El artículo explica que el dual‑stack permite a dispositivos y aplicaciones manejar simultáneamente direcciones
+
+00:15:08.008 --> 00:15:15.494
+IPv4 e IPv6, evitando cortes durante la transición. Detalla la configuración de interfaces, el
+
+00:15:15.494 --> 00:15:20.280
+ajuste de protocolos de enrutamiento como BGP u OSPF y la aplicación de políticas
+
+00:15:20.280 --> 00:15:25.911
+QoS. También menciona su uso en entornos como Kubernetes y la simplificación de sockets
+
+00:15:25.911 --> 00:15:32.208
+en Windows desde Vista, facilitando la migración gradual sin reemplazar todo el hardware existente.
+
+00:15:32.306 --> 00:15:34.248
+Más tecnología.
+
+00:15:34.345 --> 00:15:39.864
+Según Xataka: PlayStation incluye entrenamiento de IA en su política de datos.
+
+00:15:39.961 --> 00:15:44.235
+Sony actualizó la política de privacidad de PlayStation para permitir el uso de datos
+
+00:15:44.235 --> 00:15:48.866
+de usuarios en el desarrollo y entrenamiento de inteligencia artificial y modelos de aprendizaje
+
+00:15:48.866 --> 00:15:56.197
+automático. La modificación entró en vigor en septiembre de 2026 y no requiere acción del usuario.
+
+00:15:56.197 --> 00:16:00.173
+No se especifica qué datos se usarán ni si el entrenamiento ya comenzó, y
+
+00:16:00.173 --> 00:16:04.744
+no hay opción clara para excluirse, salvo algunos derechos de oposición en la UE,
+
+00:16:04.744 --> 00:16:09.947
+Reino Unido y Suiza. La medida coincide con debates regulatorios en Europa sobre el
+
+00:16:09.947 --> 00:16:13.800
+uso de datos bajo bases jurídicas como el interés legítimo.
+
+00:16:13.898 --> 00:16:16.176
+Repositorios de GitHub.
+
+00:16:16.273 --> 00:16:21.336
+Según Hacker News: Google denuncia copia del código Gemini 4.
+
+00:16:21.433 --> 00:16:25.433
+Google informó que un atacante ha replicado partes del código de los modelos Gemini
+
+00:16:25.433 --> 00:16:31.907
+4, específicamente los módulos Hydrogen y Carbon. La compañía afirma que la filtración expone
+
+00:16:31.907 --> 00:16:36.609
+detalles internos de su arquitectura de IA. No se revelan más datos sobre el
+
+00:16:36.609 --> 00:16:39.840
+origen del atacante ni el alcance de la copia.
+
+00:16:39.937 --> 00:16:43.536
+Y para practicar, la noticia del día en inglés.
+
+00:16:43.641 --> 00:16:49.320
+From BleepingComputer: Major tech company confirms AI code theft.
+
+00:16:49.425 --> 00:16:55.917
+A large technology firm announced a cybersecurity incident. A threat actor broke into a
+
+00:16:55.917 --> 00:17:04.111
+cloud testing environment. The attacker stole code from two artificial intelligence models. The company
+
+00:17:04.111 --> 00:17:08.568
+is investigating the breach and working to improve security.
+
+00:17:08.665 --> 00:17:13.782
+Eso fue Línea de Comando. Si te sirvió, seguinos en Spotify o en tu
+
+00:17:13.782 --> 00:17:19.854
+app de podcasts, dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana,
+
+00:17:19.854 --> 00:17:21.168
+más.

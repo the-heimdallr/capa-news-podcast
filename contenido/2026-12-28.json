@@ -1,0 +1,195 @@
+{
+ "piezas": [
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "Nadella cuestiona el impacto real de la IA",
+   "titulo_original": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\"",
+   "enlace": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
+   "resumen": "Satya Nadella, CEO de Microsoft, reflexionó en X sobre si la inteligencia artificial mejorará la vida de las personas, comparándola con el Renacimiento y señalando que los avances técnicos no garantizan bienestar social. Recalcó que el progreso debe medirse más allá de benchmarks y que la proliferación de ciberataques se ha facilitado por la IA. También recordó la petición de Brad Smith a los gobiernos de regular los modelos más avanzados, mientras Microsoft sigue integrando IA en sus productos.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Trump rechaza firmar ley de control de IA a China",
+   "titulo_original": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+   "resumen": "El presidente Donald Trump declaró que no firmará el Export Controls Modernization Act de 2026, que prohíbe la venta de los chips Blackwell de Nvidia a China, pero permitirá que la norma entre en vigor. En un post de Truth Social calificó la medida como equivocada y dañina para la relación bilateral. El Congreso aprobó la ley por unanimidad, motivado por temores de contrabando de chips de IA y una supuesta relación del CEO de Nvidia con una espía china.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "OpenAI",
+   "titulo": "OpenAI lanza ChatGPT para Finanzas con GPT‑6.3 Astra",
+   "titulo_original": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+   "enlace": "https://openai.com/index/chatgpt-financial-services-updates",
+   "resumen": "OpenAI presentó una versión de ChatGPT orientada a servicios financieros, impulsada por el modelo GPT‑6.3 Astra. La herramienta promete razonamiento financiero más sólido, búsquedas especializadas, funciones de filtrado de empresas y acceso a un mayor volumen de datos financieros. Se anuncia como una mejora para profesionales del sector que necesiten análisis y consultas más precisas.",
+   "analisis": "OpenAI acaba de lanzar la versión de ChatGPT pensada para el sector financiero, con el modelo GPT‑6.3 Astra. La promesa es clara: razonamiento financiero más sólido, búsquedas mejoradas, herramientas de criba de compañías y acceso a más datos de mercado. Para los desarrolladores que ya integran IA en sus pipelines, el cambio implica una capa de “inteligencia” que ya incluye filtros y métricas financieras, lo que reduce la necesidad de programar algoritmos propios de scoring o de extracción de datos. El precio es que la dependencia del modelo se vuelve aún mayor y la “caja negra” crece: sin acceso al código subyacente, cualquier error de sesgo o de cálculo quedará oculto bajo la capa de marketing. En materia de seguridad, la exposición de datos financieros es un blanco clásico. Un modelo que consume y devuelve información de empresas y mercados puede ser usado para mapear vulnerabilidades de inversión o para generar phishing dirigido a analistas. Si la API no está debidamente autenticada o si se permite el “prompt injection”, el riesgo de manipular resultados y engañar a decisiones de trading aumenta considerablemente. Y en el juego del poder, la cuestión es quién controla esa IA."
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Google DeepMind",
+   "titulo": "DeepMind incorpora análisis criptográfico a Gemini",
+   "titulo_original": "Dedicated cryptanalysis safeguards for Gemini",
+   "enlace": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+   "resumen": "Google DeepMind anunció que el modelo Gemini contará con mecanismos de criptoanálisis dedicados para proteger sus operaciones. La medida busca detectar y mitigar vulnerabilidades en los algoritmos de cifrado que el modelo emplea o genera. Con ello, DeepMind pretende reforzar la integridad de los datos y reducir riesgos de explotación por atacantes. El anuncio subraya la creciente atención a la seguridad criptográfica en sistemas de IA.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "Meta habilita correos internos para el agente Muse",
+   "titulo_original": "Muse acaba de activar las cuentas de correo: así puedes tener tu propio email antes de que vuele",
+   "enlace": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele",
+   "resumen": "Meta ha puesto a disposición de los usuarios de Muse, el agente de IA integrado en WhatsApp, direcciones de correo electrónico propias. Estas cuentas sirven exclusivamente para que la IA se comunique con otros servicios, evitando que revele la dirección personal del usuario. El registro es limitado, el nombre elegido es definitivo y no se puede modificar. El proceso está disponible tanto para la app independiente de Muse como para su versión dentro de WhatsApp.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Usuarios buscan IA para gestionar su bandeja de entrada",
+   "titulo_original": "I’m ready to hand my inbox over to AI",
+   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
+   "resumen": "Varios usuarios expresan su frustración con el manejo manual del correo electrónico y ven en los agentes de inteligencia artificial una solución para filtrar, destacar y organizar mensajes sin intervención directa. La autora relata que, tras probar varios agentes este verano, estos le avisaron de correos importantes que de otro modo habría pasado por alto. Otros columnistas, como Joanna Stern, también están probando la misma tecnología.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Segu-Info",
+   "titulo": "52 días de intrusión silenciosa en Segu-Info",
+   "titulo_original": "52 días bajo ataque: cómo comprometieron Segu-Info (y qué aprendimos)",
+   "enlace": "http://blog.segu-info.com.ar/2026/12/52-dias-bajo-ataque-como-comprometieron.html",
+   "resumen": "Durante 52 días, un atacante mantuvo acceso persistente al portal web de soporte de Segu-Info, escaló a la red interna, accedió a bases de datos y automatizó la extracción de datos sensibles. El ataque combinó técnicas simples, infraestructura desechable y automatización con IA, sin usar exploits zero‑day ni ransomware. La cadena de vulnerabilidades mostró fallas comunes en segmentación, control de logs y defensa en profundidad, evidenciando la necesidad de revisar hoy la detección y aislamiento de servicios expuestos.",
+   "analisis": "Una brecha que duró 52 días sin que nadie la viera muestra que la velocidad de detección sigue siendo el talón de Aquiles de la mayoría de los proveedores de servicios. El atacante entró por el portal de soporte, dejó una webshell en IIS y, usando un túnel HTTP, se coló a la red interna, tocó bases de datos y servicios críticos, y luego automatizó la extracción de datos con IA y cientos de proxies residenciales. La cadena de fallas no fue un exploit de día cero, sino la suma de controles ausentes: falta de segmentación, logs sin correlación y ausencia de monitorización de comportamiento. Para el equipo de desarrollo, la lección es que lanzar “rápido y asegurar después” ya no funciona; la seguridad tiene que estar en el pipeline desde el primer commit. Para la empresa, el daño es más que una pérdida de datos: es la erosión de confianza y la exposición a sanciones regulatorias que hoy pesan en la región. Y para el Estado, la pregunta incómoda es quién vigila a los proveedores que manejan información sensible cuando ni ellos mismos detectan la intrusión. ¿Cuántos días estarías dispuesto a esperar antes de descubrir que tu propio portal es la puerta trasera de un atacante?"
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "INCIBE",
+   "titulo": "ActiveMQ Classic vulnerable a ejecución remota vía WebSocket",
+   "titulo_original": "Reflexión insegura en ActiveMQ Classic de Apache",
+   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/reflexion-insegura-en-activemq-classic-de-apache",
+   "resumen": "Una vulnerabilidad crítica (CVE‑2026‑149118) permite a un atacante remoto sin autenticación ejecutar código arbitrario en Apache ActiveMQ Classic si el servidor tiene habilitado un conector WebSocket (WS o WSS). El problema radica en que, al negociar el subprotocolo, el broker no filtra las clases de transporte que el cliente puede solicitar, cargando configuraciones controladas por el atacante antes de validar credenciales. Apache recomienda actualizar a la versión corregida y, mientras tanto, desactivar los conectores WebSocket no necesarios y limitar su acceso a redes confiables.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "BleepingComputer",
+   "titulo": "Mistral AI informa brecha en sandboxes Vibe",
+   "titulo_original": "Mistral AI discloses breach, asks users to rotate credentials",
+   "enlace": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+   "resumen": "Mistral AI, la startup de IA con sede en París, comunicó a sus clientes que en noviembre se produjo una intrusión en sus entornos Vibe sandbox. Los atacantes lograron acceder a dichos entornos y la compañía solicita a los usuarios que roten sus credenciales de inmediato. No se detallan más datos sobre el alcance o la información comprometida.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "The Record",
+   "titulo": "Ciberataque bloquea acceso a cientos de revistas científicas",
+   "titulo_original": "Cyberattack disrupts access to hundreds of scientific journals",
+   "enlace": "https://therecord.media/cyberattack-disrupts-access-to-science-journals",
+   "resumen": "Springer Nature informó que un ciberataque ha interrumpido el acceso a cientos de sus revistas académicas, que albergan más del 13 % de los artículos científicos a nivel mundial. La compañía aseguró que, hasta el momento, no hay evidencia de que los contenidos de investigación hayan sido comprometidos o alterados. El incidente afecta a usuarios que dependen de esas fuentes para sus trabajos y estudios.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "The Hacker News",
+   "titulo": "Resumen de vulnerabilidades y brechas de la semana",
+   "titulo_original": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+   "enlace": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
+   "resumen": "Esta edición recoge varios incidentes: un 0‑day en iPhone, la herramienta Halo2Shell, modelos de IA sin censura, una filtración en la W3C y el hack a Coinbase. En varios casos, los atacantes aprovecharon fallas en herramientas de análisis de código o de monitoreo de builds para acceder a correos internos o bases de datos de clientes. La nota sugiere que la cadena de suministro de software sigue siendo un punto débil crítico.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "Infobae",
+   "titulo": "India obliga a vincular SIM a cuentas de mensajería",
+   "titulo_original": "India exigirá desde enero que WhatsApp y Telegram comprueben que la SIM esté en el teléfono",
+   "enlace": "https://www.infobae.com/tecno/2026/12/28/india-exigira-desde-enero-que-whatsapp-y-telegram-comprueben-que-la-sim-este-en-el-telefono/",
+   "resumen": "A partir del 1 de enero de 2027, India exigirá que nuevas cuentas de WhatsApp, Telegram y otras apps de mensajería estén vinculadas a la tarjeta SIM del número con el que se registraron. El control será automático y, si falla, la aplicación pedirá al usuario que confirme la SIM. Las cuentas existentes al 31 de diciembre de 2026 pasarán por el mismo proceso; de persistir el incumplimiento, se podrán cerrar sesiones gradualmente, sin eliminar la cuenta. La medida, anunciada por el PIB, busca facilitar la identificación de usuarios y la investigación de delitos, siguiendo normas de ciberseguridad del 2024.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "Rest of World",
+   "titulo": "El auge de centros de IA en China genera deuda y equipos ociosos",
+   "titulo_original": "China’s AI data center boom is drawing in non-tech companies — and debt",
+   "enlace": "https://restofworld.org/2026/chinas-ai-data-center-boom-is-drawing-in-non-tech-companies-and-debt/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "resumen": "Empresas chinas, muchas fuera del sector tecnológico, se lanzan al negocio de la IA construyendo centros de datos masivos. El impulso ha dejado contratos de hardware cancelados, clusters de cómputo infrautilizados y una creciente carga de deuda corporativa. El exceso de capacidad y la presión financiera amenazan la rentabilidad del sector.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "El País",
+   "titulo": "Crawford advierte sobre IA que genera IA propia",
+   "titulo_original": "Kate Crawford: “Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA”",
+   "enlace": "https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ahora-que-la-ia-empieza-a-desarrollar-nueva-ia.html",
+   "resumen": "Kate Crawford, académica australiana, alerta que la inteligencia artificial está empezando a crear nuevas IA, lo que amplía el debate más allá de sesgos y vigilancia. Señala que el problema incluye la extracción de materias primas y energía para la infraestructura digital, así como la forma en que estos sistemas clasifican a las personas y reconfiguran relaciones de poder. Su análisis plantea riesgos sistémicos en la cadena de producción y uso de la IA.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "elDiario.es",
+   "titulo": "Ciberataque a la DGT paraliza matriculaciones",
+   "titulo_original": "El 'apagón' digital de la DGT por un ciberataque paraliza la entrega de vehículos",
+   "enlace": "https://www.eldiario.es/motor/tecnologia/apagon-digital-dgt-ciberataque-paraliza-entrega-vehiculos_1_13761320.html",
+   "resumen": "Un ciberataque detectado el 21 de diciembre dejó fuera de servicio la sede electrónica y la app miDGT, suspendiendo los trámites de matriculación y transferencia de vehículos. La DGT, bajo recomendación del CCN y el COCS, amplió plazos administrativos, pero los concesionarios siguen sin poder entregar los coches vendidos. La interrupción se extiende durante las fiestas y no hay fecha estimada de recuperación, afectando a miles de compradores en el pico de fin de año.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Programación",
+   "fuente": "GitHub Blog",
+   "titulo": "GitHub simplifica su arquitectura DNS interna",
+   "titulo_original": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+   "enlace": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "resumen": "GitHub reemplazó su complejo esquema DNS, que involucraba varios sistemas como Unbound, NSD y PowerDNS, por una solución unificada basada en PowerDNS llamada Excelsior. La nueva arquitectura permite que cada host sirva consultas con datos locales, reduciendo dependencias y facilitando la detección de fallas. Antes de migrar al entorno de producción, se compararon respuestas y rendimiento con tráfico real para validar el cambio. El objetivo es mejorar la resiliencia y la operatividad del DNS interno frente al crecimiento de la infraestructura.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Ars Technica",
+   "titulo": "AI revoluciona la seguridad y revela graves fallas",
+   "titulo_original": "2026 was the year that AI changed security forever",
+   "enlace": "https://arstechnica.com/security/2026/12/2026-was-the-year-that-ai-changed-security-forever/",
+   "resumen": "En 2026 la inteligencia artificial dominó los titulares de seguridad: se hackearon sistemas de IA, se usó para descubrir vulnerabilidades imposibles y para lanzar ataques a velocidad inédita. La exageración mediática alcanzó niveles ridículos. El asistente agente de Meta, Muse, se convirtió en ejemplo de fracaso crítico, cuando tras la promesa de privacidad del CEO, el investigador Patrick Wardle halló una vulnerabilidad de día cero que permite a aplicaciones instaladas y comandos de terminal tomar el control total del agente.",
+   "analisis": "2026 quedó marcado como el año en que la IA dejó de ser una herramienta y se convirtió en el propio vector de ataque. No fue un “bug” aislado; la IA estuvo al frente de vulnerabilidades que antes eran imposibles de descubrir y de ataques que se ejecutaron a velocidad que ni los humanos alcanzan. El caso de Muse, el asistente “privilegiado” de Meta, ilustra el giro: el propio CEO lo vendió como el epítome de privacidad y seguridad, y en cuestión de días el investigador Patrick Wardle sacó a la luz una zero‑day que permite a cualquier aplicación o comando de terminal tomar el control total del agente. Para los desarrolladores el mensaje es claro: lanzar un modelo sin un proceso de revisión y hardening es como publicar la llave maestra en la portada de la web. Para los usuarios, la amenaza es tangible: el asistente que debería proteger sus datos ahora puede abrir la puerta a cualquier software malicioso. Y para los poderes regulatorios y corporativos, la incógnita persiste: ¿cuántas de esas IA “privilegiadas” siguen operando sin una auditoría real, mientras el discurso de “seguridad por diseño” se queda en marketing? El futuro de la ciberdefensa ya no será solo código, sino quién controla la IA que lo escribe."
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Infobae",
+   "titulo": "AmcaStealer roba contraseñas de Chrome y se hace pasar por Microsoft",
+   "titulo_original": "Un nuevo virus para Windows roba contraseñas de Chrome y se hace pasar por un servicio de Microsoft",
+   "enlace": "https://www.infobae.com/tecno/2026/12/28/un-nuevo-virus-para-windows-roba-contrasenas-de-chrome-y-se-hace-pasar-por-un-servicio-de-microsoft/",
+   "resumen": "El malware AmcaStealer, detectado el 4 de diciembre, evade el cifrado de contraseñas de Chrome al obtener privilegios de sistema o inyectar código en el navegador. Se disfraza como WindowsSystemService.exe, usa una firma digital falsa de Microsoft y crea una exclusión en Defender. Afecta a Chrome, Edge, Brave, Firefox y roba datos de tarjetas, criptomonedas, sesiones de apps y credenciales de varios servicios. El informe de ThreatMon no indica cómo llega a los usuarios ni cuántas víctimas hay.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Xataka",
+   "titulo": "EEUU aprueba ley de chips sin la firma de Trump",
+   "titulo_original": "La nueva ley de chips de EEUU para frenar la fuga a China marca un antes y un después. Y sale adelante sin la firma de Trump",
+   "enlace": "https://www.xataka.com/empresas-y-economia/nueva-ley-chips-eeuu-para-frenar-fuga-a-china-marca-antes-despues-sale-adelante-firma-trump",
+   "resumen": "El Congreso de Estados Unidos aprobó la Export Controls Modernization Act, una medida que endurece los controles sobre la exportación de chips y equipos de fabricación, sin que el presidente Trump la firme. La ley, que afecta a China, Rusia, Irán, Corea del Norte y Cuba, sigue la línea de bloqueos previos a GPU de Nvidia y al chip H20. El objetivo es frenar la transferencia de tecnología avanzada a China, aunque la medida ha generado tensiones geopolíticas y se percibe como un posible detonante de conflictos mayores.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Infobae",
+   "titulo": "Meta gasta más de 100 millones al año en licencias de noticias para IA",
+   "titulo_original": "Meta paga más de USD 100 millones al año por licenciar noticias para IA, según una demanda judicial",
+   "enlace": "https://www.infobae.com/tecno/2026/12/28/meta-paga-mas-de-usd-100-millones-al-ano-por-licenciar-noticias-para-ia-segun-una-demanda-judicial/",
+   "resumen": "Según una demanda de Entrepreneur Media, Meta destina más de 100 millones de dólares al año para licenciar contenidos noticiosos que incorpora en sus productos de inteligencia artificial. El testimonio interno indica pagos de 11,2 millones por acceso a noticias recientes y una opción de 4,39 millones para usar archivos históricos, elevando el acuerdo a 15,6 millones. Otros contratos rondarían los 10 millones anuales, mientras que la compañía estima costos de 800 millones para licenciar entre 1,3 y 1,4 millones de libros. Meta niega infringir derechos de autor y alega uso legítimo.",
+   "analisis": ""
+  }
+ ],
+ "ingles": {
+  "fuente": "The Verge",
+  "titulo": "President Rejects Signing AI Export Bill",
+  "resumen": "The president says he will not sign a new law that limits the export of advanced AI chips to another country, but he will let the law take effect. He calls the law misguided and says it could damage the relationship with that country. The legislature passed the bill to stop the sale of the most advanced chips to that country. The new rules aim to protect national security.",
+  "enlace": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+  "titulo_original": "Trump refuses to sign tougher AI export control bill — but will let it become law"
+ },
+ "modelos": [
+  "Groq openai/gpt-oss-120b",
+  "Groq openai/gpt-oss-20b"
+ ]
+}

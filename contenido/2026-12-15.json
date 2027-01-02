@@ -1,0 +1,194 @@
+{
+ "piezas": [
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "Veteranos de IA critican a Altman y Amodei por doble discurso",
+   "titulo_original": "\"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei",
+   "enlace": "https://www.xataka.com/robotica-e-ia/tecnologia-muy-poderosa-puede-que-nos-mate-les-quite-trabajo-expertos-ia-discrepan-altman-amodei",
+   "resumen": "Investigadores de larga trayectoria como Michael I. Jordan y Yann LeCun acusaron a los directivos de OpenAI y Anthropic de usar la IA para beneficio propio mientras piden frenar su avance. En la AI Frontiers Summit 2026, Jordan denunció la hipocresía de Sam Altman y Dario Amodei, y LeCun calificó su campaña de marketing como la más estúpida. Ambos señalaron la contradicción entre los avisos de riesgo y el lanzamiento continuo de modelos más potentes.",
+   "analisis": "Los laboratorios de IA siguen vendiendo la misma paradoja: “es una tecnología poderosa, pero podría matarnos y quitarnos el trabajo”. Jordan y LeCun no se callan: recuerdan que la IA no nació en Altman ni en Amodei, sino en décadas de investigación académica. El hecho de que los CEOs lancen modelos más potentes justo después de advertir sobre sus riesgos muestra una desconexión entre discurso y acción, y deja claro que el control de la innovación sigue en manos de unos pocos que pueden decidir el ritmo del mercado. Desde el punto de vista de la seguridad, esa actitud alimenta una carrera armamentista de capacidades sin una supervisión ética consolidada, lo que aumenta la superficie de ataque y la probabilidad de que una IA mal alineada cause daño real. En el tablero de poder, la narrativa de “frenar o acelerar” sirve más a la marca que a la política pública: los directivos usan la alarma como marketing mientras sus empresas crecen con modelos cada vez más capaces. La pregunta que queda es: ¿cuántas promesas de regulación pueden sobrevivir al próximo lanzamiento de un modelo que, de hecho, los deja aún más expuestos?"
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "OpenAI lanza Skydive: ChatGPT controla tu Mac 17 veces más rápido",
+   "titulo_original": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+   "enlace": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+   "resumen": "OpenAI anunció una actualización importante para la aplicación de escritorio de ChatGPT en macOS, bajo el nombre Skydive. El nuevo módulo, basado en el modelo GPT‑6.1 Terra, permite que la IA interactúe con el sistema operativo, haga clic en aplicaciones, edite archivos y navegue en el navegador con una velocidad 17 veces superior a la versión anterior. La compañía afirma que esta capacidad reduce drásticamente el tiempo necesario para completar tareas, siguiendo la tendencia de otras firmas que ya ofrecen funciones de control de equipos mediante IA.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "ZDNet",
+   "titulo": "Apple pospone Siri Recap y Live Rewind por retroalimentación",
+   "titulo_original": "Apple just delayed Siri Recap and Live Rewind release to ‘address feedback’",
+   "enlace": "https://www.zdnet.com/innovation/apple-siri-recap-live-recall-release-delayed/",
+   "resumen": "Apple anunció que los nuevos modos Siri Recap y Live Rewind no saldrán este año. La decisión se tomó después de recibir críticas y sugerencias de usuarios y desarrolladores. La compañía indica que el retraso permitirá ajustar la funcionalidad y la privacidad de estas características siempre activas. No se ha especificado una nueva fecha de lanzamiento.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "OpenAI",
+   "titulo": "OpenAI y NORAD añaden IA a la pista de Santa",
+   "titulo_original": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+   "enlace": "https://openai.com/index/norad-tracks-santa-2026",
+   "resumen": "OpenAI se asoció con NORAD para enriquecer la tradicional página “NORAD Tracks Santa” con tres actividades interactivas. Los usuarios pueden vestir a un elfo, diseñar un juguete y reescribir una historia navideña usando herramientas de IA. La iniciativa busca combinar la magia de la temporada con la generación de contenido automatizado, ampliando la experiencia de seguimiento del trineo.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Hugging Face",
+   "titulo": "Hugging Face lanza Programmatic Inference",
+   "titulo_original": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+   "enlace": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+   "resumen": "Hugging Face presentó Programmatic Inference, una herramienta que traduce peticiones de IA en código ejecutable que verifica sus propios resultados. La solución compila las consultas en programas auto‑verificables, facilitando la integración de modelos en flujos de trabajo automatizados. Busca reducir errores de interpretación y mejorar la trazabilidad de las inferencias, aunque aún depende de la correcta definición de las reglas de verificación.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "Xataka",
+   "titulo": "Nueva caída de Microsoft 365 por fallos en Azure Front Door y DNS",
+   "titulo_original": "Microsoft 365 vuelve a estar caído: el fallo con Azure se lleva por delante el servicio en Europa",
+   "enlace": "https://www.xataka.com/servicios/microsoft-365-vuelve-a-estar-caido-fallo-azure-se-lleva-delante-servicio-europa",
+   "resumen": "Menos de nueve horas después de mitigar una interrupción previa, Azure volvió a presentar problemas en su capa de enrutamiento Front Door y en Azure DNS, afectando a Microsoft Teams, OneDrive, SharePoint y las versiones web de Office en Europa. Los usuarios experimentan dificultades para acceder a conversaciones, reuniones, archivos y documentos. Microsoft redirigió el tráfico a una infraestructura alternativa y reportó mejoras, pero aún no ha cerrado la incidencia ni identificado su causa.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "Google Blog",
+   "titulo": "Google lanza Gemini Agent con capacidades avanzadas",
+   "titulo_original": "Meet the new Gemini agent, built to stay steps ahead",
+   "enlace": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+   "resumen": "Google anunció la incorporación de nuevas funciones de agente a Gemini Live, disponibles globalmente sin costo adicional. Además, el nuevo Gemini Agent se despliega en un conjunto de países seleccionados, ampliando su alcance y funcionalidades.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "NVIDIA Blog",
+   "titulo": "Invertir en datos y flujos para adaptar modelos de IA",
+   "titulo_original": "What Should Companies Invest in When AI Models Keep Getting Better?",
+   "enlace": "https://blogs.nvidia.com/blog/investing-when-models-keep-getting-better/",
+   "resumen": "A medida que los modelos de IA mejoran cada pocos meses, su valor depende de cuánto se adapten a los datos, tareas y flujos internos de cada empresa. La prioridad son los conocimientos, evaluaciones y procesos internos, que permiten afinar modelos abiertos para mayor precisión y menor costo. Las organizaciones deben definir claramente cada tarea, medir su desempeño y actualizar los modelos continuamente, como hace Shopify con su asistente Sidekick, para evitar la deriva y mantener la relevancia.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Segu-Info",
+   "titulo": "Explotación activa de NemesIIS en servidores IIS",
+   "titulo_original": "#NemesIIS: cómo comprobar la exposición de IIS y buscar explotación",
+   "enlace": "http://blog.segu-info.com.ar/2026/12/nemesiis-como-comprobar-la-exposicion.html",
+   "resumen": "Una vulnerabilidad crítica (CVE-2026-142748) en ASP.NET bajo IIS permite ejecutar código remoto sin autenticación. Microsoft la parcheó el 8 de diciembre, pero los atacantes ya estaban explotándola y siguen buscando \"machine keys\" para mantener acceso y potencialmente iniciar ransomware. La exposición afecta servidores con .NET Framework expuestos a Internet; ASP.NET Core no está impactado. CISA y varios equipos de seguridad confirmaron actividad desde el 9 de diciembre.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "INCIBE",
+   "titulo": "Incibe alerta sobre vulnerabilidades críticas en módulo NACEX para PrestaShop",
+   "titulo_original": "Múltiples vulnerabilidades en el módulo de NACEX para PrestaShop",
+   "enlace": "https://www.incibe.es/incibe-cert/alerta-temprana/avisos/multiples-vulnerabilidades-en-el-modulo-de-nacex-para-prestashop",
+   "resumen": "Incibe ha publicado cuatro vulnerabilidades encontradas en el módulo NACEX de PrestaShop, una de severidad crítica y tres de nivel medio. El hallazgo, realizado por Hugo Leal Vara de Greenlock Cybersecurity, incluye códigos CVSS v4.0 y clasificaciones CWE. El fabricante ya lanzó una versión corregida del plugin, que gestiona los envíos de tiendas online. Se recomienda a los administradores actualizar cuanto antes para mitigar los riesgos.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "The Record",
+   "titulo": "Capturan a presunto líder de Kazu ransomware en Marruecos",
+   "titulo_original": "Kazu ransomware suspect arrested in Morocco after US, New Zealand take down infrastructure",
+   "enlace": "https://therecord.media/ransomware-kazu-morocco-arrest",
+   "resumen": "Una supuesta figura clave del grupo de ransomware Kazu fue detenida en Marruecos tras una operación conjunta de autoridades estadounidenses y neozelandesas. Las fuerzas de seguridad lograron desmantelar la infraestructura que utilizaba la banda para distribuir el malware. La captura se produce después de varios meses de investigación internacional. No se han divulgado más detalles sobre cargos o posibles víctimas.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "The Hacker News",
+   "titulo": "Ataque SoftSeal usa falla de M365 para suplantar marcas",
+   "titulo_original": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
+   "enlace": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
+   "resumen": "Un grupo de atacantes se hizo pasar por más de cien marcas reconocidas, entre ellas GitHub, Cisco y American Airlines, aprovechando una vulnerabilidad en Microsoft 365 que permite eludir los controles de autenticación de correo. La campaña, denominada SoftSeal por Guardio, se detectó desde octubre de 2026 y ha generado el envío de decenas de millones de correos maliciosos que llegan directamente a las bandejas de entrada de los usuarios.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "Dark Reading",
+   "titulo": "Agencias estadounidenses sufren ataques IA con NemesIIS",
+   "titulo_original": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
+   "enlace": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
+   "resumen": "Un grupo ha lanzado una campaña contra agencias del gobierno de EE. UU. usando NemesIIS, una herramienta impulsada por IA. El ataque se apoya en el framework de pruebas de penetración Artex y explota una vulnerabilidad crítica de Microsoft que ha sido foco de varios incidentes recientes. Las entidades afectadas aún no han detallado el alcance del daño.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "El País",
+   "titulo": "IA permite ciberataques sin saber programar",
+   "titulo_original": "Lanzar un ciberataque sin saber programar: así permite la IA a cualquiera convertirse en ciberdelincuente",
+   "enlace": "https://elpais.com/tecnologia/2026-12-14/lanzar-un-ciberataque-sin-saber-programar-asi-permite-la-ia-a-cualquiera-convertirse-en-ciberdelincuente.html",
+   "resumen": "Investigadores suecos desactivaron una plataforma que emplea modelos de IA generativa, como DeepSeek, GLM y Gwen, para ejecutar ataques automatizados contra múltiples instituciones. La herramienta permite a usuarios sin conocimientos de programación lanzar campañas coordinadas y extraer datos personales de miles de ciudadanos. El hallazgo muestra que la accesibilidad de la IA abre la puerta a nuevos perfiles de ciberdelincuentes.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "elDiario.es",
+   "titulo": "URW usa IA para rastrear ropa y subir alquileres",
+   "titulo_original": "El dueño de los centros comerciales Parquesur o La Maquinista planea rastrear con IA la ropa de los clientes para subir alquileres",
+   "enlace": "https://www.eldiario.es/tecnologia/dueno-centros-comerciales-parquesur-maquinista-planea-rastrear-ia-ropa-clientes-subir-alquileres_1_13727916.html",
+   "resumen": "Unibail‑Rodamco‑Westfield (URW) está probando un sistema de inteligencia artificial que, a través de sus cámaras de seguridad, sigue a los visitantes de sus centros comerciales identificándolos por la ropa que llevan. La herramienta, desarrollada por la francesa Digeiz, genera datos de flujos, tiempos de estancia y recorridos entre tiendas, que URW usa para negociar alquileres más altos, con un incremento medio del 14 % según el CEO. La empresa asegura que no emplea reconocimiento facial, solo análisis de colores y formas de la vestimenta, y planea desplegar la tecnología en sus 65 centros para 2028.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "Infobae",
+   "titulo": "Farmacéuticas alquilan clones de IA de médicos estadounidenses",
+   "titulo_original": "Médicos de Estados Unidos cobran por entrenar clones de IA que las farmacéuticas usan para estudios de mercado",
+   "enlace": "https://www.infobae.com/tecno/2026/12/14/medicos-de-estados-unidos-cobran-por-entrenar-clones-de-ia-que-las-farmaceuticas-usan-para-estudios-de-mercado/",
+   "resumen": "Startups estadounidenses están pagando a médicos para que entrenen réplicas de inteligencia artificial que imitan sus decisiones clínicas. Estas IA se venden a farmacéuticas, que las usan en encuestas de mercado en lugar de entrevistar a los profesionales reales. Brox, una de esas empresas, ha reclutado a más de mil médicos, principalmente oncólogos y dermatólogos, y cobra a Pfizer dos millones de dólares al año por acceso premium. Los clones se crean a partir de entrevistas y conversaciones con agentes de IA, aunque estudios preliminares indican que su desempeño no supera mucho al de modelos genéricos basados en datos demográficos.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Hipertextual",
+   "titulo": "OpenAI lanza Skydive, IA que controla tu Mac por voz y texto",
+   "titulo_original": "OpenAI presenta una IA que maneja tu Mac como si fuera una persona",
+   "enlace": "https://hipertextual.com/inteligencia-artificial/openai-skydive-que-es-como-funciona/",
+   "resumen": "OpenAI presentó Skydive, una nueva interfaz dentro de la app de ChatGPT para macOS que permite a la IA manipular el cursor, hacer clic, escribir y cambiar entre aplicaciones usando lenguaje natural, tanto hablado como escrito. La herramienta promete ejecutar tareas comunes como organizar archivos o gestionar el calendario a una velocidad mayor que versiones anteriores, aunque sigue dependiendo de la respuesta de las aplicaciones. Skydive muestra anotaciones visuales en pantalla y permite al usuario retomar el control en cualquier momento.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Wired en español",
+   "titulo": "Exdirectora de CISA pide regulación de IA ante creciente ciberamenaza",
+   "titulo_original": "La exdirectora de ciberseguridad de EE UU pide regular la IA antes de que los ataques escalen",
+   "enlace": "https://es.wired.com/articulos/la-exdirectora-de-ciberseguridad-de-ee-uu-pide-regular-la-ia-antes-de-que-los-ataques-escalen",
+   "resumen": "Jen Easterly, quien fuera directora de la Agencia de Seguridad de Infraestructura y Ciberseguridad de EE UU, concedió una entrevista a Wired en la que advierte que los ataques informáticos, las interrupciones de servicio y el temor generalizado están en aumento. Señala que la inteligencia artificial está siendo explotada por actores malintencionados y que, sin una regulación clara, la escala de los incidentes podría crecer rápidamente. Propone que los gobiernos establezcan normas y marcos de responsabilidad para el desarrollo y uso de IA en contextos críticos.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Xataka",
+   "titulo": "OpenAI lanza Skydive, agente de escritorio para ChatGPT",
+   "titulo_original": "OpenAI acaba de dar uno de los mayores saltos desde ChatGPT: Skydive (de momento, lejos de Europa)",
+   "enlace": "https://www.xataka.com/robotica-e-ia/openai-acaba-dar-uno-mayores-saltos-chatgpt-skydive-momento-lejos-europa",
+   "resumen": "OpenAI presentó Skydive, una nueva funcionalidad que permite a ChatGPT controlar aplicaciones de escritorio en macOS mediante voz o texto, con transmisión continua de vídeo del escritorio y audio en tiempo real. El agente, basado en GPT‑6.1 Terra, actúa mientras el usuario formula la petición, reduciendo la latencia respecto a versiones anteriores que requerían capturas de pantalla. El despliegue inicial excluye a usuarios de ChatGPT Pro en España, aunque se menciona una excepción. Para usarlo se habilita un ícono junto al perfil, se conceden permisos de pantalla y micrófono, y se puede iniciar desde el Dock o con un atajo.",
+   "analisis": "OpenAI lanza Skydive, la versión de ChatGPT que “ve” y “escucha” tu escritorio en tiempo real. El truco está en una transmisión continua de vídeo del escritorio y en la ingestión directa del audio, en vez de pedir capturas de pantalla a cada paso. Para el programador eso significa que ya no hay que diseñar APIs de estado; el modelo interpreta el UI como lo haría un humano, lo que abre la puerta a automatizaciones más fluidas, pero también a una dependencia de permisos cada vez más amplios. Desde la seguridad, la exposición es inmediata: conceder acceso a pantalla, micrófono y control de teclado/ratón a un modelo basado en la nube es un punto de entrada que cualquier vulnerabilidad en la cadena – credenciales, token de acceso o la propia IA – puede explotar. No es la primera vez que una herramienta de “asistente” se convierte en vector de ataque; la historia de Claude y Operator lo muestra. En el plano del poder, la exclusión de usuarios de ChatGPT Pro en España revela un juego de distribución geopolítica: el mismo producto que promete democratizar la interacción con la máquina se reserva para mercados “más rentables”. Mientras tanto, la capacidad de manipular interfaces sin tocar el ratón refuerza la dependencia de proveedores externos, lo que plantea preguntas sobre soberanía digital. ¿A quién le conviene que una IA tenga el control visual y auditivo de tu PC?"
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Ars Technica",
+   "titulo": "Ataques masivos a vulnerabilidad crítica de IIS tras parcheo",
+   "titulo_original": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+   "enlace": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+   "resumen": "Una falla en IIS, catalogada como CVE‑2026‑142748 y calificada con 9.8/10, sigue siendo explotada pese al parche de Microsoft. Investigadores de Huntress detectaron más de 3.000 servidores en 2.724 organizaciones comprometidos, incluyendo alrededor de 90 sitios .gov y 600 webshells en entornos gubernamentales, educativos y de salud. La recomendación es considerar comprometidos los servidores que no aplicaron el parche en las primeras horas tras su publicación.",
+   "analisis": ""
+  }
+ ],
+ "ingles": {
+  "fuente": "Google Blog",
+  "titulo": "New AI Assistant Arrives with Advanced Features",
+  "resumen": "A new AI assistant is now available worldwide for free. It can understand and respond to user requests in real time. The assistant works in a live chat format, helping with many tasks. It is being released in selected regions first, then to more users later. The goal is to keep the assistant one step ahead of user needs.",
+  "enlace": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+  "titulo_original": "Meet the new Gemini agent, built to stay steps ahead"
+ },
+ "modelos": [
+  "Groq openai/gpt-oss-120b"
+ ]
+}

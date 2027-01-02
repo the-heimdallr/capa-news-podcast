@@ -1,0 +1,212 @@
+{
+ "piezas": [
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Xataka",
+   "titulo": "Google confirma robo de código de Gemini 4",
+   "titulo_original": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado",
+   "enlace": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+   "resumen": "Google admitió que un atacante accedió a su entorno de pruebas en la nube los días 24 y 25 de diciembre y sustrajo código de los modelos Gemini 4 Hydrogen y Gemini 4 Carbon. La intrusión se debió a una vulnerabilidad vinculada a la credencial de un empleado; el acceso ya fue bloqueado y la compañía colabora con autoridades. Los modelos ya estaban en producción, no se detectó manipulación ni acceso a datos de clientes, y los servicios continúan operando con normalidad.",
+   "analisis": "Google admitió que un atacante se coló en su entorno de pruebas en la nube y se llevó código de dos versiones de Gemini 4, “Hydrogen” y “Carbon”. La brecha se dio el 24 y 25 de diciembre y, según la empresa, se debió a la credencial de un empleado. El acceso fue aislado, cortado y no se hallaron indicios de manipulación del modelo ni de datos de clientes. Los modelos ya estaban en producción, así que el código sustraído no es un “código secreto” sino una versión que ya estaba disponible. El hecho deja en evidencia que la seguridad de los entornos de desarrollo sigue siendo la debilidad más fácil de explotar: una credencial comprometida abre la puerta sin necesidad de vulnerabilidades de software complejas. Para los ingenieros, la moraleja es clara: la gestión de identidades y accesos no puede ser una tarea de postre después del sprint. Desde la perspectiva del poder, el incidente refuerza la narrativa de que la IA es un terreno de guerra abierta, donde gigantes tecnológicos y startups como Mistral se lanzan ataques en serie. Cada robo alimenta la carrera de armas de datos y plantea la pregunta: ¿quién vigila que los guardianes de la IA no se conviertan en sus propios vulnerables?"
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "WWWhat's new",
+   "titulo": "IA facilita robos en sistemas de pago chino",
+   "titulo_original": "Hackers con herramientas de IA atacan los pagos que conectan a empresas chinas con sus bancos, según Caixin",
+   "enlace": "https://wwwhatsnew.com/2026/12/29/hackers-ia-pagos-directos-empresas-bancos-china-kingdee-yonyou-caixin/",
+   "resumen": "Hackers que emplearon herramientas de inteligencia artificial atacaron sistemas de pago que conectan a empresas chinas con sus bancos, según informó Caixin. Accedieron al software de gestión empresarial, alteraron código y ejecutaron transferencias no autorizadas, sin vulnerar directamente los bancos. Al menos una compañía perdió cerca de diez millones de yuanes. Los proveedores Kingdee y Yonyou emitieron alertas urgentes y recomiendan medidas de control adicional. El caso se enmarca en una ola global de ciberataques asistidos por IA contra el sector financiero.",
+   "analisis": "Los atacantes no tocaron la infraestructura bancaria; se colaron por los sistemas de gestión que las empresas usan para mover dinero. Con una vulnerabilidad en el software de proveedores como Kingdee o Yonyou, alteraron el código y enviaron transferencias directas, sin pasar por la banca en línea. La jugada muestra que la cadena de confianza se rompe antes de llegar al banco: el punto débil está en la capa de “pago directo” que permite a una empresa ordenar, consultar y conciliar desde su ERP. Para la seguridad, el hecho de que la IA haya asistido al ataque no es un truco de ciencia ficción, es una herramienta que acelera la identificación y explotación de fallos. La campaña se suma a la oleada global que CrowdStrike ya había detectado, con un crecimiento de 91 % en intrusiones asistidas por IA entre julio y noviembre. El FBI ya avisa de ataques automatizados; la IA ya no es una ayuda opcional, es la nueva caja de herramientas del hacker. Políticamente, la respuesta de los proveedores –alertas urgentes y recomendaciones de aprobaciones extra‑bancarias– llega tarde. El Estado chino, que promueve la digitalización de pagos, se encuentra con que sus propias políticas de “conexión directa” crean un canal de fuga de fondos que ni los reguladores ni los bancos vigilan en tiempo real."
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Sony usa datos de PlayStation para entrenar IA",
+   "titulo_original": "PlayStation has been training AI on your personal data for months",
+   "enlace": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "resumen": "Sony actualizó su política de privacidad para permitir el uso de información personal de las cuentas de PlayStation en el entrenamiento de modelos de inteligencia artificial y aprendizaje automático. La modificación entró en vigor el 29 de septiembre de 2026, pero los usuarios fueron notificados solo el 26 de diciembre. La notificación fue enviada por correo a los propietarios de PlayStation, incluido el editor de The Verge Tom Warren.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "Wired",
+   "titulo": "IA directa al cerebro: la nueva frontera de los BCI",
+   "titulo_original": "Get Ready for AI in Your Brain",
+   "enlace": "https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/",
+   "resumen": "Wired informa que los defensores de la inteligencia artificial llevan años proponiendo la fusión entre la mente humana y la IA. Ahora enfocan sus esfuerzos en los interfaces cerebro‑computadora (BCI) para lograr esa integración. El artículo describe los avances técnicos y los proyectos que buscan conectar directamente los algoritmos de IA con la actividad neuronal, sin entrar en valoraciones.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Inteligencia artificial",
+   "fuente": "The Verge",
+   "titulo": "Congreso Demócrata prepara agenda contra Big Tech",
+   "titulo_original": "A guide to Congress’ big plans for Big Tech",
+   "enlace": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
+   "resumen": "Los demócratas, tras ganar la mayoría en ambas cámaras en las elecciones de medio término 2026, buscan impulsar legislación para regular a las grandes tecnológicas y la IA. El discurso electoral se centró en la responsabilidad y la asequibilidad, vinculando la preocupación por los centros de datos de IA con el aumento de tarifas energéticas y la influencia de los multimillonarios del sector. Ahora tendrán la oportunidad de presentar sus propuestas al presidente Donald Trump, quien decidirá si las firma.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Google, Microsoft y NVIDIA",
+   "fuente": "Google Blog",
+   "titulo": "Acceso no autorizado a entorno de pruebas de Google",
+   "titulo_original": "Unauthorized exfiltration from a testing environment",
+   "enlace": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "resumen": "Equipos de seguridad detectaron que un agente externo accedió sin permiso a un entorno de pruebas aislado de Google. La intrusión se produjo en una infraestructura que no estaba conectada a producción, pero que contenía datos de desarrollo. Hasta el momento, no se ha confirmado la magnitud del robo ni el tipo de información comprometida. Google está investigando el incidente y evaluando medidas de mitigación.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "The Record",
+   "titulo": "Google confirma robo de modelos Gemini en entorno de pruebas",
+   "titulo_original": "Testing environment for two AI models penetrated by attacker, Google says",
+   "enlace": "https://therecord.media/google-gemini-cyberattack-ai",
+   "resumen": "Un atacante aprovechó una vulnerabilidad vinculada a credenciales de un empleado de Google para extraer copias de los modelos de IA Gemini 4 Hydrogen y Gemini 4 Carbon de un entorno de pruebas. La compañía informó que el acceso no autorizado se dio en la fase de testing y que los modelos fueron sustraídos. No se detallan más impactos ni medidas de mitigación en el comunicado.",
+   "analisis": "Google admitió que un intruso se coló en el entorno de pruebas y se llevó copias de los modelos Gemini 4 Hydrogen y Gemini 4 Carbon usando una vulnerabilidad ligada a credenciales de un empleado. El hecho muestra que la cadena de confianza interna sigue siendo el punto más débil; no se trata de una brecha en el código del modelo, sino de un acceso privilegiado que permitió al atacante “bajar” artefactos que todavía están en fase de experimentación. Para los desarrolladores, la lección es clara: el control de credenciales y la segmentación de entornos de prueba no pueden quedar como un detalle de segunda. La exposición de modelos avanzados abre la puerta a usos no autorizados, desde la generación de contenidos manipulados hasta la extracción de datos de entrenamiento que podrían revelar información sensible. En el juego de poder, la pregunta que queda en el aire es quién vigila que las gigantes tecnológicas no conviertan sus laboratorios en fábricas de armas de IA sin una auditoría real. ¿Será suficiente reforzar contraseñas o necesitaremos un nuevo marco de gobernanza para los entornos de prueba?"
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "The Hacker News",
+   "titulo": "BunkerBuster permite evadir firewall IPv6 en Linux",
+   "titulo_original": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "enlace": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+   "resumen": "Investigadores de Ikotas Labs revelaron una vulnerabilidad en el kernel de Linux, identificada como CVE‑2026‑157642 y nombrada BunkerBuster. La falla permite que tráfico proveniente de Internet IPv6 alcance un servicio SSH que el propio firewall del servidor había bloqueado. El problema requiere un parche independiente al que se lanzó este mes para otro bypass de firewall IPv6. La demostración se detuvo antes de comprometer la sesión SSH.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "CISA",
+   "titulo": "CISA incorpora tres vulnerabilidades explotadas al catálogo KEV",
+   "titulo_original": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+   "enlace": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+   "resumen": "CISA añadió tres nuevas vulnerabilidades con evidencia de explotación activa a su catálogo Known Exploited Vulnerabilities (KEV). La Directiva Operativa Vinculante 26‑04 obliga a las agencias federales civiles a priorizar la remediación rápida de estos CVE en activos expuestos que permitan control total tras la explotación, y a verificar compromisos previos al parche. Aunque la norma es para el sector federal, CISA invita a todas las organizaciones a adoptar una gestión de vulnerabilidades basada en riesgo y a proponer nuevas vulnerabilidades para el catálogo.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "BleepingComputer",
+   "titulo": "Google confirma robo de código de modelos Gemini 4",
+   "titulo_original": "Google confirms hackers stole Gemini 4 AI model code in breach",
+   "enlace": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+   "resumen": "Google informó que un actor malicioso logró infiltrarse en un entorno de pruebas en la nube y sustrajo código de dos versiones de su modelo de IA Gemini 4. La brecha se detectó internamente y se está investigando el alcance del acceso. No se han revelado detalles sobre la magnitud del daño ni si se comprometieron datos de usuarios. La empresa está reforzando sus controles de seguridad en entornos de desarrollo.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Ciberdefensa",
+   "fuente": "The Record",
+   "titulo": "Citrix revela brecha que expuso credenciales de gestión de dispositivos",
+   "titulo_original": "Citrix says breach exposed customers’ device management credentials",
+   "enlace": "https://therecord.media/citrix-cyberattack-breach-cloud",
+   "resumen": "Un atacante accedió a uno de los servicios en la nube de Citrix la noche de Navidad y sustrajo datos de clientes. La filtración incluye contraseñas y claves que las organizaciones usan para administrar teléfonos y laptops de sus empleados. Citrix confirmó el incidente y está investigando el alcance de la exposición. No se detallan aún los números de clientes afectados ni las medidas de mitigación específicas.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "El País",
+   "titulo": "Unidad de Ciberdelincuencia actúa contra abusos a menores en redes",
+   "titulo_original": "Los agentes que cazan a agresores de menores en redes sociales: “Cuando hay una víctima, no se descansa hasta que esté a salvo”",
+   "enlace": "https://elpais.com/sociedad/2026-12-28/los-agentes-que-cazan-a-agresores-de-menores-en-redes-sociales-cuando-hay-una-victima-no-se-descansa-hasta-que-este-a-salvo.html",
+   "resumen": "Dieciséis agentes de la Unidad de Ciberdelincuencia, organizados en cuatro equipos, investigan denuncias y rastrean internet para proteger a menores. Según el subinspector Eduardo Casas, no descansan hasta que la víctima esté a salvo. Recibieron una alerta sobre una niña abusada, la localizaron al día siguiente y actuaron el domingo en un pueblo de Toledo. Sus operativos son confidenciales y rara vez se divulgan a la prensa.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "elDiario.es",
+   "titulo": "AEPD advierte que la luz de las gafas Meta no basta",
+   "titulo_original": "Aviso sobre las gafas de Meta en España tras el veto en Países Bajos: la lucecita no basta para grabar a otros",
+   "enlace": "https://www.eldiario.es/tecnologia/aviso-gafas-meta-espana-veto-paises-bajos-lucecita-no-basta-grabar_1_13764728.html",
+   "resumen": "La Agencia Española de Protección de Datos recuerda que la luz indicadora de las gafas inteligentes de Meta y Ray‑Ban no constituye aviso suficiente para grabar a terceros. La normativa exige consentimiento explícito; la grabación solo está permitida para uso doméstico y sin difusión pública. Si se publica el material o se usa con fines profesionales, el responsable debe responder ante la AEPD, que puede imponer sanciones. La alerta sigue a la prohibición de venta en Países Bajos por vulnerar la privacidad.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "Infobae",
+   "titulo": "Hack al proveedor de Samsung expone 1.625 datos personales",
+   "titulo_original": "Ciberataque a un proveedor de Samsung expuso 1.625 datos personales de directivos, empleados y terceros",
+   "enlace": "https://www.infobae.com/tecno/2026/12/28/un-ciberataque-a-un-proveedor-de-samsung-expuso-1625-datos-personales-de-directivos-empleados-y-terceros/",
+   "resumen": "Un atacante accedió a la nube de Samsung Electronics mediante el repositorio de código de un proveedor de la división de semiconductores, robó un certificado digital y descargó información de 1.625 registros, entre ellos teléfonos móviles y datos de empleados y directivos. La filtración ocurrió del 6 al 8 de diciembre y fue notificada el 11 de diciembre. Samsung reemplazó el certificado, activó monitoreo de cuentas y bloqueó accesos externos, mientras la Comisión de Protección de la Información Personal abre una investigación para verificar el cumplimiento de la normativa de supervisión de terceros.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "EFF",
+   "titulo": "EFF pide control público sobre la IA y sus riesgos",
+   "titulo_original": "Meeting the Moment: Building a Future Where Artificial Intelligence Serves All of Us",
+   "enlace": "https://www.eff.org/deeplinks/2026/12/meeting-moment-building-future-where-artificial-intelligence-serves-all-us",
+   "resumen": "La Electronic Frontier Foundation advierte que el futuro de la inteligencia artificial depende de quién la gobierna, no de si es buena o mala. Señala usos positivos como la investigación científica, la accesibilidad y la rendición de cuentas policial, pero también alerta sobre vigilancia, sesgos y precios discriminatorios. Propone herramientas gratuitas, como una extensión que elimina resúmenes de IA en buscadores, y guías para proteger la privacidad al usar chatbots.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Poder y tecnología",
+   "fuente": "Rest of World",
+   "titulo": "Trabajadores brasileños recuperan control sobre la IA",
+   "titulo_original": "How grassroots workers are taking back AI power",
+   "enlace": "https://restofworld.org/2026/workers-cooperatives-ai-alternatives/?utm_source=rss&utm_medium=rss&utm_campaign=feeds",
+   "resumen": "En São Paulo, activistas agrarios se congregaron en una librería para presentar Iaraa, un chatbot desarrollado localmente cuyo nombre proviene de Inteligencia Artificial de la Reforma Agraria. La iniciativa busca devolver el poder de la IA a las comunidades que la usan, alejándose de plataformas corporativas. El proyecto muestra cómo grupos de base pueden crear herramientas propias para sus necesidades específicas.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Programación",
+   "fuente": "GitHub Blog",
+   "titulo": "Bcrypt y un bug de 27 años en OpenBSD",
+   "titulo_original": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+   "enlace": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+   "resumen": "Anthropic informó que su modelo Mythos detectó una vulnerabilidad crítica en OpenBSD, originada en un parche de 1998 de Niels Provos que introdujo ACK selectivos y reenviados. El fallo, sin haber sido parcheado, permite derribar máquinas con un solo paquete. Provos, creador de bcrypt y exlíder de seguridad en Stripe, recordó que el código antiguo rara vez es seguro y que la exposición de esta falla subraya la necesidad de revisiones continuas en proyectos de larga vida.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Python",
+   "fuente": "Real Python",
+   "titulo": "Ruff, el linter de Python que promete velocidad y simplicidad",
+   "titulo_original": "Ruff: A Modern Python Linter for Error-Free and Maintainable Code",
+   "enlace": "https://realpython.com/ruff-python/",
+   "resumen": "Ruff es un linter para Python que se destaca por su rapidez y una interfaz mínima, pensado como sustituto directo de herramientas como Flake8, isort y Black. Se instala fácilmente vía pip, Homebrew, conda o los repositorios de varias distribuciones Linux, y funciona sin configuraciones complejas. Aunque mejora la calidad del código al detectar errores y problemas de estilo, no reemplaza a depuradores ni pruebas unitarias para encontrar bugs.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "Linux Adictos",
+   "titulo": "OpenSSH 10.7 acelera parches con IA y apunta a poscuántico",
+   "titulo_original": "OpenSSH 10.7 corrige en 2,5 meses más fallos que en todo 2025 y publicará versiones más a menudo por la IA",
+   "enlace": "https://www.linuxadictos.com/openssh-10-7-corrige-en-25-meses-mas-fallos-que-en-todo-2025-y-publicara-versiones-mas-a-menudo-por-la-ia.html",
+   "resumen": "OpenSSH lanzó la versión 10.7, incorporando más correcciones en 2,5 meses que en todo 2025, gracias al uso de escáneres de IA como el OSS de Anthropic. El proyecto anunció publicar versiones con mayor frecuencia, aunque sin calendario fijo, para evitar la acumulación de vulnerabilidades. Además, la actualización introduce compatibilidad con firmas poscuánticas y prepara la desactivación por defecto de algoritmos y compresión considerados inseguros.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Linux",
+   "fuente": "Ubunlog",
+   "titulo": "Dual‑Stack: IPv4 e IPv6 juntos sin interrupciones",
+   "titulo_original": "Guía completa sobre IPv6 en Dual Stack: Funcionamiento y Aplicaciones",
+   "enlace": "https://ubunlog.com/guia-completa-sobre-ipv6-en-dual-stack-funcionamiento-y-aplicaciones/",
+   "resumen": "El artículo explica que el dual‑stack permite a dispositivos y aplicaciones manejar simultáneamente direcciones IPv4 e IPv6, evitando cortes durante la transición. Detalla la configuración de interfaces, el ajuste de protocolos de enrutamiento como BGP u OSPF y la aplicación de políticas QoS. También menciona su uso en entornos como Kubernetes y la simplificación de sockets en Windows desde Vista, facilitando la migración gradual sin reemplazar todo el hardware existente.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Más tecnología",
+   "fuente": "Xataka",
+   "titulo": "PlayStation incluye entrenamiento de IA en su política de datos",
+   "titulo_original": "La nueva letra pequeña de PlayStation permite entrenar IA con tus datos. Y no incluye un botón para decir que no",
+   "enlace": "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
+   "resumen": "Sony actualizó la política de privacidad de PlayStation para permitir el uso de datos de usuarios en el desarrollo y entrenamiento de inteligencia artificial y modelos de aprendizaje automático. La modificación entró en vigor en septiembre de 2026 y no requiere acción del usuario. No se especifica qué datos se usarán ni si el entrenamiento ya comenzó, y no hay opción clara para excluirse, salvo algunos derechos de oposición en la UE, Reino Unido y Suiza. La medida coincide con debates regulatorios en Europa sobre el uso de datos bajo bases jurídicas como el interés legítimo.",
+   "analisis": ""
+  },
+  {
+   "seccion": "Repositorios de GitHub",
+   "fuente": "Hacker News",
+   "titulo": "Google denuncia copia del código Gemini 4",
+   "titulo_original": "Google says attacker copied Gemini 4 Hydrogen and Carbon code",
+   "enlace": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+   "resumen": "Google informó que un atacante ha replicado partes del código de los modelos Gemini 4, específicamente los módulos Hydrogen y Carbon. La compañía afirma que la filtración expone detalles internos de su arquitectura de IA. No se revelan más datos sobre el origen del atacante ni el alcance de la copia.",
+   "analisis": ""
+  }
+ ],
+ "ingles": {
+  "fuente": "BleepingComputer",
+  "titulo": "Major tech company confirms AI code theft",
+  "resumen": "A large technology firm announced a cybersecurity incident. A threat actor broke into a cloud testing environment. The attacker stole code from two artificial intelligence models. The company is investigating the breach and working to improve security.",
+  "enlace": "https://www.bleepingcomputer.com/news/security/google-confirms-hackers-stole-gemini-4-ai-model-code-in-breach/",
+  "titulo_original": "Google confirms hackers stole Gemini 4 AI model code in breach"
+ },
+ "modelos": [
+  "Groq openai/gpt-oss-120b"
+ ]
+}

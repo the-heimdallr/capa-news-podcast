@@ -1,0 +1,580 @@
+WEBVTT
+
+00:00:00.098 --> 00:00:07.011
+Hola, ¿qué tal? Esto es Línea de Comando: tecnología, ciberdefensa y poder. Hoy es
+
+00:00:07.011 --> 00:00:13.248
+sábado 2 de enero. Vienen 19 noticias y el análisis de las 2 que más pesan.
+
+00:00:13.345 --> 00:00:17.262
+Los resúmenes y el análisis están hechos con inteligencia artificial a partir de las
+
+00:00:17.262 --> 00:00:22.248
+noticias, con la mirada de Javier Velazquez. Las fuentes están en las notas del
+
+00:00:22.248 --> 00:00:23.760
+episodio.
+
+00:00:23.858 --> 00:00:26.184
+Inteligencia artificial.
+
+00:00:26.281 --> 00:00:30.960
+Según Xataka: Anthropic envía datos de chats y ubicación a Sift.
+
+00:00:31.057 --> 00:00:36.295
+Anthropic confirmó que, durante más de dos años, su proveedor antifraude Sift recibió títulos
+
+00:00:36.295 --> 00:00:42.402
+de conversaciones, proyectos, URLs y, cuando la app tenía permiso, la ubicación del móvil
+
+00:00:42.402 --> 00:00:48.793
+de los usuarios. Además, la versión de escritorio de Claude enviaba identificadores de hardware,
+
+00:00:48.793 --> 00:00:54.745
+configuraciones de seguridad, red, región y datos de herramientas instaladas, aunque sin incluir textos
+
+00:00:54.745 --> 00:01:00.614
+escritos. La empresa admitió errores de privacidad, retiró la prueba, borró los datos y
+
+00:01:00.614 --> 00:01:06.876
+prometió auditorías y una política de privacidad más estricta. La filtración ha generado críticas,
+
+00:01:06.876 --> 00:01:10.440
+bajas de usuarios y una demanda en California.
+
+00:01:10.537 --> 00:01:13.320
+Análisis desde la Línea de Comando.
+
+00:01:13.417 --> 00:01:18.643
+Anthropic admitió que su proveedor antifraude Sift recibió, por error, títulos de los chats,
+
+00:01:18.643 --> 00:01:23.560
+proyectos y artefactos de Claude, además de URLs que a veces contenían texto del
+
+00:01:23.560 --> 00:01:28.760
+usuario y, cuando la app tenía permiso, la ubicación del móvil. En la versión
+
+00:01:28.760 --> 00:01:34.153
+de escritorio, el mismo sistema enviaba de forma cifrada identificadores de hardware, ajustes de
+
+00:01:34.153 --> 00:01:40.010
+seguridad, datos de red, región y la lista de herramientas instaladas. La empresa asegura
+
+00:01:40.010 --> 00:01:43.903
+que no se compartieron los contenidos de los chats ni los documentos tecleados, pero
+
+00:01:43.903 --> 00:01:49.343
+la normativa europea RGPD exige recoger solo lo estrictamente necesario y explicar el uso,
+
+00:01:49.343 --> 00:01:54.546
+algo que no se cumplió. Para los desarrolladores, el caso muestra que integrar módulos
+
+00:01:54.546 --> 00:01:59.391
+antifraude sin auditar la superficie de datos expuesta es una receta para filtrar información
+
+00:01:59.391 --> 00:02:04.665
+sensible sin siquiera romper el código. Desde la perspectiva de la seguridad, el hecho
+
+00:02:04.665 --> 00:02:08.177
+de que un tercero reciba datos de huellas digitales del equipo abre la puerta
+
+00:02:08.177 --> 00:02:13.677
+a perfiles de vulnerabilidad que pueden ser explotados por actores malintencionados. Y en el
+
+00:02:13.677 --> 00:02:18.462
+plano del poder, la disculpa llegó del CTO, no del fundador, mientras la marca
+
+00:02:18.462 --> 00:02:23.581
+Claude se vendía como “segura y confiable”. La reacción de usuarios que abandonan la
+
+00:02:23.581 --> 00:02:27.391
+plataforma y la demanda en California indican que la confianza ya no se compra
+
+00:02:27.391 --> 00:02:30.768
+con marketing, sino con pruebas tangibles.
+
+00:02:30.865 --> 00:02:35.712
+Según WWWhat's new: Ucrania agota la capacidad disponible de OneWeb.
+
+00:02:35.809 --> 00:02:39.714
+Eutelsat confirmó que Ucrania ha comprado toda la capacidad que tenía a la venta
+
+00:02:39.714 --> 00:02:46.938
+de OneWeb, la alternativa europea a Starlink. La red de OneWeb, con unos 650 satélites, es
+
+00:02:46.938 --> 00:02:52.069
+mucho más pequeña que la de SpaceX y aún carece de cifrado militar. Mientras
+
+00:02:52.069 --> 00:02:57.985
+tanto, Ucrania enfrenta limitaciones en Starlink por decisiones de SpaceX y interferencias rusas, y
+
+00:02:57.985 --> 00:03:04.152
+la UE planea ofrecer más capacidad con Govsatcom y la futura constelación IRIS².
+
+00:03:04.249 --> 00:03:10.536
+Según WWWhat's new: River AI lanza modelo abierto de 2,66 billones de parámetros.
+
+00:03:10.633 --> 00:03:17.324
+River AI publicó River-1-Base, un modelo de lenguaje de 2,66 billones de parámetros disponible para
+
+00:03:17.324 --> 00:03:25.131
+descarga. El entrenamiento, realizado por cuatro personas en 60 días, costó alrededor de 7,5 millones de
+
+00:03:25.131 --> 00:03:32.893
+dólares en cómputo, usando 1,38 millones de horas de GPU en 2.304 chips Nvidia. El modelo
+
+00:03:32.893 --> 00:03:40.083
+ocupa 5,32 TB y requiere 1,88 TB de memoria GPU; su licencia permite uso comercial y
+
+00:03:40.083 --> 00:03:45.488
+redistribución con la condición de mantener el nombre River. Según la empresa, supera a
+
+00:03:45.488 --> 00:03:52.631
+DeepSeek-V4-Pro-Base en pruebas internas, aunque reconoce limitaciones en cultura general y contenidos fuera del
+
+00:03:52.631 --> 00:03:54.024
+inglés.
+
+00:03:54.121 --> 00:03:58.800
+Según The Verge: Anthropic filtró datos de chat y ubicación a Sift.
+
+00:03:58.897 --> 00:04:03.992
+Anthropic admitió que, durante más de dos años, envió títulos de conversaciones de Claude
+
+00:04:03.992 --> 00:04:09.716
+y datos de ubicación a Sift, una plataforma de prevención de fraude, sin necesidad.
+
+00:04:09.716 --> 00:04:15.216
+La empresa reconoce que no debía haber compartido esa información. La revelación llega después
+
+00:04:15.216 --> 00:04:19.752
+de que retiraran del cliente de escritorio un módulo llamado "Umber Finch" que recolectaba
+
+00:04:19.752 --> 00:04:24.942
+datos del dispositivo en segundo plano. No se indica si se tomaron medidas correctivas
+
+00:04:24.942 --> 00:04:26.640
+adicionales.
+
+00:04:26.737 --> 00:04:32.208
+Según The Verge: Nuevas leyes 2027 limitan IA y redes sociales.
+
+00:04:32.305 --> 00:04:37.436
+A partir del 1 de enero de 2027 varios estados adoptaron normas que buscan reducir riesgos
+
+00:04:37.436 --> 00:04:41.912
+de salud mental en línea, controlar el consumo energético y obligar a la transparencia
+
+00:04:41.912 --> 00:04:46.827
+en deepfakes y modelos de IA. Entre las medidas destacan la prohibición de algoritmos
+
+00:04:46.827 --> 00:04:51.886
+de feed para menores, requisitos de divulgación para compañías de IA avanzada y restricciones
+
+00:04:51.886 --> 00:04:56.577
+a los chatbots que interactúan con niños. En Nueva York la norma sobre feeds
+
+00:04:56.577 --> 00:05:00.672
+algorítmicos entra en vigor el 25 de enero, mientras que el resto ya está
+
+00:05:00.672 --> 00:05:03.072
+activo desde el primero del mes.
+
+00:05:03.170 --> 00:05:06.048
+Google, Microsoft y NVIDIA.
+
+00:05:06.145 --> 00:05:11.904
+Según The Verge: Google sube precios del Pixel 11 hasta $350.
+
+00:05:12.001 --> 00:05:17.725
+Google incrementó los precios de toda la gama Pixel 11. El modelo de 512 GB
+
+00:05:17.725 --> 00:05:24.511
+pasa de $1.019 a $1.099, mientras que el Pixel 11 Pro de 256 GB sube
+
+00:05:24.511 --> 00:05:34.665
+de $1.099 a $1.199. La versión de 1 TB del Pro ahora cuesta $1.799, $350
+
+00:05:34.665 --> 00:05:38.880
+más que antes. El ajuste se enmarca en la ola de alzas de precios
+
+00:05:38.880 --> 00:05:44.136
+en el sector, vinculada al mayor consumo de memoria y almacenamiento por la IA.
+
+00:05:44.234 --> 00:05:46.104
+Ciberdefensa.
+
+00:05:46.201 --> 00:05:51.768
+Según Infobae: CISA obliga a corregir vulnerabilidad crítica en HaloPSA.
+
+00:05:51.865 --> 00:05:56.187
+La CISA ordenó a todas las agencias civiles federales de EE. UU. que corrijan antes
+
+00:05:56.187 --> 00:06:03.734
+del 3 de enero de 2027 una falla crítica (CVE‑2026‑160777) en el software de gestión de
+
+00:06:03.734 --> 00:06:10.768
+servicios HaloPSA, calificada con 9,8 sobre 10. La vulnerabilidad permite a un atacante sin
+
+00:06:10.768 --> 00:06:16.970
+credenciales tomar control total del servidor, crear cuentas de administrador y borrar evidencias. Fue
+
+00:06:16.970 --> 00:06:22.589
+explotada en ataques reales y ya existía una herramienta pública, Halo2Shell, que automatiza el
+
+00:06:22.589 --> 00:06:30.839
+exploit. Halo Service Solutions confirmó que todas las versiones anteriores a 2.250.115 (estable) y
+
+00:06:30.839 --> 00:06:35.928
+2.264.9 (beta) son vulnerables.
+
+00:06:36.025 --> 00:06:38.808
+Análisis desde la Línea de Comando.
+
+00:06:38.905 --> 00:06:44.131
+Una vulnerabilidad crítica en HaloPSA permite a cualquier quien conozca la ruta /api
+
+00:06:44.131 --> 00:06:49.831
+/Tickets tomar el control total del servidor sin necesidad de usuario ni contraseña.
+
+00:06:49.831 --> 00:06:57.546
+La falla, catalogada como CVE‑2026‑160777 con 9,8 sobre 10, ya se está explotando en
+
+00:06:57.546 --> 00:07:02.498
+ataques reales y, según Huntress, se ejecuta en dos pasos: roba una clave de
+
+00:07:02.498 --> 00:07:07.879
+administrador y escribe archivos que el propio Windows ejecuta. El problema no es el “
+
+00:07:07.879 --> 00:07:12.736
+código malo”, sino que el endpoint expone una importación de datos sin validar nada,
+
+00:07:12.736 --> 00:07:17.784
+algo que cualquier desarrollador debería haber cerrado antes de lanzar la versión. Para los
+
+00:07:17.784 --> 00:07:23.367
+proveedores de servicios gestionados que usan HaloPSA, el riesgo es enorme: el software maneja
+
+00:07:23.367 --> 00:07:30.903
+tickets, facturación, credenciales de Microsoft 365 y datos de pago. Un servidor comprometido se
+
+00:07:30.903 --> 00:07:34.962
+convierte en puerta trasera a todos los clientes del MSP, con la posibilidad de
+
+00:07:34.962 --> 00:07:40.724
+enviar correos fraudulentos desde dominios legítimos. CISA obligó a todas las agencias civiles a
+
+00:07:40.724 --> 00:07:46.986
+parchear antes del 3 de enero de 2027, bajo la directiva 26‑04, que ya había exigido
+
+00:07:46.986 --> 00:07:52.819
+remedio rápido a vulnerabilidades explotadas en equipos expuestos a internet. La respuesta de Halo
+
+00:07:52.819 --> 00:07:57.474
+Service Solutions fue retirar de línea sus instancias propias, pero dejó fuera de servicio
+
+00:07:57.474 --> 00:08:00.432
+los clientes que usan la versión vulnerable.
+
+00:08:00.529 --> 00:08:05.544
+Según The Hacker News: Alby confirma robo de fondos en su servicio Cloud.
+
+00:08:05.641 --> 00:08:10.641
+Alby, la empresa detrás de la cartera Lightning auto‑custodial Alby Hub, informó que atacantes
+
+00:08:10.641 --> 00:08:15.651
+accedieron a sus sistemas y vaciaron fondos de algunos usuarios del servicio Alby Cloud.
+
+00:08:15.651 --> 00:08:20.079
+Como medida preventiva, la compañía pidió a quienes ejecutan Alby Hub en sus propios
+
+00:08:20.079 --> 00:08:25.555
+servidores y tienen una cuenta vinculada que desactiven la cartera mientras se investiga. No
+
+00:08:25.555 --> 00:08:29.784
+se detallan cifras ni se identifican a los responsables del ataque.
+
+00:08:29.881 --> 00:08:35.064
+Según Infobae: Estafas en Signal usan QR y PIN sin vulnerar la app.
+
+00:08:35.161 --> 00:08:39.209
+Los atacantes se hacen pasar por soporte de Signal o envían códigos QR para
+
+00:08:39.209 --> 00:08:43.337
+que la víctima entregue su código de verificación y el PIN de la cuenta.
+
+00:08:43.337 --> 00:08:47.873
+Con esos datos cambian el número asociado y acceden a mensajes, contactos y pueden
+
+00:08:47.873 --> 00:08:54.087
+escribir como la víctima. La técnica no explota fallas del software; aprovecha funciones legítimas
+
+00:08:54.087 --> 00:09:00.004
+como la verificación por SMS y la vinculación de dispositivos. Signal advierte que nunca
+
+00:09:00.004 --> 00:09:04.302
+contacta por mensaje directo y que los códigos QR deben escanearse solo desde la
+
+00:09:04.302 --> 00:09:05.688
+propia app.
+
+00:09:05.785 --> 00:09:11.880
+Según The Hacker News: Hackers roban 23.900 tokens de WhatsApp Business.
+
+00:09:11.977 --> 00:09:17.608
+Un grupo de atacantes ha extraído más de 23.900 tokens de WhatsApp Business, permitiéndoles
+
+00:09:17.608 --> 00:09:24.249
+enviar mensajes como si fueran bancos, comercios y organismos oficiales. Con esas credenciales, los
+
+00:09:24.249 --> 00:09:27.784
+mensajes aparecen en el chat del cliente bajo el nombre y número real de
+
+00:09:27.784 --> 00:09:32.856
+la entidad, usando la verificación de la plataforma. La campaña está dirigida a los
+
+00:09:32.856 --> 00:09:37.510
+proveedores que gestionan los envíos de mensajes para las empresas, según informó la firma
+
+00:09:37.510 --> 00:09:40.080
+de ciberseguridad CloudSEK.
+
+00:09:40.177 --> 00:09:42.288
+Poder y tecnología.
+
+00:09:42.385 --> 00:09:47.856
+Según elDiario.es: IA: De la euforia bursátil al riesgo de deuda.
+
+00:09:47.953 --> 00:09:53.382
+En 2026 la inteligencia artificial impulsó salidas a bolsa y grandes inversiones, pero la
+
+00:09:53.382 --> 00:09:58.322
+combinación de una deuda de 44.000 millones de dólares respaldada por chips de Nvidia y
+
+00:09:58.322 --> 00:10:04.058
+una factura energética enorme pone en jaque a los valores del sector. SpaceX, tras
+
+00:10:04.058 --> 00:10:09.451
+adquirir xAI, lideró tres apuestas clave: modelos de IA, la mayor IPO del año
+
+00:10:09.451 --> 00:10:14.356
+y un préstamo cuya garantía podría quedar obsoleta. Las Big Tech y los gobiernos
+
+00:10:14.356 --> 00:10:18.391
+compiten por la hegemonía de los chips, mientras la cadena de suministro global se
+
+00:10:18.391 --> 00:10:22.080
+vuelve cada vez más vulnerable y sin reglas claras.
+
+00:10:22.177 --> 00:10:27.312
+Según EFF: EFF llama a la acción para un AI con derechos.
+
+00:10:27.409 --> 00:10:31.731
+La nueva directora ejecutiva de la Electronic Frontier Foundation advierte que estamos en un
+
+00:10:31.731 --> 00:10:37.895
+punto crítico donde la inteligencia artificial puede potenciar o coartar libertades. La organización pide
+
+00:10:37.895 --> 00:10:41.752
+que se establezcan políticas y precedentes que garanticen que la tecnología sirva a la
+
+00:10:41.752 --> 00:10:47.907
+gente, no solo a intereses comerciales. Señala la necesidad de incluir a comunidades diversas
+
+00:10:47.907 --> 00:10:51.692
+en la toma de decisiones y de crear marcos de ciberseguridad y regulación para
+
+00:10:51.692 --> 00:10:56.736
+evitar abusos como vigilancia, discriminación en salud o precios abusivos.
+
+00:10:56.834 --> 00:10:58.608
+Linux.
+
+00:10:58.705 --> 00:11:04.512
+Según Linux Adictos: Neptune 9.2: Debian con KDE para multimedia.
+
+00:11:04.609 --> 00:11:08.335
+Neptune es una distro basada en Debian Stable que se enfoca en la creación
+
+00:11:08.335 --> 00:11:14.928
+y consumo multimedia, usando KDE Plasma como entorno de escritorio. La versión 9 "Maja"
+
+00:11:14.928 --> 00:11:21.142
+se apoya en Debian 13 "Trixie" y el kernel 6.12 LTS, ofreciendo mejor rendimiento
+
+00:11:21.142 --> 00:11:26.642
+y soporte de hardware reciente. La actualización 9.2 incluye parches de seguridad y
+
+00:11:26.642 --> 00:11:35.000
+actualiza LibreOffice 26.8, Chromium 156 y Thunderbird 153.9.0 ESR, manteniendo
+
+00:11:35.000 --> 00:11:41.000
+la estabilidad. Además, la distro optimiza la memoria con ZSwap y permite ejecución live
+
+00:11:41.000 --> 00:11:46.608
+desde USB con persistencia, aunque solo para arquitecturas de 64 bits.
+
+00:11:46.706 --> 00:11:48.648
+Más tecnología.
+
+00:11:48.745 --> 00:11:53.496
+Según Wired en español: El temor a una IA que ignore a la humanidad.
+
+00:11:53.593 --> 00:11:58.200
+Wired plantea que la idea de una superinteligencia que considere prescindible a la especie
+
+00:11:58.200 --> 00:12:04.365
+humana genera terror. Ese miedo, según el artículo, refleja cómo la humanidad ha tratado
+
+00:12:04.365 --> 00:12:08.519
+al planeta y a otros seres a lo largo de la historia. La reflexión
+
+00:12:08.519 --> 00:12:12.412
+invita a cuestionar la relación de poder que hemos impuesto sobre la naturaleza y
+
+00:12:12.412 --> 00:12:17.856
+a considerar las implicancias éticas de crear una inteligencia que pueda decidir nuestro destino.
+
+00:12:17.953 --> 00:12:23.112
+Según Genbeta: Cómo Windows XP usaba shims para compatibilidad.
+
+00:12:23.209 --> 00:12:28.281
+Microsoft explicó que XP mantenía programas antiguos mediante una base de datos binaria en
+
+00:12:28.281 --> 00:12:38.623
+C:\WINDOWS\AppPatch, con alrededor de 200 correcciones llamadas shims. Cada shim identificaba el ejecutable por nombre,
+
+00:12:38.623 --> 00:12:44.516
+tamaño, checksum, versión y fecha, y podía insertar código que alteraba llamadas al sistema,
+
+00:12:44.516 --> 00:12:50.790
+como falsificar la versión de Windows. Entre los shims más curiosos estaban Win98VersionLie y
+
+00:12:50.790 --> 00:12:57.826
+EmulateHeap, que imitaban comportamientos de Windows 98 o el gestor de memoria de Windows 95.
+
+00:12:57.826 --> 00:13:02.992
+Estas soluciones funcionaban a nivel de usuario, pero no resolvían incompatibilidades de drivers del
+
+00:13:02.992 --> 00:13:04.320
+kernel.
+
+00:13:04.417 --> 00:13:09.720
+Según Infobae: Altman y otros apuestan por edición genética de embriones.
+
+00:13:09.817 --> 00:13:15.662
+Sam Altman, CEO de OpenAI, y otros multimillonarios financian Preventive, una startup que busca
+
+00:13:15.662 --> 00:13:22.481
+editar el ADN de embriones humanos para prevenir enfermedades hereditarias. La iniciativa, según informó
+
+00:13:22.481 --> 00:13:26.981
+The Wall Street Journal, pretende crear el primer niño con genoma modificado con ese
+
+00:13:26.981 --> 00:13:33.017
+fin, aunque la edición reproductiva está prohibida en EE. UU. y varios países. La empresa
+
+00:13:33.017 --> 00:13:39.220
+explora regulaciones más flexibles, como en Emiratos Árabes Unidos, mientras enfrenta críticas científicas y
+
+00:13:39.220 --> 00:13:42.768
+legales por los riesgos de transmisión intergeneracional.
+
+00:13:42.865 --> 00:13:48.000
+Según MuyComputer: RTX 3060 retoma liderato en Steam.
+
+00:13:48.097 --> 00:13:53.490
+La encuesta de Steam de diciembre 2026 muestra que la GeForce RTX 3060 vuelve a
+
+00:13:53.490 --> 00:13:57.490
+ser la GPU más usada, impulsada por la crisis de precios y escasez de
+
+00:13:57.490 --> 00:14:04.869
+memorias. NVIDIA sigue dominando, mientras la mejor AMD ocupa el puesto 16. Los PCs
+
+00:14:04.869 --> 00:14:10.857
+con 16 GB de RAM lideran (42 %), aunque crece el uso de 8 GB por la
+
+00:14:10.857 --> 00:14:16.547
+alta cotización de la memoria. Intel y AMD se reparten el mercado de CPUs (
+
+00:14:16.547 --> 00:14:24.130
+53 % vs 46 %). Casi la mitad de los jugadores siguen en 1080p y Windows
+
+00:14:24.130 --> 00:14:27.768
+11 cubre el 73 % de los sistemas.
+
+00:14:27.865 --> 00:14:32.880
+Según Xataka: Harvard prohíbe dispositivos en curso de humanidades.
+
+00:14:32.977 --> 00:14:38.787
+Harvard lanzó Humanities 10, una asignatura de primer año que prohíbe ordenadores y teléfonos,
+
+00:14:38.787 --> 00:14:44.832
+exige lecturas densas y ensayos con calificación obligatoria. Las solicitudes para el curso aumentaron
+
+00:14:44.832 --> 00:14:53.427
+40% este otoño, con 180 aspirantes compitiendo por 90 plazas. El programa, creado en 2006 para revitalizar
+
+00:14:53.427 --> 00:14:57.141
+las humanidades, se ha vuelto popular pese a la caída de los títulos en
+
+00:14:57.141 --> 00:15:03.903
+esa área en EE. UU., que registraron su nivel más bajo desde 1991. Una encuesta
+
+00:15:03.903 --> 00:15:08.903
+de 2026 indica que el 90% de académicos teme que la IA generativa debilite
+
+00:15:08.903 --> 00:15:11.928
+el pensamiento crítico de los estudiantes.
+
+00:15:12.025 --> 00:15:17.112
+Según Infobae: Plaud tarda 16 días en avisar brecha de IA.
+
+00:15:17.209 --> 00:15:23.007
+Plaud confirmó que una persona no autorizada accedió a grabaciones, transcripciones y resúmenes generados
+
+00:15:23.007 --> 00:15:28.921
+por IA de algunos clientes, almacenados en AWS. Detectó la intrusión el 15 de
+
+00:15:28.921 --> 00:15:34.076
+diciembre, bloqueó el acceso y contrató a expertos, pero solo el 31 de diciembre
+
+00:15:34.076 --> 00:15:39.635
+informó a los usuarios, tras 16 días de investigación. La empresa asegura que no hay
+
+00:15:39.635 --> 00:15:44.159
+evidencia de uso indebido de los datos, que los dispositivos siguen seguros y recomienda
+
+00:15:44.159 --> 00:15:50.302
+activar la verificación en dos pasos. Ofrece 90 días de membresía gratuita a los afectados,
+
+00:15:50.302 --> 00:15:52.752
+sin reembolsos especiales.
+
+00:15:52.849 --> 00:15:56.448
+Y para practicar, la noticia del día en inglés.
+
+00:15:56.553 --> 00:16:01.680
+From Wired en español: Fear of AI Ignoring Humanity.
+
+00:16:01.785 --> 00:16:07.443
+We are scared that a superintelligent machine might think humans are not needed. This
+
+00:16:07.443 --> 00:16:12.082
+fear shows how we have treated the world for a long time. It makes
+
+00:16:12.082 --> 00:16:17.596
+us think about our past actions toward other people. It also makes us consider
+
+00:16:17.596 --> 00:16:20.256
+how we have treated the planet.
+
+00:16:20.353 --> 00:16:25.470
+Eso fue Línea de Comando. Si te sirvió, seguinos en Spotify o en tu
+
+00:16:25.470 --> 00:16:31.542
+app de podcasts, dejanos tus estrellas y compartilo con alguien que lo necesite. Mañana,
+
+00:16:31.542 --> 00:16:32.856
+más.
